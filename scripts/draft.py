@@ -12,8 +12,8 @@ def duration_args(parser):
 
 # Apply only to a new video story. Existing plans keep their original scene indexes.
 CTA_WORDS = re.compile(
-    r"(?:กด|ฝาก|ช่วย|อย่าลืม|อย่าลืมกด|กดปุ่ม)(?:ไล[กคท]์?|ติดตาม|ซับสไคร|ฟอลโล|like|subscribe)"
-    r"|ติดตาม(?:ช่อง|พวกเรา|เราได้)|กดกระดิ่ง|ไล[กคท]์?เป็นกำลังใจ|subscribe|likeandfollow",re.I)
+    r"(?:กด|ฝาก|ช่วย|อย่าลืม|อย่าลืมกด|กดปุ่ม)(?:ไล[กคท]์?|ถูกใจ|(?:รูป)?หัวใจ|ใจให้|ติดตาม|ซับสไคร|ฟอลโล|แชร์|คอมเมนต์|like|subscribe|heart|[❤♥💕💖])"
+    r"|(?:แตะ|ส่ง|แปะ)(?:รูป)?(?:หัวใจ|[❤♥💕💖])|ติดตาม(?:ช่อง|พวกเรา|เราได้)|กดกระดิ่ง|ไล[กคท]์?เป็นกำลังใจ|subscribe|likeandfollow",re.I)
 
 def with_outro(scenes,story):
     opts=story if isinstance(story,dict) else {}
@@ -27,7 +27,7 @@ def with_outro(scenes,story):
     if CTA_WORDS.search(ending):
         return scenes
     if not isinstance(outro,dict) or not all(isinstance(outro.get(k),str) and outro[k].strip() for k in ("say","visual")):
-        raise ValueError("ออกแบบ outro เองตามเรื่อง ใส่ say ชวนไลก์และติดตาม พร้อม visual ที่บอกว่าภาพเคลื่อนต่อจากฉากสรุปอย่างไร ถ้าไม่ใช้ให้ตั้ง outro เป็น false")
+        raise ValueError("ออกแบบ outro เองตามเรื่อง ใส่ say ชวนผู้ชมมีส่วนร่วมให้เข้ากับเรื่อง พร้อม visual ที่บอกว่าภาพเคลื่อนต่อจากฉากสรุปอย่างไร ถ้าไม่ใช้ให้ตั้ง outro เป็น false")
     narrator=next((s for s in scenes if s.get("speaker","ผู้บรรยาย")=="ผู้บรรยาย"),scenes[0])
     cta=dict(outro,kind="outro")
     cta.setdefault("emotion","warm")
@@ -145,7 +145,7 @@ def review(args):
         print("บันทึกการยืนยันบทแล้ว")
     else:
         for n,s in enumerate(scenes,1):
-            label="ชวนกดไลก์และติดตาม" if s.get("kind")=="outro" else "เปิดเรื่อง" if n==1 else "สรุปเนื้อหา" if n==len(content) else f"ช่วงที่ {n}"
+            label="คำชวนท้ายคลิป" if s.get("kind")=="outro" else "เปิดเรื่อง" if n==1 else "สรุปเนื้อหา" if n==len(content) else f"ช่วงที่ {n}"
             print(label+" — "+s["say"].strip())
             if str(s.get("visual") or "").strip():
                 print(("ภาพปิด" if n==len(scenes) else "ภาพ")+" — "+s["visual"].strip())
