@@ -18,22 +18,21 @@ CTA_WORDS = re.compile(
 def with_outro(scenes,story):
     opts=story if isinstance(story,dict) else {}
     outro=opts.get("outro",True)
-    if outro is False or any(s.get("kind")=="outro" for s in scenes):
+    if outro is False:return scenes
+    if any(s.get("kind")=="outro" for s in scenes):
+        if scenes[-1].get("kind")!="outro" or not scenes[-1].get("visual"):
+            raise ValueError("ออกแบบภาพต่อจากฉากสรุปใน visual ของช่วงปิดท้าย")
         return scenes
     ending="".join(re.sub(r"\s+","",s["say"]) for s in scenes[-2:])
     if CTA_WORDS.search(ending):
         return scenes
-    if not isinstance(outro,(bool,str)) or isinstance(outro,str) and not outro.strip():
-        raise ValueError("outro ใช้ true, false หรือคำชวนท้ายคลิป")
+    if not isinstance(outro,dict) or not all(isinstance(outro.get(k),str) and outro[k].strip() for k in ("say","visual")):
+        raise ValueError("ออกแบบ outro เองตามเรื่อง ใส่ say ชวนไลก์และติดตาม พร้อม visual ที่บอกว่าภาพเคลื่อนต่อจากฉากสรุปอย่างไร ถ้าไม่ใช้ให้ตั้ง outro เป็น false")
     narrator=next((s for s in scenes if s.get("speaker","ผู้บรรยาย")=="ผู้บรรยาย"),scenes[0])
-    speaker=narrator.get("speaker","ผู้บรรยาย")
-    spoken=" ".join(s["say"] for s in scenes if s.get("speaker","ผู้บรรยาย")==speaker)
-    ending="คะ" if re.search(r"(?:ค่ะ|นะคะ|ไหมคะ)",spoken) else "ครับ"
-    line=("ถ้าชอบคลิปแบบนี้ ฝากกดไลก์เป็นกำลังใจ แล้วกดติดตามช่องเราด้วยนะ"+ending
-          if outro is True else outro.strip())
-    cta=dict(kind="outro",say=line,caption="ฝากกดไลก์และติดตามช่องเรา",titleCard=True,
-             visual="ปิดด้วยไอคอนไลก์และปุ่มติดตาม ขยับตามจังหวะคำพูด",emotion="warm",pause=.55)
-    if "speaker" in narrator:cta["speaker"]=speaker
+    cta=dict(outro,kind="outro")
+    cta.setdefault("emotion","warm")
+    cta.setdefault("pause",.55)
+    if "speaker" in narrator:cta.setdefault("speaker",narrator["speaker"])
     return [*scenes,cta]
 
 def story_scenes(path):
