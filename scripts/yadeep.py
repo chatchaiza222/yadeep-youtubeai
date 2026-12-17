@@ -76,7 +76,7 @@ def start(args):
     args.seconds=duration_seconds(args,story)
     style=get_style(args.style)
     if story:
-        if args.scenes is not None and args.scenes!=len(story):
+        if args.scenes is not None and args.scenes!=len(story) and not (story[-1].get("kind")=="outro" and args.scenes==len(story)-1):
             raise ValueError("จำนวนฉากไม่ตรงกับบทที่ส่งให้ --story")
         args.scenes=len(story)
     elif args.scenes is None:

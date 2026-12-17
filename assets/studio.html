@@ -40,13 +40,74 @@ function caption(text){
   c.beginPath();c.roundRect((W-w)/2,y-size*1.22,w,step*lines.length+14,20);c.fill();
   lines.forEach((l,i)=>st.drawText(l,W/2,y+step*i,{family:subtitleFont,size,weight:subtitleWeight,align:'center',role:'subtitle'}));
 }
+// The built-in closing beat is separate from the story's answer.
+function drawOutro(progress){
+  const unit=Math.min(W/1060,H/760);
+  const color=(plan.palette||[]).find(s=>/^#[a-f0-9]{6}$/i.test(s) &&
+    parseInt(s.slice(1,3),16)*.3+parseInt(s.slice(3,5),16)*.6+parseInt(s.slice(5),16)*.1>154) || '#ffd264';
+  const clamp=x=>Math.max(0,Math.min(1,x));
+  const pop=x=>1-Math.pow(1-clamp(x),3);
+  const bg=c.createRadialGradient(W/2,H*.4,0,W/2,H*.45,Math.max(W,H)*.73);
+  bg.addColorStop(0,'#252b42');bg.addColorStop(1,'#080911');c.fillStyle=bg;c.fillRect(0,0,W,H);
+  c.translate(W/2,H*.47);c.scale(unit,unit);
+  function label(text,x,y,size,width,fill){
+    c.font=fontWeight+' '+size+'px "'+font+'"';c.textAlign='center';c.textBaseline='middle';
+    c.fillStyle=fill;c.fillText(text,x,y,width);
+  }
+  c.lineWidth=2;
+  for(let i=0;i<3;i++){
+    c.strokeStyle='rgba(255,255,255,.065)';c.beginPath();
+    c.arc(0,0,488+i*65+progress*62,0,Math.PI*2);c.stroke();
+  }
+  c.save();c.globalAlpha=pop(progress/.13);
+  label('ถ้าชอบคลิปนี้',0,-192+28*(1-c.globalAlpha),80,870,'#fafafa');
+  c.restore();
+  const compact=W/H<1.15;
+  function badge(like,x,y,width,at){
+    const p=clamp((progress-at)/.17);
+    if(p===0)return;
+    const rise=pop(p);
+    c.save();c.translate(x,y+48*(1-rise));c.globalAlpha=rise;
+    const pulse=.91+rise*.09+.07*Math.sin(Math.PI*p);
+    c.scale(pulse,pulse);
+    c.fillStyle=like?'#f8f9ff':color;
+    c.beginPath();c.roundRect(-width/2,-62,width,124,62);c.fill();
+    label(like?'กดไลก์':'กดติดตาม',41,2,51,width-125,'#101323');
+    c.save();c.translate(-width/2+66,0);c.rotate(-.28*Math.sin(Math.PI*p));
+    c.fillStyle='#151a29';
+    if(like){
+      c.beginPath();c.roundRect(-31,-5,11,32,3);c.fill();
+      c.beginPath();c.moveTo(-16,-4);c.lineTo(-4,-16);c.lineTo(0,-31);
+      c.bezierCurveTo(13,-31,12,-18,9,-8);c.lineTo(25,-8);
+      c.quadraticCurveTo(32,-8,29,2);c.lineTo(23,21);c.quadraticCurveTo(22,27,16,27);
+      c.lineTo(-16,25);c.closePath();c.fill();
+    }else{
+      c.beginPath();c.arc(0,0,29,0,Math.PI*2);c.fill();c.fillStyle=color;
+      c.beginPath();c.moveTo(-8,-14);c.lineTo(15,0);c.lineTo(-8,14);c.closePath();c.fill();
+    }
+    c.restore();
+    c.strokeStyle=like?'#fff':color;c.lineCap='round';c.lineWidth=5;
+    c.globalAlpha=Math.sin(Math.PI*p);
+    for(let k=-2;k<=2;k++){
+      let a=k*.55;c.beginPath();
+      c.moveTo(Math.sin(a)*(width/2+15),-Math.cos(a)*(72+36*p));
+      c.lineTo(Math.sin(a)*(width/2+46),-Math.cos(a)*(85+55*p));c.stroke();
+    }
+    c.restore();
+  }
+  badge(true,compact?0:-202,compact?-43:0,compact?435:349,.18);
+  badge(false,compact?0:190,compact?112:0,compact?435:390,.50);
+  c.globalAlpha=pop((progress-.7)/.16);
+  label('ขอบคุณที่เป็นกำลังใจให้เรานะ',0,compact?272:172,38,870,'#e2e6f6');
+}
 st.start(t=>{
   let index=timing.scenes.findIndex(s=>s.end>t);
   if(index<0) index=timing.scenes.length-1;
   const beat=timing.scenes[index],scene=plan.scenes[index];
   const progress=(t-beat.start)/(beat.end-beat.start);
   c.save();
-  draw({st,c,W,H,t,portrait:st.isPortrait,progress,beat,index,scene,plan,font,fontWeight,subtitleFont,subtitleWeight,timing});
+  if(scene.kind==='outro' && !plan.customOutro)drawOutro(progress);
+  else draw({st,c,W,H,t,portrait:st.isPortrait,progress,beat,index,scene,plan,font,fontWeight,subtitleFont,subtitleWeight,timing});
   c.restore();
   if (plan.captions!==false && scene.captions!==false && !scene.titleCard && beat.caption) caption(beat.caption);
 });

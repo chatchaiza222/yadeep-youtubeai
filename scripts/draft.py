@@ -1,5 +1,6 @@
 """Story review, approval and timing for Thai videos."""
 import math
+import re
 import unicodedata
 
 def duration_args(parser):
@@ -7,6 +8,33 @@ def duration_args(parser):
     g.add_argument("--seconds",type=int,help="เฉพาะเมื่อกำหนดความยาวเอง เช่น 90")
     g.add_argument("--minutes",type=float,help="เฉพาะเมื่อกำหนดความยาวเอง เช่น 1.5")
     parser.add_argument("--story",help="ไฟล์ JSON ที่มี scenes ครบเรื่อง ตั้งแต่เปิดเรื่องถึงบทสรุป")
+
+
+# Apply only to a new video story. Existing plans keep their original scene indexes.
+CTA_WORDS = re.compile(
+    r"(?:กด|ฝาก|ช่วย|อย่าลืม|อย่าลืมกด|กดปุ่ม)(?:ไล[กคท]์?|ติดตาม|ซับสไคร|ฟอลโล|like|subscribe)"
+    r"|ติดตาม(?:ช่อง|พวกเรา|เราได้)|กดกระดิ่ง|ไล[กคท]์?เป็นกำลังใจ|subscribe|likeandfollow",re.I)
+
+def with_outro(scenes,story):
+    opts=story if isinstance(story,dict) else {}
+    outro=opts.get("outro",True)
+    if outro is False or any(s.get("kind")=="outro" for s in scenes):
+        return scenes
+    ending="".join(re.sub(r"\s+","",s["say"]) for s in scenes[-2:])
+    if CTA_WORDS.search(ending):
+        return scenes
+    if not isinstance(outro,(bool,str)) or isinstance(outro,str) and not outro.strip():
+        raise ValueError("outro ใช้ true, false หรือคำชวนท้ายคลิป")
+    narrator=next((s for s in scenes if s.get("speaker","ผู้บรรยาย")=="ผู้บรรยาย"),scenes[0])
+    speaker=narrator.get("speaker","ผู้บรรยาย")
+    spoken=" ".join(s["say"] for s in scenes if s.get("speaker","ผู้บรรยาย")==speaker)
+    ending="คะ" if re.search(r"(?:ค่ะ|นะคะ|ไหมคะ)",spoken) else "ครับ"
+    line=("ถ้าชอบคลิปแบบนี้ ฝากกดไลก์เป็นกำลังใจ แล้วกดติดตามช่องเราด้วยนะ"+ending
+          if outro is True else outro.strip())
+    cta=dict(kind="outro",say=line,caption="ฝากกดไลก์และติดตามช่องเรา",titleCard=True,
+             visual="ปิดด้วยไอคอนไลก์และปุ่มติดตาม ขยับตามจังหวะคำพูด",emotion="warm",pause=.55)
+    if "speaker" in narrator:cta["speaker"]=speaker
+    return [*scenes,cta]
 
 def story_scenes(path):
     if not path:return None
@@ -17,7 +45,7 @@ def story_scenes(path):
     if (not isinstance(scenes,list) or not scenes or
         any(not isinstance(s,dict) or not isinstance(s.get("say"),str) or not s["say"].strip() for s in scenes)):
         raise ValueError("เขียนบทให้ครบทุกช่วงใน scenes พร้อมคำพูด say และตอนจบก่อนประเมินเวลา")
-    return scenes
+    return scenes if Path(path).name=="plan.json" else with_outro(scenes,story)
 
 def estimate_seconds(scenes):
     """Rough Thai narration timing, using base characters, pauses and explicit visual holds."""
@@ -106,7 +134,8 @@ def review(args):
     from pathlib import Path
     import json
     scenes=story_scenes(args.story)
-    if not scenes or len(scenes)<2 or not str(scenes[-1].get("visual") or "").strip():
+    content=[s for s in (scenes or []) if s.get("kind")!="outro"]
+    if len(content)<2 or not str(content[-1].get("visual") or "").strip():
         raise ValueError("ใส่บทเปิด เนื้อหา คำสรุป และภาพปิดใน visual ฉากสุดท้าย")
     path=Path(args.story)
     mark=path.with_name(path.name+".review.json")
@@ -117,7 +146,7 @@ def review(args):
         print("บันทึกการยืนยันบทแล้ว")
     else:
         for n,s in enumerate(scenes,1):
-            label="เปิดเรื่อง" if n==1 else "ปิดคลิป" if n==len(scenes) else f"ช่วงที่ {n}"
+            label="ชวนกดไลก์และติดตาม" if s.get("kind")=="outro" else "เปิดเรื่อง" if n==1 else "สรุปเนื้อหา" if n==len(content) else f"ช่วงที่ {n}"
             print(label+" — "+s["say"].strip())
             if str(s.get("visual") or "").strip():
                 print(("ภาพปิด" if n==len(scenes) else "ภาพ")+" — "+s["visual"].strip())
