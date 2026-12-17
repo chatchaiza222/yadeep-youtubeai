@@ -4,7 +4,7 @@ from datetime import datetime
 from pathlib import Path
 import typography
 from aspect import aspect
-from draft import duration_args, duration_seconds, story_scenes, duration_message
+from draft import story_source, approved_story, story_id, review, duration_args, duration_seconds, story_scenes, duration_message
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 def read(path):
@@ -46,6 +46,8 @@ def verify_plan(proj):
     data["aspect"]=aspect(data["aspect"])
     if not data["scenes"] or any(not isinstance(s.get("say"),str) or not s["say"].strip() for s in data["scenes"]):
         raise ValueError("เติมบทพากย์ say ให้ทุกฉากใน plan.json ก่อน")
+    if data.get("approvedStory") and story_id(data["scenes"])!=data["approvedStory"]:
+        raise ValueError("เนื้อเรื่องเปลี่ยน ให้ส่งบทใหม่และยืนยันผ่าน review --story plan.json ก่อนทำต่อ")
     data["animationReference"]=animation_reference(data["style"])
     return typography.apply_plan(data)
 def video_home():
@@ -70,7 +72,7 @@ def set_project_temp(project):
     tempfile.tempdir = str(folder)
 
 def start(args):
-    story=story_scenes(args.story)
+    story=approved_story(args.story,args.user_story)
     args.seconds=duration_seconds(args,story)
     style=get_style(args.style)
     if story:
@@ -91,12 +93,12 @@ def start(args):
     if (dst/"plan.json").exists(): raise ValueError("มี plan.json อยู่แล้ว เลือกโฟลเดอร์ใหม่หรือแก้แผนเดิม")
     scenes=story or [dict(say="",caption="",visual="") for i in range(args.scenes)]
     save(dst/"plan.json",dict(topic=args.topic,style=style["id"],aspect=args.aspect,
-                             seconds=args.seconds,animationReference=animation_reference(style["id"]),palette=style["palette"],voiceProfile="auto",voiceTone="auto",scenes=scenes,**pair))
+                             storySource='user' if args.user_story else 'reviewed' if args.story else 'legacy',approvedStory=story_id(story) if story else None,seconds=args.seconds,animationReference=animation_reference(style["id"]),palette=style["palette"],voiceProfile="auto",voiceTone="auto",scenes=scenes,**pair))
     print(dst/"plan.json")
     if args.seconds:print(duration_message(args.seconds))
     print(typography.pair_label(pair))
     show_animation(style["id"])
-    print("เติมบท ซับและภาพ เขียน scene.js แล้วใช้ render.py --draft ส่งฉบับเงียบให้ดูก่อนทำเสียง")
+    print("เติมบท ซับและภาพ เขียน scene.js แล้วใช้ render.py --draft ส่งคลิปเสียงเดโมให้ตรวจก่อนพากย์พรีเมียม")
 def doctor():
     from voice import local_voices
     print("โฟลเดอร์งานใหม่",video_home() / "projects")
@@ -128,6 +130,11 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     cmd=parser.add_subparsers(dest="action")
     cmd.add_parser("doctor")
+    show=cmd.add_parser("review",help="แสดงบทและภาพปิดก่อนขอผู้ใช้ยืนยัน")
+    duration_args(show)
+    source=show.add_mutually_exclusive_group()
+    source.add_argument("--approve",action="store_true",help="บันทึกเมื่อผู้ใช้ยืนยันบทที่แสดงแล้วเท่านั้น")
+    story_source(source)
     estimate=cmd.add_parser("estimate",help="คำนวณเวลาโดยไม่แสดงบทหรือสร้างเสียง")
     duration_args(estimate)
     f=cmd.add_parser("fonts",help="ดูหมวดฟอนต์และคำแนะนำ")
@@ -141,6 +148,7 @@ def main():
     s.add_argument("--topic",required=True)
     s.add_argument("--aspect",type=aspect,default="16:9",help="16:9, 9:16 หรือกำหนดเอง เช่น 4:5")
     duration_args(s)
+    story_source(s)
     s.add_argument("--scenes",type=int,help="จำนวนฉาก ถ้าเว้นไว้จะประมาณจากความยาวที่เลือก")
     s.add_argument("--font-preset",choices=list(typography.PRESETS))
     s.add_argument("--font",help="ฟอนต์หัวข้อ")
@@ -148,7 +156,20 @@ def main():
     s.add_argument("--subtitle-font",help="ฟอนต์ซับไทย")
     s.add_argument("--subtitle-weight",type=int)
     args=parser.parse_args()
-    if args.action=="estimate":
+    if args.action=="review":
+        if args.user_story:
+            if not args.story or Path(args.story).name!="plan.json":
+                raise ValueError("ใช้ review --user-story เฉพาะกับ plan.json ที่ผู้ใช้ส่งบทแก้ครบแล้ว")
+            approved_story(args.story,True)
+        else:
+            review(args)
+        if (args.approve or args.user_story) and Path(args.story).name=="plan.json":
+            data=load(args.story)
+            if isinstance(data,dict) and "style" in data:
+                data["storySource"]="user" if args.user_story else "reviewed"
+                data["approvedStory"]=story_id(data["scenes"])
+                save(args.story,data)
+    elif args.action=="estimate":
         scenes=story_scenes(args.story)
         if not scenes:raise ValueError("ใช้ --story กับไฟล์บทที่มีฉากครบเรื่อง")
         print(duration_message(duration_seconds(args,scenes)))

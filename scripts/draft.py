@@ -1,4 +1,4 @@
-"""Target duration and local timing for a soundless, full-story preview."""
+"""Story review, approval and timing for Thai videos."""
 import math
 import unicodedata
 
@@ -96,3 +96,49 @@ def preview_timing(plan,fps):
         pause=min(max(0,float(s.get("pause",.25))),(end-start)/2)
         beats.append(dict(start=start,end=end,speechEnd=end-pause,caption=s.get("caption") or s["say"]))
     return dict(draft=True,seconds=frames/fps,frameCount=frames,fps=fps,scenes=beats)
+
+def story_id(scenes):
+    import hashlib,json
+    fields=[[(s.get(k) or "") for k in ("say","speaker")] for s in scenes]
+    return hashlib.sha256(json.dumps(fields,ensure_ascii=False).encode("utf8")).hexdigest()
+
+def review(args):
+    from pathlib import Path
+    import json
+    scenes=story_scenes(args.story)
+    if not scenes or len(scenes)<2 or not str(scenes[-1].get("visual") or "").strip():
+        raise ValueError("ใส่บทเปิด เนื้อหา คำสรุป และภาพปิดใน visual ฉากสุดท้าย")
+    path=Path(args.story)
+    mark=path.with_name(path.name+".review.json")
+    digest=story_id(scenes)
+    if args.approve:
+        if not mark.is_file() or json.loads(mark.read_text(encoding="utf8")).get("story")!=digest:
+            raise ValueError("ยังไม่ได้แสดงบทนี้หรือมีการแก้ไข ให้ส่งบทใหม่ก่อนยืนยัน")
+        print("บันทึกการยืนยันบทแล้ว")
+    else:
+        for n,s in enumerate(scenes,1):
+            label="เปิดเรื่อง" if n==1 else "ปิดคลิป" if n==len(scenes) else f"ช่วงที่ {n}"
+            print(label+" — "+s["say"].strip())
+            if str(s.get("visual") or "").strip():
+                print(("ภาพปิด" if n==len(scenes) else "ภาพ")+" — "+s["visual"].strip())
+        print(duration_message(duration_seconds(args,scenes)))
+        print("เนื้อเรื่องนี้โอเคไหมครับ? ถ้าผ่าน ผมจะทำภาพคอนเซปต์ 3 แบบในภาพเดียวให้เลือกครับ")
+    mark.write_text(json.dumps(dict(story=digest,approved=args.approve)),encoding="utf8")
+
+def story_source(parser):
+    parser.add_argument("--user-story",action="store_true",
+        help="เฉพาะเมื่อผู้ใช้ส่งเนื้อเรื่องครบเองและคงสาระเดิม ห้ามใช้กับเรื่องที่ AI แต่งหรือเติมช่วงสำคัญ")
+
+def approved_story(path,user_story=False):
+    if not path:
+        if user_story:raise ValueError("--user-story ต้องระบุ --story")
+        return None
+    import json
+    from pathlib import Path
+    scenes=story_scenes(path)
+    if user_story:return scenes
+    mark=Path(str(path)+".review.json")
+    state=json.loads(mark.read_text(encoding="utf8")) if mark.is_file() else {}
+    if not state.get("approved") or state.get("story")!=story_id(scenes):
+        raise ValueError("ส่งบทผ่าน yadeep.py review --story ให้ผู้ใช้ดูก่อน แล้วใช้ --approve เมื่อผู้ใช้ยืนยันบทนี้แล้ว")
+    return scenes

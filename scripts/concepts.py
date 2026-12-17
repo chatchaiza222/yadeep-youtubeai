@@ -9,7 +9,7 @@ from html import escape
 from yadeep import ASSETS, get_style, save, load, video_home, verify_plan, animation_reference, show_animation
 from typography import resolve
 from aspect import aspect
-from draft import duration_args, duration_seconds, story_scenes, duration_message
+from draft import story_source, duration_args, duration_seconds, approved_story, story_id, duration_message
 
 NUMBERS = (1, 2, 3)
 
@@ -57,7 +57,7 @@ def sheet_brief(args,briefs):
 def init(args):
     if not args.topic.strip():
         raise ValueError("ต้องมีเรื่องก่อนทำภาพคอนเซปต์")
-    scenes = story_scenes(args.story)
+    scenes = approved_story(args.story,args.user_story)
     seconds = duration_seconds(args, scenes)
     styles = [get_style(name) for name in args.styles]
     briefs = [concept_brief(args,style,i) for i,style in zip(NUMBERS,styles)]
@@ -67,7 +67,7 @@ def init(args):
         base = folder / f"{i:02}"
         (base / "media").mkdir(parents=True)
         save(base / "plan.json", dict(topic=args.topic,style=style["id"],aspect=args.aspect,
-            seconds=seconds, palette=style["palette"],scenes=scenes or [],
+            storySource='user' if args.user_story else 'reviewed' if args.story else 'legacy',approvedStory=story_id(scenes) if scenes else None,seconds=seconds, palette=style["palette"],scenes=scenes or [],
             concept=briefs[i-1],**resolve(style["id"])))
     save(folder/"imagegen-sheet.json",sheet_brief(args,briefs))
     print(folder)
@@ -202,6 +202,7 @@ def main():
     start.add_argument("--lettering",nargs=3,help="ลักษณะตัวอักษรสามแบบ")
     start.add_argument("--layouts",nargs=3,help="จุดเด่นและการจัดองค์ประกอบสามแบบ")
     duration_args(start)
+    story_source(start)
     show=cmd.add_parser("preview",help="รับภาพต้นฉบับจาก imagegen เท่านั้น")
     show.add_argument("folder",type=Path)
     source=show.add_mutually_exclusive_group(required=True)

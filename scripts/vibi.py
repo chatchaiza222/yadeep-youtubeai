@@ -23,10 +23,20 @@ def api(path,key=None,data=None):
         with urllib.request.build_opener(NoRedirect).open(req,timeout=40) as response:
             return json.loads(response.read(16000000))
     except urllib.error.HTTPError as e:
-        reason={401:"คีย์ใช้ไม่ได้ กรุณาตั้งใหม่",402:"ตรวจเครดิต",403:"ตรวจสิทธิ์",429:"ถึงขีดจำกัด กรุณารอก่อน"}.get(e.code,"ตรวจสถานะที่ Vibi")
+        reason={401:"คีย์ใช้ไม่ได้ กรุณาตั้งใหม่",402:"เครดิตไม่พอ หยุดพากย์และเก็บงานเดิมไว้ เติมเครดิตแล้วทำต่อได้",403:"ตรวจสิทธิ์",429:"ถึงขีดจำกัด กรุณารอก่อน"}.get(e.code,"ตรวจสถานะที่ Vibi")
         raise ValueError(f"Vibi HTTP {e.code} · {reason}") from None
     except (ValueError,OSError):
         raise ValueError("ติดต่อ Vibi ไม่สำเร็จหรือไม่ได้รับ JSON") from None
+
+def balance(key=None):
+    from decimal import Decimal,InvalidOperation
+    profile=api("/auth/me",key)
+    try:
+        value=Decimal(str(profile.get("credit_balance")))
+        if not value.is_finite():raise InvalidOperation
+        return value
+    except (AttributeError,InvalidOperation):
+        raise ValueError("ตรวจยอดเครดิต Vibi ไม่ได้ ยังไม่ส่งบทพากย์") from None
 
 VOICE_ID = re.compile(r"[A-Za-z0-9_-]{5,120}")
 MODELS = {"minimax":("speech-2.8-turbo","Thai"),"elevenlabs":("eleven_v4_turbo","th"),"capcut":("capcut","th")}

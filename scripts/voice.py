@@ -141,9 +141,13 @@ def prepare_edge(scenes,cache,temp,rounds,workers=3):
         print("รอเสียงเปรมวดี",wait,"วินาที เฉพาะช่วง",numbers,flush=True)
         time.sleep(wait)
 
-def produce(args):
+def produce(args,draft_output=None):
     d=args.project.resolve()
     data=verify_plan(d)
+    import vibi_key
+    # Look up this OS user's credentials afresh. Never persist keys in projects.
+    key=vibi_key.get()
+    print("พบคีย์ Vibi ในเครื่อง" if key else "ยังไม่มีคีย์ Vibi ในเครื่อง",flush=True)
     if args.show_plan:
         from premium_plan import choose
         if args.mode not in (None,"vibi","premium"):raise ValueError("--show-plan ใช้กับแผนพรีเมียม Vibi")
@@ -152,27 +156,27 @@ def produce(args):
         return
     set_project_temp(d)
     if not shutil.which("ffmpeg"):raise ValueError("ต้องมี FFmpeg เพื่อประกอบเสียง")
+    if args.final and (args.preview or args.mode=="demo"):
+        raise ValueError("แยกการลองฟังฉากแรกออกจากการพากย์ฉบับจริง")
     if not args.mode:
-        question=("อยากใช้เสียงพรีเมียม Vibi (แนะนำ เลือกรุ่นอัตโนมัติ ต้องมี API Key และใช้เครดิต) หรือลองเดโมฟรีจากฉากแรกก่อนครับ?\n"
-                  "1 พรีเมียม  2 เดโมฉากแรก  3 ใช้เสียงเดโมทั้งเรื่องเมื่อไม่มีคีย์")
-        if not sys.stdin.isatty():raise ValueError(question+" · เลือก --mode premium, demo หรือ free")
-        args.mode={"1":"premium","2":"demo","3":"free"}.get(input(question+"\n> ").strip())
-        if not args.mode:raise ValueError("ยังไม่ได้เลือกเสียง")
+        if not args.final:
+            raise ValueError("คลิปตัวอย่างใช้ render.py --draft เมื่อยืนยันคลิปแล้วใช้ voice.py PROJECT --final")
+        args.mode="premium"
     if args.mode=="vibi":args.mode="premium"
     if args.premium_only and args.mode!="premium":raise ValueError("--premium-only ใช้กับ --mode premium เท่านั้น")
     if args.mode=="demo":
         args.mode="free"
         args.preview=True
     if args.mode=="premium":
-        import vibi_key
-        if not vibi_key.get():
-            if args.premium_only:
-                raise ValueError("ยังไม่มี API Key ของ Vibi ตั้งค่าผ่าน python -B -X utf8 scripts/vibi_key.py set --gui")
-            print("ไม่พบ API Key ของ Vibi จึงใช้เสียงเดโมไทยแทน ไม่มีการใช้เครดิต",flush=True)
-            args.mode="free"
-            args.voice=None
-    if args.mode in ("premium","elevenlabs") and not args.confirm_credits:
-        raise ValueError("ยังไม่ส่งบท ต้องได้รับอนุญาตใช้เครดิตตามขอบเขตแล้วระบุ --confirm-credits")
+        if not key:
+            raise ValueError("ยังไม่มี API Key ของ Vibi เก็บเดโมไว้ ตั้งค่าครั้งแรกด้วย scripts/vibi_key.py set --gui หรือเลือก --mode free")
+        if not (args.final or args.confirm_credits):
+            raise ValueError("หลังยืนยันตัวอย่างใช้ --final เพื่อทำฉบับจริง")
+        import vibi
+        if vibi.balance(key)<=0:
+            raise ValueError("เครดิต Vibi หมดแล้ว หยุดพากย์ เก็บเดโมและงานที่ทำไว้ เติมเครดิตแล้วใช้คำสั่งเดิมได้เลย")
+    if args.mode=="elevenlabs" and not args.confirm_credits:
+        raise ValueError("ใช้ --confirm-credits เฉพาะเมื่ออนุญาตให้ใช้เครดิต ElevenLabs โดยตรง")
     scenes=data["scenes"][:1] if args.preview else data["scenes"]
     if args.mode=="premium":
         import vibi
@@ -209,7 +213,7 @@ def produce(args):
         if not 0<=float(s.get("pause",.25))<=30:raise ValueError("pause ต้องอยู่ระหว่าง 0 ถึง 30 วินาที")
         if args.mode in ("premium","elevenlabs") and len(s["say"].strip())>5000:
             raise ValueError("แต่ละฉากต้องไม่เกิน 5,000 ตัวอักษร")
-    out=d/("preview" if args.preview else "audio")
+    out=draft_output if draft_output is not None else d/("preview" if args.preview else "audio")
     cache=d/".voice-cache"
     out.mkdir(exist_ok=True)
     cache.mkdir(exist_ok=True)
@@ -261,11 +265,15 @@ def produce(args):
         from voice_history import remember
         remember(d,selection)
     print(f"{out/'voice.wav'} · {total/RATE:.2f} วินาที")
-if __name__=="__main__":
+def narrate_draft(project,output):
+    """Generate all demo beats separately from existing final audio."""
+    produce(make_parser().parse_args([str(project),"--mode","free"]),draft_output=output)
+
+def make_parser():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("project",type=Path)
     p.add_argument("--mode",choices=["premium","vibi","demo","free","edge","local","elevenlabs"],
-        help="premium แนะนำ ต้องมีคีย์ Vibi หากไม่มีจะใช้เสียงเดโมไทยแทน · demo เฉพาะฉากแรก · free เดโมทั้งบท · edge เปรมวดีสำหรับงานเดิม")
+        help="premium ใช้คีย์ Vibi ที่บันทึกไว้ · demo เฉพาะฉากแรก · free เดโมทั้งบท · edge เปรมวดีสำหรับงานเดิม")
     p.add_argument("--premium-only",action="store_true",help="หยุดถ้าไม่มีคีย์ Vibi ห้ามส่งบทไปทำเดโม")
     p.add_argument("--edge-workers",type=int,choices=(1,2,3,4),default=3,help="จำนวนช่วงเสียงเปรมวดีที่พากย์พร้อมกัน ปกติ 3")
     p.add_argument("--wait-free",action="store_true",help="รอเสียงเปรมวดีโดยลองเฉพาะช่วงที่ยังขาด สูงสุด 15 รอบ")
@@ -275,5 +283,9 @@ if __name__=="__main__":
         help="Vibi เลือกรุ่นและเสียงตามบท เลี่ยงเสียงที่เพิ่งใช้ · Speech 2.8 Turbo หรือ Eleven v4 Turbo")
     p.add_argument("--show-plan",action="store_true",help="แสดงรุ่นและเสียงที่ระบบเลือกในเครื่อง ไม่ใช้คีย์หรือเครดิต")
     p.add_argument("--confirm-credits",action="store_true")
-    try:produce(p.parse_args())
+    p.add_argument("--final",action="store_true",help="พากย์ฉบับจริงหลังยืนยันเดโม ใช้ Vibi อัตโนมัติเมื่อมีคีย์และเครดิต")
+    return p
+
+if __name__=="__main__":
+    try:produce(make_parser().parse_args())
     except (OSError,ValueError,KeyError,subprocess.SubprocessError) as e:sys.exit(str(e))

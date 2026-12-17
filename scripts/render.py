@@ -68,17 +68,27 @@ def render(args):
                     raise ValueError("พบภาพคอนเซปต์ใน media ให้ใช้เฉพาะชิ้นส่วนแยกและสร้างการเคลื่อนไหวตามเดโม")
     voice=work/"audio/voice.wav"
     clock=work/"audio/timing.json"
-    draft=args.draft or (not args.voice_only and not voice.exists() and not clock.exists())
+    draft=args.silent_draft or args.draft or (not args.voice_only and not voice.exists() and not clock.exists())
     fps=args.fps or (12 if draft else 30)
     if draft:
-        timing=preview_timing(plan,fps)
         output=work/"drafts"/datetime.now().strftime("%Y%m%d-%H%M%S-%f")
         output.mkdir(parents=True,exist_ok=False)
+        if args.silent_draft or args.check:
+            timing=preview_timing(plan,fps)
+        else:
+            if args.offline:
+                raise ValueError("เดโมใช้บริการออนไลน์ ใช้ --silent-draft หากต้องการฉบับเงียบแบบออฟไลน์")
+            from voice import narrate_draft
+            narrate_draft(work,output)
+            timing=load(output/"timing.json")
+            if not timing.get("isDemo") or len(timing["scenes"])!=len(plan["scenes"]):
+                raise ValueError("เสียงเดโมไม่ครบทุกฉาก")
+            timing.update(draft=True,frameCount=math.ceil(timing["seconds"]*fps),fps=fps)
         save(output/"timing.json",timing)
     else:
         output=work
         if not voice.is_file() or not clock.is_file():
-            raise ValueError("ไฟล์พากย์และเวลาไม่ครบ ใช้ --draft เพื่อสร้างฉบับเงียบ")
+            raise ValueError("ไฟล์พากย์และเวลาไม่ครบ ใช้ --draft เพื่อสร้างคลิปเดโม")
         timing=load(clock)
         from demo_tts import announce
         announce(timing)
@@ -87,7 +97,7 @@ def render(args):
             raise ValueError("บทหรือซับเปลี่ยนไป ใช้ --draft ตรวจภาพก่อนจัดเวลาเสียงใหม่")
     aspects=["16:9","9:16"] if args.aspect=="both" else [args.aspect or plan["aspect"]]
     set_project_temp(work)
-    track=work/"audio/voice.wav"
+    track=output/"voice.wav" if draft else voice
     if not draft and not args.check and not args.voice_only and (work/"sound.json").is_file():
         from sound import mix
         if load(work/"sound.json")["mode"]!="off":
@@ -113,7 +123,11 @@ def render(args):
                     command=["ffmpeg","-nostdin","-v","error","-y","-f","image2pipe","-framerate",str(fps),
                              "-vcodec","mjpeg","-i","pipe:0"]
                     if draft:
-                        command+=["-an","-c:v","libx264","-crf","21","-preset","veryfast","-pix_fmt","yuv420p"]
+                        if args.silent_draft:
+                            command+=["-an"]
+                        else:
+                            command+=["-i",str(track),"-c:a","aac","-b:a","160k"]
+                        command+=["-c:v","libx264","-crf","21","-preset","veryfast","-pix_fmt","yuv420p"]
                     else:
                         command+=["-i",str(track),"-c:v","libx264","-crf","18","-preset","veryfast",
                                   "-pix_fmt","yuv420p","-c:a","aac","-b:a","224k","-shortest"]
@@ -129,19 +143,23 @@ def render(args):
                     finally:
                         if proc.poll() is None:proc.kill();proc.wait()
                         if tmp.exists():tmp.unlink()
-                    print("ฉบับเงียบ" if draft else "วิดีโอ",video,flush=True)
-        if draft and not args.check:print("ส่ง MP4 ให้ผู้ใช้ดู รอยืนยันภาพก่อนพากย์หรือใส่เสียงประกอบ")
+                    print("ฉบับเงียบ" if args.silent_draft else "คลิปเสียงเดโม" if draft else "วิดีโอ",video,flush=True)
+        if draft and not args.check:
+            from demo_tts import announce
+            announce(timing)
+            print("ส่ง MP4 ให้ผู้ใช้ตรวจ รอผ่านก่อนทำเสียงจริง เพลง และเอฟเฟกต์")
         b.close()
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("project",type=Path)
     p.add_argument("--aspect",type=lambda v:v if v=="both" else parse_aspect(v))
-    p.add_argument("--fps",type=int,choices=[12,15,24,25,30,60],help="ฉบับเงียบใช้ 12 เฟรมต่อวินาที ไฟล์จริงใช้ 30")
+    p.add_argument("--fps",type=int,choices=[12,15,24,25,30,60],help="ฉบับตัวอย่างใช้ 12 เฟรมต่อวินาที ไฟล์จริงใช้ 30")
     p.add_argument("--check",action="store_true")
     p.add_argument("--library",type=Path,help="ตำแหน่งคลัง Lemo หรือ ZIP ของเจ้าของคลัง")
     p.add_argument("--offline",action="store_true",help="มิกซ์เฉพาะไฟล์เสียงในโปรเจกต์และเสียงที่ติดสกิล")
     mode=p.add_mutually_exclusive_group()
-    mode.add_argument("--draft",action="store_true",help="ทำ MP4 เงียบตามเวลาที่กำหนด ข้ามพากย์ เพลง และเอฟเฟกต์")
+    mode.add_argument("--draft",action="store_true",help="ทำ MP4 พร้อมเสียงเดโมไทยเต็มเรื่อง ข้ามเพลงและเอฟเฟกต์")
+    mode.add_argument("--silent-draft",action="store_true",help="ทำฉบับเงียบเฉพาะเมื่อผู้ใช้ขอ")
     mode.add_argument("--voice-only",action="store_true",help="ใช้เสียงพากย์ต้นฉบับโดยข้าม sound.json")
     try:render(p.parse_args())
     except (KeyError,ValueError,OSError,RuntimeError,zipfile.BadZipFile,BrowserError,subprocess.CalledProcessError) as e:sys.exit(str(e))

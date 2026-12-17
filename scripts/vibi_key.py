@@ -82,11 +82,16 @@ def prompt(gui):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("command",choices=["set","status","forget","check"])
+    p.add_argument("command",choices=["set","status","forget","check","balance"])
     p.add_argument("--gui",action="store_true")
     args=p.parse_args()
     if args.command=="status":
         print(status())
+    elif args.command=="balance":
+        from vibi import balance
+        key=get()
+        if not key:print("ยังไม่มีคีย์ Vibi")
+        else:print("Vibi มีเครดิตพร้อมใช้" if balance(key)>0 else "เครดิต Vibi หมดแล้ว")
     elif args.command=="forget":
         vault("delete")
         print("ลบคีย์ Vibi ในคลังของบัญชีนี้แล้ว")
