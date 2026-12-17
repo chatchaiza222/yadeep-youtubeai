@@ -68,9 +68,9 @@ def rank(row, tone, recent, seed, speaker):
     distances = [i for i,(p,ids) in enumerate(recent) if row["provider"] == p and vid in ids]
     gap = distances[0] if distances else history.LIMIT
     fit = suitability(row, tone)
-    # Prefer a suitable fresh voice. Among comparable matches, rotate before reusing.
-    return (gap >= history.WINDOW, min(gap, history.WINDOW), fit > 0, -len(distances),
-            fit, gap, history.digest([seed, speaker, vid]))
+    # Prefer a fitting voice, then rotate among comparable speakers.
+    return (fit > 0, gap >= history.WINDOW, fit, min(gap, history.WINDOW),
+            -len(distances), gap, history.digest([seed, speaker, vid]))
 
 
 def choose(plan, provider="auto", voice=None, project=None, *, pin=False):
@@ -132,23 +132,8 @@ def choose(plan, provider="auto", voice=None, project=None, *, pin=False):
     elif known:
         provider = known.pop()
         reason = "เลือกตามรหัสเสียงในคลัง"
-    elif profile == "variety" or (profile == "auto" and len(roles) > 1):
-        provider = "elevenlabs"
-        reason = "มีหลายบทบาท" if len(roles) > 1 else "ต้องการโทนเสียงที่หลากหลาย"
-    elif profile == "fast":
-        provider, reason = "minimax", "เน้นความเร็วตามที่ระบุ"
-    elif tones[roles[0]] == "dramatic":
-        provider, reason = "elevenlabs", "เลือกเสียงเฉพาะทางสำหรับบทลึกลับหรือตื่นเต้น"
-    elif len(recent) >= 2 and all(p == "minimax" for p, _ in recent[:2]):
-        provider, reason = "elevenlabs", "เพิ่มความหลากหลายหลังใช้ Speech 2.8 Turbo สองโปรเจกต์"
     else:
-        used = {v for p, ids in recent[:history.WINDOW] if p == "minimax" for v in ids}
-        fresh = [r for r in rows if r["provider"] == "minimax" and r["group"] == "ไทย"
-                 and r["id"] not in used and suitability(r, tones[roles[0]])]
-        if fresh:
-            provider, reason = "minimax", "มีเสียงที่เข้ากับบทและเน้นความเร็ว"
-        else:
-            provider, reason = "elevenlabs", "ขยายตัวเลือกเพื่อหาเสียงที่เหมาะและไม่ซ้ำ"
+        provider, reason = "elevenlabs", "ElevenLabs ค่าเริ่มต้น เลือกเสียงไทยตามบทและอารมณ์"
     names = {r["id"]:r["name"] for r in rows if r["provider"] == provider}
     if provider == "capcut" and len(assigned) != len(roles):
         raise ValueError("ระบุรหัสเสียง CapCut ให้ครบทุกบทบาท")

@@ -116,7 +116,7 @@ def doctor():
     import vibi_key
     from voice_catalog import catalog as all_voices
     print("พรีเมียม Vibi (แนะนำ ต้องมี API Key และใช้เครดิต)",vibi_key.status())
-    print("เลือกรุ่นและเสียงอัตโนมัติ · Speech 2.8 Turbo / Eleven v4 Turbo · เลี่ยงเสียงซ้ำ 5 โปรเจกต์ล่าสุด")
+    print("ElevenLabs · Eleven v4 Turbo ค่าเริ่มต้น เลือกเสียงและอารมณ์อัตโนมัติ · เลี่ยงเสียงซ้ำ 5 โปรเจกต์ล่าสุด")
     print("เดโมฟรี · tts-api.netlify.app · ไทย 1.3 เท่า · ต้องใช้อินเทอร์เน็ต ไม่ใช้คีย์")
     try:
         edge_client()

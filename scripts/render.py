@@ -92,6 +92,9 @@ def render(args):
         timing=load(clock)
         from demo_tts import announce
         announce(timing)
+        import delivery
+        if timing.get("deliverySignature") and timing["deliverySignature"]!=delivery.signature(plan):
+            raise ValueError("อารมณ์ ผู้พูด หรือบทเปลี่ยนไป กรุณาจัดเสียงให้ตรงแผนก่อนเรนเดอร์")
         body=[[s.get(k) for k in ("say","caption","pause")] for s in plan["scenes"]]
         if hashlib.sha256(json.dumps(body).encode()).hexdigest()!=timing["signature"]:
             raise ValueError("บทหรือซับเปลี่ยนไป ใช้ --draft ตรวจภาพก่อนจัดเวลาเสียงใหม่")

@@ -26,7 +26,7 @@ body:has(#notice:not([hidden])) main{padding-bottom:270px}
 </style></head>
 <body><header><strong><span>▶</span>ยาดีฟ</strong><small>คลังเสียง · YouTube AI</small></header>
 <main><h1>เลือก<i>เสียงพากย์</i></h1>
-<p>ฟังตัวอย่างในเครื่อง แล้วคัดลอกคำสั่งไปวางในแชตได้เลย<br>AI เลือกรุ่นและคนพากย์ให้ตามบท พร้อมเลี่ยงเสียงจาก 5 คลิปล่าสุด<br><b>Speech 2.8 Turbo</b> เน้นความเร็ว · <b>Eleven v4 Turbo</b> มีเสียงให้เลือกหลากหลาย<br>พรีเมียมต้องมี API Key และใช้เครดิต Vibi ถ้ายังไม่มีคีย์ ลองเดโมฉากแรกได้ฟรี</p>
+<p>ฟังตัวอย่างแล้วคัดลอกคำสั่งไปวางในแชตได้เลย<br>เสียงพรีเมียมเริ่มด้วย <b>ElevenLabs · Eleven v4 Turbo</b> เลือกคนพากย์ตามบทและกำกับอารมณ์รายฉาก ใช้ MiniMax เมื่อเลือกโคลนเสียง</p>
 <div class="summary"><button id="automatic" class="play">คัดลอกคำสั่งให้ AI เลือกเสียง</button></div>
 <div class="filters">
 <input id="q" type="search" placeholder="ค้นหาชื่อ แนวพากย์ หรือรหัสเสียง" aria-label="ค้นหาเสียง">
@@ -60,7 +60,7 @@ async function copyChoice(cmd,label){
  try{await navigator.clipboard.writeText(cmd);$("status").textContent="คัดลอกแล้ว · "+label+" · วางในแชตได้เลย"}
  catch{$("manual").value=cmd;$("manual").hidden=false;$("manual").select();$("status").textContent="เลือกคำสั่งแล้ว กดคัดลอกได้เลย"}
 }
-$("automatic").onclick=()=>copyChoice("$yadeep-youtubeai ใช้พรีเมียม Vibi ให้ AI เลือกรุ่นและคนพากย์ตามบท เลี่ยงเสียงที่เพิ่งใช้ แจ้งจำนวนช่วงก่อนใช้เครดิต","AI เลือกรุ่นและเสียง");
+$("automatic").onclick=()=>copyChoice("$yadeep-youtubeai ใช้พรีเมียม Vibi ใช้ ElevenLabs ให้ AI เลือกคนพากย์ตามบท เลี่ยงเสียงที่เพิ่งใช้ กำกับอารมณ์เสียงให้เหมาะกับทุกฉาก","AI เลือกรุ่นและเสียง");
 function display(){
  const [q,provider,gender,group]=options.map(el=>el.value.trim());
  $("voices").replaceChildren();

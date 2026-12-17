@@ -8,19 +8,24 @@ UA="Yadeep-YouTubeAI/1.0"
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):return None
 
-def api(path,key=None,data=None):
+def api(path,key=None,data=None,*,multipart=None):
     key=key or vibi_key.get()
     if not key:raise ValueError("ต้องตั้งคีย์ Vibi ก่อน ใช้ scripts/vibi_key.py set --gui")
     if not re.fullmatch(r"[A-Za-z0-9._-]{12,512}",key):raise ValueError("รูปแบบคีย์ไม่ถูกต้อง")
     if not path.startswith("/") or path.startswith("//"):raise ValueError("พาธ API ไม่ถูกต้อง")
     headers={"xi-api-key":key,"User-Agent":UA,"Accept":"application/json"}
     body=None
-    if data is not None:
+    if multipart:
+        if path!="/minimax/voices/clone" or not isinstance(data,bytes) or not re.fullmatch(r"multipart/form-data; boundary=[A-Za-z0-9-]+",multipart):
+            raise ValueError("รูปแบบข้อมูลเสียงไม่ถูกต้อง")
+        body=data
+        headers["Content-Type"]=multipart
+    elif data is not None:
         body=json.dumps(data,ensure_ascii=False).encode()
         headers["Content-Type"]="application/json"
     req=urllib.request.Request(ORIGIN+"/v1"+path,headers=headers,data=body)
     try:
-        with urllib.request.build_opener(NoRedirect).open(req,timeout=40) as response:
+        with urllib.request.build_opener(NoRedirect).open(req,timeout=150 if multipart else 40) as response:
             return json.loads(response.read(16000000))
     except urllib.error.HTTPError as e:
         reason={401:"คีย์ใช้ไม่ได้ กรุณาตั้งใหม่",402:"เครดิตไม่พอ หยุดพากย์และเก็บงานเดิมไว้ เติมเครดิตแล้วทำต่อได้",403:"ตรวจสิทธิ์",429:"ถึงขีดจำกัด กรุณารอก่อน"}.get(e.code,"ตรวจสถานะที่ Vibi")
@@ -79,7 +84,7 @@ def fetch_audio(url, destination, key=None):
             raise ValueError("ติดต่อคลังไฟล์เสียงไม่ได้") from None
     raise ValueError("เปลี่ยนที่อยู่ไฟล์เสียงหลายครั้งเกินไป")
 
-def synthesize(text,voice,provider,temp,receipt):
+def synthesize(text,voice,provider,temp,receipt,*,voice_settings):
     if not VOICE_ID.fullmatch(voice) or provider not in MODELS:
         raise ValueError("รหัสเสียงหรือบริการไม่ถูกต้อง")
     if not 1<=len(text)<=5000:raise ValueError("แบ่งบทให้สั้นลงก่อนส่ง Vibi")
@@ -90,7 +95,7 @@ def synthesize(text,voice,provider,temp,receipt):
         # An ambiguous response must not cause a second charged request.
         with receipt.open("x",encoding="utf-8") as f:f.write("submitting")
         payload=dict(text=text,model_id=model,provider=provider,language_code=language,export_transcript=False)
-        if provider=="elevenlabs":payload["voice_settings"]={"stability":0.5,"speed":1.0}
+        payload["voice_settings"]=voice_settings
         try:
             response=api("/text-to-speech/"+voice,key,payload)
         except ValueError as exc:
@@ -115,8 +120,6 @@ def synthesize(text,voice,provider,temp,receipt):
             if not link:raise ValueError("Vibi ยังไม่คืนที่อยู่ไฟล์เสียง เรียกคำสั่งเดิมเพื่อเช็กงาน")
             raw=temp/"vibi.mp3"
             fetch_audio(link,raw,key)
-            cost=reply.get("credits_deducted")
-            if isinstance(cost,(int,float)):print("Vibi ใช้",cost,"เครดิต")
             return raw
         if state=="failed":raise ValueError("งาน Vibi ล้มเหลว ตรวจใน Vibi ก่อนส่งงานใหม่")
         if state not in ("pending","processing","queued","running"):

@@ -3,6 +3,7 @@ import asyncio, time, argparse, hashlib, json, os, re, shutil, subprocess, sys, 
 from pathlib import Path
 from yadeep import save,verify_plan,set_project_temp
 import demo_tts
+import delivery
 RATE=48000
 WIN=["powershell.exe","-NoProfile","-NonInteractive","-File",str(Path(__file__).with_name("thai-voice.ps1"))]
 MODEL="eleven_v3"
@@ -60,13 +61,13 @@ def local(text,voice,d):
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):return None
 
-def eleven(text,voice,d):
+def eleven(text,voice,d,settings):
     key=os.environ.get("ELEVENLABS_API_KEY","").strip()
     if not key or not re.fullmatch(r"[A-Za-z0-9_-]{5,100}",voice):
         raise ValueError("ยังไม่มี ELEVENLABS_API_KEY หรือ ELEVENLABS_VOICE_ID ที่ถูกต้อง ใช้ --mode free ได้")
     if len(text)>5000:raise ValueError("แบ่งบทให้สั้นลงก่อนส่ง ElevenLabs")
     url="https://api.elevenlabs.io/v1/text-to-speech/"+voice+"?output_format=mp3_44100_128"
-    payload=json.dumps(dict(text=text,model_id=MODEL,language_code="th"),ensure_ascii=False).encode()
+    payload=json.dumps(dict(text=text,model_id=MODEL,language_code="th",voice_settings=settings),ensure_ascii=False).encode()
     req=urllib.request.Request(url,data=payload,headers={"xi-api-key":key,"Content-Type":"application/json","Accept":"audio/mpeg"})
     try:
         with urllib.request.build_opener(NoRedirect).open(req,timeout=90) as res:
@@ -147,7 +148,17 @@ def produce(args,draft_output=None):
     import vibi_key
     # Look up this OS user's credentials afresh. Never persist keys in projects.
     key=vibi_key.get()
-    print("พบคีย์ Vibi ในเครื่อง" if key else "ยังไม่มีคีย์ Vibi ในเครื่อง",flush=True)
+    cues=delivery.score(data)
+    for i,cue in enumerate(cues,1):
+        print(f"ช่วง {i} · {cue['label']} · จังหวะ {cue['speed']:.2f}× · พัก {cue['pause']:.2f} วินาที")
+    clone_mode=args.mode=="clone" or args.clone_id is not None
+    if clone_mode:
+        if args.voice or args.provider not in ("auto","minimax") or args.mode not in ("clone","premium","vibi",None):
+            raise ValueError("โหมดโคลนใช้ MiniMax เท่านั้น ระบุ --clone-id แทน --voice")
+        from clone import selected
+        args.provider="minimax"
+        args.mode="premium"
+        args.voice=selected(d,args.clone_id,check=False)
     if args.show_plan:
         from premium_plan import choose
         if args.mode not in (None,"vibi","premium"):raise ValueError("--show-plan ใช้กับแผนพรีเมียม Vibi")
@@ -170,13 +181,11 @@ def produce(args,draft_output=None):
     if args.mode=="premium":
         if not key:
             raise ValueError("ยังไม่มี API Key ของ Vibi เก็บเดโมไว้ ตั้งค่าครั้งแรกด้วย scripts/vibi_key.py set --gui หรือเลือก --mode free")
-        if not (args.final or args.confirm_credits):
-            raise ValueError("หลังยืนยันตัวอย่างใช้ --final เพื่อทำฉบับจริง")
         import vibi
+        if clone_mode:
+            selected(d,args.voice,check=True)
         if vibi.balance(key)<=0:
             raise ValueError("เครดิต Vibi หมดแล้ว หยุดพากย์ เก็บเดโมและงานที่ทำไว้ เติมเครดิตแล้วใช้คำสั่งเดิมได้เลย")
-    if args.mode=="elevenlabs" and not args.confirm_credits:
-        raise ValueError("ใช้ --confirm-credits เฉพาะเมื่ออนุญาตให้ใช้เครดิต ElevenLabs โดยตรง")
     scenes=data["scenes"][:1] if args.preview else data["scenes"]
     if args.mode=="premium":
         import vibi
@@ -209,9 +218,10 @@ def produce(args,draft_output=None):
         name=args.voice or voices[0]
         if name not in voices:raise ValueError("เลือกชื่อเสียงจาก "+", ".join(voices))
     print("เสียง",engine,name,"·",len(scenes),"ช่วง",flush=True)
-    for s in scenes:
+    for pos,s in enumerate(scenes):
         if not 0<=float(s.get("pause",.25))<=30:raise ValueError("pause ต้องอยู่ระหว่าง 0 ถึง 30 วินาที")
-        if args.mode in ("premium","elevenlabs") and len(s["say"].strip())>5000:
+        service=selection.provider if args.mode=="premium" else args.mode
+        if args.mode in ("premium","elevenlabs") and len(delivery.spoken(service,s["say"].strip(),cues[pos]))>5000:
             raise ValueError("แต่ละฉากต้องไม่เกิน 5,000 ตัวอักษร")
     out=draft_output if draft_output is not None else d/("preview" if args.preview else "audio")
     cache=d/".voice-cache"
@@ -230,16 +240,29 @@ def produce(args,draft_output=None):
                 if args.mode=="premium":
                     speaker=selection.speakers[idx]
                     name=selection.voices[speaker]
-                path=pcm_path(cache,"free" if args.mode=="edge" else args.mode,engine,name,text)  # Preserve older Edge caches.
+                cue=cues[idx]
+                provider=selection.provider if args.mode=="premium" else args.mode
+                settings=delivery.settings(provider,cue) if args.mode in ("premium","elevenlabs") else {}
+                spoken=delivery.spoken(provider,text,cue)
+                # Cache by the actual audio request. Pauses and local tempo only affect assembly.
+                cache_engine=engine+"|"+json.dumps(settings,sort_keys=True) if settings else engine
+                path=pcm_path(cache,"free" if args.mode=="edge" else args.mode,cache_engine,name,spoken)
+                if settings and not path.exists():
+                    old=pcm_path(cache,args.mode,engine,name,text)
+                    if old.with_suffix(".job").exists() and not old.exists():
+                        raise ValueError("มีงานเสียงรุ่นก่อนค้างอยู่ ตรวจสถานะก่อนพากย์ใหม่เพื่อเลี่ยงค่าใช้จ่ายซ้ำ")
                 if not path.is_file():
                     if args.mode=="premium":
-                        raw=vibi.synthesize(text,name,selection.provider,temp,path.with_suffix(".job"))
+                        raw=vibi.synthesize(spoken,name,selection.provider,temp,path.with_suffix(".job"),voice_settings=settings)
+                    elif args.mode=="elevenlabs":
+                        raw=eleven(spoken,name,temp,settings)
                     else:
-                        raw={"elevenlabs":eleven,"free":demo_tts.synthesize,"edge":edge,"local":local}[args.mode](text,name,temp)
+                        raw={"free":demo_tts.synthesize,"edge":edge,"local":local}[args.mode](text,name,temp)
                     cache_audio(raw,path,temp)
                 pcm=path.read_bytes()
+                if not settings:pcm=delivery.shape(pcm,cue,RATE)
                 start=total/RATE
-                pause=float(s.get("pause",0.25))
+                pause=cue["pause"]
                 if not 0<=pause<=30:raise ValueError("pause ต้องอยู่ระหว่าง 0 ถึง 30 วินาที")
                 wav.writeframes(pcm)
                 total+=len(pcm)//2
@@ -247,13 +270,16 @@ def produce(args,draft_output=None):
                 silence=round(RATE*pause)
                 wav.writeframes(bytes(silence*2))
                 total+=silence
-                timeline.append(dict(start=start,end=total/RATE,speechEnd=speech_end,caption=caption))
+                timeline.append(dict(start=start,end=total/RATE,speechEnd=speech_end,caption=caption,emotion=cue["emotion"],pause=pause,
+                                     voiceSettings=settings,tempoFactor=cue["speed"]))
                 if args.mode=="premium":timeline[-1].update(speaker=speaker,voice=name)
                 srt.append(f"{idx+1}\n{stamp(start)} --> {stamp(total/RATE)}\n{caption}\n\n")
                 print(f"ฉาก {idx+1} · {total/RATE-start:.2f} วินาที",flush=True)
         (temp/"voice.wav").replace(out/"voice.wav")
     signature=hashlib.sha256(json.dumps([[s.get(k) for k in ("say","caption","pause")] for s in scenes]).encode()).hexdigest()
     timing=dict(mode=args.mode,engine=engine,voice=name,signature=signature,seconds=total/RATE,scenes=timeline)
+    timing["deliverySignature"]=delivery.signature(data)
+    if clone_mode:timing["cloned"]=True
     if args.mode=="premium":
         timing.update(provider=selection.provider,model=selection.model,speakerVoices=selection.voices,
                       voice=timeline[0]["voice"] if len(set(selection.voices.values()))==1 else "multiple")
@@ -261,7 +287,7 @@ def produce(args,draft_output=None):
         timing.update(isDemo=True,notice=demo_tts.NOTICE,speed=demo_tts.SPEED,lang=demo_tts.LANG)
     save(out/"timing.json",timing)
     (out/"captions.srt").write_text("".join(srt),encoding="utf-8-sig")
-    if args.mode=="premium" and not args.preview:
+    if args.mode=="premium" and not args.preview and not clone_mode:
         from voice_history import remember
         remember(d,selection)
     print(f"{out/'voice.wav'} · {total/RATE:.2f} วินาที")
@@ -272,17 +298,18 @@ def narrate_draft(project,output):
 def make_parser():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("project",type=Path)
-    p.add_argument("--mode",choices=["premium","vibi","demo","free","edge","local","elevenlabs"],
+    p.add_argument("--mode",choices=["premium","vibi","clone","demo","free","edge","local","elevenlabs"],
         help="premium ใช้คีย์ Vibi ที่บันทึกไว้ · demo เฉพาะฉากแรก · free เดโมทั้งบท · edge เปรมวดีสำหรับงานเดิม")
     p.add_argument("--premium-only",action="store_true",help="หยุดถ้าไม่มีคีย์ Vibi ห้ามส่งบทไปทำเดโม")
     p.add_argument("--edge-workers",type=int,choices=(1,2,3,4),default=3,help="จำนวนช่วงเสียงเปรมวดีที่พากย์พร้อมกัน ปกติ 3")
     p.add_argument("--wait-free",action="store_true",help="รอเสียงเปรมวดีโดยลองเฉพาะช่วงที่ยังขาด สูงสุด 15 รอบ")
     p.add_argument("--preview",action="store_true",help="พากย์เฉพาะฉากแรก")
+    p.add_argument("--clone-id",help="UUID เสียง MiniMax ที่ได้รับอนุญาต โหมด clone ใช้เสียงที่สร้างในโปรเจกต์ได้โดยไม่ต้องระบุ")
     p.add_argument("--voice",help="รหัสเสียงพรีเมียม หรือชื่อเสียงในเครื่องเมื่อใช้ local")
     p.add_argument("--provider",choices=["auto","minimax","elevenlabs","capcut"],default="auto",
-        help="Vibi เลือกรุ่นและเสียงตามบท เลี่ยงเสียงที่เพิ่งใช้ · Speech 2.8 Turbo หรือ Eleven v4 Turbo")
+        help="เริ่มด้วย ElevenLabs เลือกเสียงให้เข้ากับบท ใช้ MiniMax สำหรับเสียงโคลน")
     p.add_argument("--show-plan",action="store_true",help="แสดงรุ่นและเสียงที่ระบบเลือกในเครื่อง ไม่ใช้คีย์หรือเครดิต")
-    p.add_argument("--confirm-credits",action="store_true")
+    p.add_argument("--confirm-credits",action="store_true",help=argparse.SUPPRESS)  # legacy, ignored
     p.add_argument("--final",action="store_true",help="พากย์ฉบับจริงหลังยืนยันเดโม ใช้ Vibi อัตโนมัติเมื่อมีคีย์และเครดิต")
     return p
 
