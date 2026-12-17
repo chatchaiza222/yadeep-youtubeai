@@ -1,0 +1,4 @@
+interface:
+  display_name: "ยาดีฟ YouTube AI"
+  short_description: "เลือกสัดส่วน ดูภาพเปิดพร้อมคำไทย 3 แบบ แล้วตรวจคลิปก่อนทำเสียง"
+  default_prompt: "เริ่มใช้ $yadeep-youtubeai"

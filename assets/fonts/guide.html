@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>เลือกฟอนต์ไทยให้คลิปของคุณ · ยาดีฟ YouTube AI</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6f1;color:#201e21;font:400 16px/1.55 "Anuphan",sans-serif}
+main,header>div{width:min(1180px,92%);margin:auto}
+header{border-bottom:1px solid #d6d1c7}
+header>div,.flex,.actions{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header>div{height:72px}
+.brand{display:inline-flex;gap:10px;align-items:center;font:700 22px/1.4 Prompt,sans-serif;letter-spacing:-.5px}
+.brand svg{width:32px;height:32px}
+header a{font-weight:600;color:inherit;text-underline-offset:5px}
+h1,h2,p,h3{margin:0}
+h1{font:700 clamp(28px,3.1vw,44px)/1.35 Prompt,sans-serif;margin:32px 0 22px;letter-spacing:-.025em}
+h2{font:600 28px/1.4 Prompt,sans-serif;letter-spacing:-.02em}
+input,button,select{color:inherit;font:inherit;min-width:0;max-width:100%;border:1px solid #d4cec4;background:#fff;border-radius:10px;min-height:43px;padding:8px 12px}
+select,button{cursor:pointer}
+select,input{width:100%;text-overflow:ellipsis}
+button{font-weight:600;background:transparent}
+button:hover{border-color:#242225;background:#ede9df}
+:focus-visible{outline:3px solid #3278c6;outline-offset:2px}
+label{display:block;color:#57514b;font-size:14px;font-weight:600;min-width:0}
+label input,label select{color:#171717;font-size:16px;font-weight:500;margin-top:5px}
+.desk{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(315px,1fr);gap:clamp(23px,3vw,46px)}
+#preview{container-type:inline-size;position:relative;overflow:hidden;border-radius:19px;aspect-ratio:16/9;background:var(--paper);isolation:isolate;color:var(--ink)}
+#headline{position:absolute;z-index:1;left:6.5%;top:39%;transform:translateY(-50%);width:52%;font-size:8.2cqw;line-height:1.25;overflow-wrap:anywhere;text-wrap:balance}
+#caption{position:absolute;z-index:1;bottom:9%;left:50%;transform:translateX(-50%);width:max-content;max-width:88%;padding:.24em .72em;background:#16131ff5;border-radius:.38em;color:#fff;line-height:1.48;text-align:center;font-size:3.2cqw;overflow-wrap:anywhere;text-wrap:balance}
+#art{position:absolute;right:0;top:0;width:100%;height:100%}
+#art>g{display:none}
+#preview[data-art="cat"] #cat,#preview[data-art="orbit"] #orbit,#preview[data-art="city"] #city,#preview[data-art="book"] #book,#preview[data-art="chart"] #chart{display:inline}
+#reason{margin-top:14px;line-height:1.65;color:#504b43;max-width:44em}
+.choices{display:flex;flex-direction:column;gap:15px}
+.field{display:grid;grid-template-columns:minmax(0,1fr) 94px;gap:10px}
+.chosen{font-weight:700;background:#fff;border-color:#aaa094}
+.actions button{white-space:nowrap}
+#copy{flex:1;background:#201e21;color:#fff;border-color:#201e21;display:flex;justify-content:center;align-items:center;gap:9px}
+#copy:hover{background:#483748}
+#copy svg{width:19px;height:19px}
+#custom{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+[hidden]{display:none!important}
+#status{font-size:14px;color:#396547;min-height:1.4em}
+#command{width:100%;font:inherit;min-height:130px}
+#gallery{margin:38px 0 70px;border-top:1px solid #d4cfc4;padding-top:32px}
+#sample{max-width:380px}
+#filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+#filters button{font-size:14px;padding:5px 14px;min-height:38px;border-radius:20px;white-space:nowrap}
+#filters button[aria-pressed=true]{background:#211f20;color:#fff;border-color:#211f20}
+#list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+article{border-radius:14px;padding:22px 22px 16px;background:white;border:1px solid #dfdbd3;display:flex;flex-direction:column;gap:6px}
+.name{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#5c544b;font:600 15px/1.35 Anuphan,sans-serif}
+.name small{font-size:13px;font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+.spec{font-size:clamp(28px,2.2vw,36px);line-height:1.45;padding:16px 0;overflow-wrap:anywhere}
+article h3{font-size:16px;line-height:1.5}
+.tip{font-size:14px;color:#635c53;line-height:1.6;flex:1;margin-bottom:10px}
+.pick{padding-top:12px;border-top:1px solid #e8e4dc;display:flex;gap:9px}
+.pick button{flex:1;padding:5px 8px;min-height:36px;font-size:14px}
+.pick [aria-pressed=true]{background:#ffe9b6;color:#654100;border-color:#edcd83}
+.count{font-size:16px;font-weight:500;margin-left:7px;color:#675f51}
+#edit[aria-expanded=true]{background:#fff}
+@media(max-width:950px){#list{grid-template-columns:repeat(2,minmax(0,1fr))}.desk{grid-template-columns:1.35fr 1fr;gap:20px}.choices{gap:10px}.actions{gap:6px}.actions button{font-size:14px}}
+@media(max-width:760px){.desk{grid-template-columns:minmax(0,1fr);gap:18px}.flex{align-items:start;flex-direction:column}#sample{max-width:none}.brand{font-size:18px}header>div{height:62px}header a{font-size:14px}h1{margin:22px 0 14px}#reason{font-size:15px;margin-top:10px}.actions{margin-top:5px}#gallery{margin-top:24px;padding-top:20px}#filters{margin:15px 0}#filters button{font-size:13px;padding:5px 10px}}
+@media(max-width:580px){#list{grid-template-columns:minmax(0,1fr)}article{padding:18px}.spec{font-size:30px}#filters{gap:5px}.brand svg{width:26px}.field{grid-template-columns:minmax(0,1fr) 85px}#preview{border-radius:12px}}
+</style>
+</head>
+<body>
+<header><div><span class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#f34d46" d="M3 5Q3 0 9 3L36 18Q40 20 36 23L9 38Q3 41 3 35V28L17 20L3 12Z"/><path fill="#ffac47" d="M4 3L26 15L17 20 3 12V5Z"/><path fill="#f34d46" d="M3 15L12 20 3 25Z"/></svg>ยาดีฟ YouTube AI</span><a href="#gallery">ดูทั้ง 34 ฟอนต์ ↓</a></div></header>
+<main>
+<h1>เลือกฟอนต์ไทยให้เข้ากับคลิป</h1>
+<section class="desk" aria-label="ลองจับคู่ฟอนต์">
+<div>
+<div id="preview" data-art="cat">
+<svg id="art" viewBox="0 0 800 450" aria-hidden="true">
+<defs>
+<path id="shine" d="M0-21Q2-2 17 0Q2 2 0 21Q-2 2-17 0Q-2-2 0-21" />
+<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.5" fill="currentColor"/></pattern>
+</defs>
+<g id="cat">
+<circle cx="656" cy="229" r="184" fill="#ffb552"/><circle cx="642" cy="220" r="169" fill="#ff9062"/>
+<g transform="rotate(8 622 194)" stroke="#312537" stroke-width="6" stroke-linecap="round">
+<path d="M508 158Q486 58 512 60L578 104Q621 93 667 107L735 60Q755 61 735 166C802 324 448 347 508 158" fill="#fff6da"/>
+<path d="M520 123L516 87 551 111M694 113L727 86 724 129" stroke="#ff9890" fill="#ff9890" stroke-linejoin="round"/>
+<path d="M588 106L593 126M620 102V124M651 106L646 124"/>
+<path d="M536 191L468 178M540 208H458M545 224L477 241M709 191L778 179M701 208H790M698 226L771 246"/>
+<ellipse cx="565" cy="182" rx="11" ry="16" fill="#312537"/><ellipse cx="677" cy="182" rx="11" ry="16" fill="#312537"/>
+<path d="M610 204L620 213L631 204Z" fill="#312537" stroke-linejoin="round"/><path d="M597 224Q615 236 620 217Q631 236 648 225" fill="none"/>
+<ellipse cx="556" cy="213" rx="16" ry="8" fill="#ffaea1" stroke="none"/><ellipse cx="686" cy="213" rx="16" ry="8" fill="#ffaea1" stroke="none"/>
+</g>
+<g fill="#fff"><use href="#shine" x="451" y="96"/><use href="#shine" x="492" y="310"/><use href="#shine" x="742" y="47"/></g>
+</g>
+<g id="orbit">
+<g fill="#fff9c9"><use href="#shine" x="477" y="75"/><use href="#shine" x="735" y="260"/><use href="#shine" x="697" y="45"/><use href="#shine" x="521" y="329"/></g>
+<g transform="rotate(-27 615 186)">
+<ellipse cx="615" cy="186" rx="202" ry="45" stroke="#f9aeff" stroke-width="20" fill="none"/>
+<circle cx="615" cy="186" r="122" fill="#fa6791"/>
+<clipPath id="p"><circle cx="615" cy="186" r="122"/></clipPath>
+<g clip-path="url(#p)"><path d="M455 141Q630 212 800 141V90H455Z" fill="#ff9264"/><path d="M455 131Q630 201 800 131" stroke="#ffd877" stroke-width="17" fill="none"/>
+<path d="M455 256Q630 302 800 245V349H455Z" fill="#a84cbb"/></g>
+<path d="M413 186A202 45 0 0 0 817 186" stroke="#fff0a3" stroke-width="20" fill="none"/></g>
+<circle cx="491" cy="143" r="22" fill="#44dcdb"/><circle cx="691" cy="338" r="12" fill="#4ec2ff"/>
+</g>
+<g id="city">
+<circle cx="657" cy="175" r="142" fill="var(--spot)"/><path fill="url(#dots)" opacity=".32" d="M612 36L762 7 812 110 806 265 714 307Z"/>
+<path fill="#252636" d="M423 402V252H489V169L562 134V266H605V88L665 55V281H698V170H759V248H807V451H423Z"/>
+<path fill="#575363" d="M562 134L582 156V288H562ZM666 55L683 83V289H666ZM454 416V290L510 270V430Z"/>
+<path fill="none" stroke="#f7e0b0" stroke-width="12" stroke-dasharray="7 16" d="M510 186V315M537 184V310M627 105V316M647 103V182M724 198V327"/>
+<path fill="#11121d" d="M364 450L402 302 513 348 568 296 679 328 719 304 810 273V450Z"/>
+</g>
+<g id="book">
+<circle cx="637" cy="195" r="159" fill="var(--spot)"/>
+<g transform="rotate(-9 614 190)"><path d="M470 112L620 134 759 112V294L620 319 470 294Z" fill="#b45030" stroke="#312441" stroke-width="9" stroke-linejoin="round"/>
+<path d="M484 85Q545 69 617 116Q687 70 747 85V270Q691 259 617 300Q549 257 484 270Z" fill="#fff4cb" stroke="#312441" stroke-width="7"/>
+<path d="M617 116V295M510 127L590 149M510 160L590 182M510 193L590 215M643 152L716 124M643 184L716 156M643 216L716 189" stroke="#493952" stroke-width="6" stroke-linecap="round"/></g><use href="#shine" x="468" y="65" fill="#fff8c8"/>
+</g>
+<g id="chart">
+<circle cx="644" cy="191" r="150" fill="var(--spot)" opacity=".33"/>
+<path d="M460 299H778" stroke="currentColor" stroke-width="6"/>
+<path d="M502 296V233M576 296V195M650 296V167M724 296V133" stroke="var(--spot)" stroke-width="43"/>
+<path d="M477 188L574 123 618 136 737 61M688 60L737 61 732 107" stroke="currentColor" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g>
+</svg>
+<div id="headline"></div><div id="caption"></div></div>
+<p id="reason"></p>
+</div>
+<div class="choices">
+<label>แนวคลิป<select class="chosen" id="preset"></select></label>
+<div class="field"><label>ฟอนต์หัวข้อ<select id="font"></select></label><label>น้ำหนัก<select id="fontWeight"></select></label></div>
+<div class="field"><label>ฟอนต์ซับไทย<select id="subtitleFont"></select></label><label>น้ำหนัก<select id="subtitleWeight"></select></label></div>
+<div class="actions"><button id="edit" aria-expanded="false" aria-controls="custom">ลองข้อความ</button><button id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16H4Q2 16 2 14V4Q2 2 4 2H14Q16 2 16 5"/></svg>คัดลอกคำสั่ง</button></div>
+<div id="custom" hidden><label>ข้อความหัวข้อ<input id="mine" maxlength="50"></label><label>ข้อความซับ<input id="line" maxlength="85"></label><button id="reset">คืนค่าที่แนะนำ</button></div>
+<small role="status" id="status">คัดลอกแล้วนำไปวางในแชตที่ใช้สกิล yadeep-youtubeai</small>
+<textarea id="command" readonly aria-label="คำสั่งสำหรับคัดลอก" hidden></textarea>
+</div>
+</section>
+<section id="gallery">
+<div class="flex"><h2>คลังฟอนต์ไทย <span class="count"></span></h2><input id="sample" aria-label="ข้อความทดสอบทุกฟอนต์" placeholder="ลองพิมพ์เพื่อเทียบทุกฟอนต์" maxlength="80"></div>
+<div id="filters" aria-label="เลือกหมวด"></div>
+<div id="list"></div>
+</section>
+</main>
+<script>
+const db={"presets":[{"id":"cartoon","label":"การ์ตูนเด็ก","font":"Itim","fontWeight":400,"subtitleFont":"Noto Sans Thai Looped","subtitleWeight":600,"reason":"ตัวกลมเหมือนเขียนด้วยมือ เหมาะกับชื่อตัวละครและคำอุทาน ซับมีหัวช่วยแยกรูปตัวอักษร","title":"ทำไมแมวมีหนวด?","caption":"หนวดช่วยให้แมวรับรู้สิ่งรอบตัว"},{"id":"science","label":"การ์ตูนวิทยาศาสตร์","font":"Mitr","fontWeight":600,"subtitleFont":"Sarabun","subtitleWeight":600,"reason":"หัวข้อทรงมน เส้นหนา เห็นชัดบนภาพสีสด ซับเรียบช่วยให้อ่านศัพท์วิทยาศาสตร์ได้ต่อเนื่อง","title":"สีรุ้งมาจากไหน?","caption":"แสงแต่ละสีหักเหไม่เท่ากัน"},{"id":"sketch","label":"การ์ตูนวาดมือ","font":"Mali","fontWeight":700,"subtitleFont":"Krub","subtitleWeight":600,"reason":"ใช้ลายมือเขียนคำถามสั้น ๆ คู่ลูกศรและภาพวาด เว้นที่ให้สระบน ซับใช้เส้นสม่ำเสมอ","title":"วาดวงกลมได้ไหม?","caption":"ลองขยับมือไปพร้อมกันช้า ๆ"},{"id":"story","label":"นิทานและภาพประกอบ","font":"Playpen Sans Thai","fontWeight":650,"subtitleFont":"Noto Sans Thai Looped","subtitleWeight":500,"reason":"ใช้หัวข้อคล้ายตัวเขียนในสมุดภาพ ซับเส้นเรียบช่วยแยกบทเล่าออกจากคำพูดในภาพ","title":"เมล็ดน้อยลอยลม","caption":"ลมพาเมล็ดเล็ก ๆ ข้ามภูเขา"},{"id":"documentary","label":"สารคดีและข่าว","font":"Kanit","fontWeight":700,"subtitleFont":"IBM Plex Sans Thai Looped","subtitleWeight":600,"reason":"หัวข้อกระชับสำหรับคำถามบนภาพถ่าย ใช้ซับมีหัวกับชื่อเมือง บุคคล และเนื้อหาที่อ่านต่อกัน","title":"ทำไมเมืองโตขึ้น?","caption":"รถไฟสายใหม่พาคนเข้าเมืองมากขึ้น"},{"id":"mystery","label":"สืบสวนและเรื่องลึกลับ","font":"Noto Serif Thai","fontWeight":700,"subtitleFont":"Sarabun","subtitleWeight":600,"reason":"หัวข้อมีเชิงช่วยสร้างบรรยากาศแฟ้มคดี ให้ซับสีสว่างมีพื้นรองเมื่อภาพมืดสลับสว่าง","title":"กุญแจหายไปไหน?","caption":"ประตูยังล็อกจากด้านใน"},{"id":"history","label":"ประวัติศาสตร์และวัฒนธรรม","font":"Trirong","fontWeight":700,"subtitleFont":"Sarabun","subtitleWeight":600,"reason":"ใช้หัวข้อมีเชิงกับชื่อยุคและสถานที่ ซับช่วยอ่านปี พ.ศ. และชื่อบุคคลยาว ๆ ให้ชัด","title":"ย้อนรอยเมืองเก่า","caption":"แม่น้ำสายนี้เคยเป็นเส้นทางการค้า"},{"id":"tech","label":"เทคโนโลยีและอวกาศ","font":"Chakra Petch","fontWeight":700,"subtitleFont":"IBM Plex Sans Thai","subtitleWeight":500,"reason":"เส้นเหลี่ยมเข้ากับชิ้นส่วนและภาพจำลอง ซับอ่านคำไทยสลับชื่อเทคโนโลยีภาษาอังกฤษได้ชัด","title":"ข้างในดาวเทียม","caption":"สัญญาณเดินทางกลับมาถึงโลก"},{"id":"brand","label":"สินค้าและงานแบรนด์","font":"Prompt","fontWeight":700,"subtitleFont":"Anuphan","subtitleWeight":500,"reason":"ชื่อสินค้าสั้นและชัด จัดคำขยายด้วยน้ำหนักรอง ให้ซับช่วยอธิบายการใช้งานโดยไม่แย่งภาพสินค้า","title":"พกเบา ทำงานคล่อง","caption":"เปิดเครื่องแล้วเริ่มเขียนได้เลย"},{"id":"shorts","label":"คลิปสั้นและเกมทาย","font":"Kanit","fontWeight":800,"subtitleFont":"Noto Sans Thai","subtitleWeight":600,"reason":"ใช้คำเปิดเพียง 2–5 คำให้เห็นทันที เว้นพื้นที่ด้านล่างและขวาสำหรับปุ่มบนมือถือ","title":"ทายให้ทัน!","caption":"เห็นดาวทั้งหมดกี่ดวงในภาพนี้"},{"id":"data","label":"ตัวเลข กราฟ และแผนที่","font":"Bai Jamjuree","fontWeight":700,"subtitleFont":"IBM Plex Sans Thai Looped","subtitleWeight":600,"reason":"ใช้หัวข้อกับตัวเลขและหน่วยเดียวกัน ทดสอบจุดทศนิยมและเลขไทย ซับอยู่แยกจากชื่อแกนกราฟ","title":"เงิน 100 บาท","caption":"ลองแบ่งเงินเป็น 4 ส่วนเท่า ๆ กัน"},{"id":"lesson","label":"บทเรียนและความรู้","font":"Anuphan","fontWeight":700,"subtitleFont":"Sarabun","subtitleWeight":600,"reason":"หัวข้อเรียบใช้แบ่งขั้นตอน ซับมีหัวเหมาะกับประโยคอธิบายยาว แบ่งบรรทัดตามใจความ","title":"เรียนรู้ทีละขั้น","caption":"เริ่มจากคำถามใกล้ตัวเพียงข้อเดียว"}],"families":[{"name":"Itim","group":"การ์ตูนและลายมือ","weight":400,"use":"ชื่อเรื่องการ์ตูนเด็ก คำพูดสั้น ๆ","tip":"ตัวป้อมมน ใช้น้ำหนักจริง 400 ขยายขนาดแทนการทำตัวหนาปลอม","weights":[400]},{"name":"Mali","group":"การ์ตูนและลายมือ","weight":700,"use":"ภาพวาดมือ สมุดเรียน หัวข้อสนุก ๆ","tip":"เว้นช่องไฟเหนืออักษรให้วรรณยุกต์ สำหรับซับยาวให้ใช้ Krub","weights":[275,300,400,500,600,700]},{"name":"Playpen Sans Thai","group":"การ์ตูนและลายมือ","weight":650,"use":"นิทานและบทพูดตัวละคร","tip":"เลือกน้ำหนัก 600–700 เมื่อต้องอ่านบนจอเล็ก ลดจำนวนคำในกรอบคำพูด","weights":[100,150,200,250,300,350,400,450,500,550,600,650,700,750,800]},{"name":"Mitr","group":"การ์ตูนและลายมือ","weight":600,"use":"การ์ตูนวิทยาศาสตร์ ป้ายคำสำคัญ","tip":"ทรงกลมหนา คุมป้ายให้สั้นเพื่อเหลือที่ให้ภาพอธิบาย","weights":[275,300,400,500,600,700]},{"name":"Sriracha","group":"การ์ตูนและลายมือ","weight":400,"use":"คำอุทาน โน้ตข้างภาพ คำเน้น","tip":"มีลักษณะเอียง ใช้เป็นจุดเน้นคำเดียว ระวังปลายเส้นชิดขอบ","weights":[400]},{"name":"Kodchasan","group":"การ์ตูนและลายมือ","weight":600,"use":"เกมทาย ป้ายชื่อตัวละคร","tip":"ทรงเรขาคณิตมน ลองกับคำถามสั้น ๆ คู่ภาพสีสด","weights":[275,300,400,500,600,700]},{"name":"KoHo","group":"การ์ตูนและลายมือ","weight":700,"use":"คอมิกและหัวข้อวัยรุ่น","tip":"เส้นมีบุคลิก เหมาะกับป้ายสั้นบนภาพที่มีพื้นที่ว่าง","weights":[275,300,400,500,600,700]},{"name":"K2D","group":"การ์ตูนและลายมือ","weight":700,"use":"เกม ตัวเลขคะแนน ความรู้สำหรับเด็ก","tip":"ใช้ตัวหนากับคำสั้น ทดสอบรูปเลขให้เห็นชัดขณะเคลื่อนไหว","weights":[100,275,300,400,500,600,700,800]},{"name":"Kanit","group":"หัวข้อและคลิปสั้น","weight":800,"use":"คำเปิด Shorts ข่าว และปกคลิป","tip":"ใช้ 700 กับหัวข้อสารคดี และ 800 กับคำเปิดสั้น ๆ บนมือถือ","weights":[250,275,300,400,500,600,700,800,900]},{"name":"Prompt","group":"หัวข้อและคลิปสั้น","weight":700,"use":"ชื่อสินค้า คำโปรย และราคา","tip":"ตัวค่อนข้างกว้าง ให้ขึ้นบรรทัดใหม่ตามความหมายถ้าชื่อยาว","weights":[250,275,300,400,500,600,700,800,900]},{"name":"Chonburi","group":"หัวข้อและคลิปสั้น","weight":400,"use":"หัวหนังสือพิมพ์ ชื่อรายการ","tip":"เส้นหนาบางต่างกันมาก ใช้ขนาดใหญ่และพื้นหลังเรียบ","weights":[400]},{"name":"Pattaya","group":"หัวข้อและคลิปสั้น","weight":400,"use":"ชื่อร้าน อาหาร ท่องเที่ยว","tip":"ใช้คำสั้นขนาดใหญ่หนึ่งตำแหน่ง เลี่ยงซับต่อเนื่อง","weights":[400]},{"name":"Chakra Petch","group":"เทคโนโลยีและข้อมูล","weight":700,"use":"เทคโนโลยี วิศวกรรม อวกาศ","tip":"เส้นเหลี่ยมเข้ากับแผนผัง หลีกเลี่ยงป้ายจิ๋วที่อ่านไม่ทัน","weights":[275,300,400,500,600,700]},{"name":"Bai Jamjuree","group":"เทคโนโลยีและข้อมูล","weight":700,"use":"กราฟ ตัวเลข ชื่อแผนที่","tip":"คงน้ำหนักเดียวกันตลอดกราฟ ตรวจสัญลักษณ์และจุดทศนิยม","weights":[275,300,400,500,600,700]},{"name":"IBM Plex Sans Thai","group":"เทคโนโลยีและข้อมูล","weight":500,"use":"คำศัพท์ไทยปนอังกฤษ ซับเรื่องเทคโนโลยี","tip":"ใช้ 500–600 กับซับหรือคำอธิบายใต้วัตถุในฉากสามมิติ","weights":[100,200,300,400,500,600,700]},{"name":"Google Sans","group":"เทคโนโลยีและข้อมูล","weight":600,"use":"สาธิตแอป ข้อความบนหน้าจอ","tip":"เหมาะกับคำสั่งสั้น ๆ และชื่อเมนูขนาดกลาง","weights":[400,450,500,550,600,650,700]},{"name":"Anuphan","group":"ซับและบทเรียน","weight":600,"use":"บทเรียน งานแบรนด์ ซับไทย","tip":"ใช้ 500–600 สำหรับซับและ 700 สำหรับหัวข้อที่ต้องการความเรียบ","weights":[100,150,200,250,300,350,400,450,500,550,600,650,700]},{"name":"Krub","group":"ซับและบทเรียน","weight":600,"use":"ซับภาพวาด ข้อความอธิบาย","tip":"เส้นกะทัดรัด เข้าคู่กับชื่อเรื่องลายมือที่เด่นกว่า","weights":[275,300,400,500,600,700]},{"name":"Sarabun","group":"ซับและบทเรียน","weight":600,"use":"ซับสารคดี ชื่อบุคคล คำอธิบายยาว","tip":"เริ่มที่ 600 และแบ่งใจความให้จบภายในสองบรรทัด","weights":[250,275,300,400,500,600,700,800]},{"name":"Noto Sans Thai","group":"ซับและบทเรียน","weight":600,"use":"ซับคลิปสั้นและข้อความทั่วไป","tip":"น้ำหนัก 500–600 ใช้เป็นซับบนพื้นรองที่ตัดกับภาพ","weights":[100,150,200,250,300,350,400,450,500,550,600,650,700,750,800,850,900]},{"name":"Noto Sans Thai Looped","group":"ซับและบทเรียน","weight":600,"use":"ซับสำหรับเด็กและคนดูหลายวัย","tip":"ตัวมีหัวช่วยแยกรูปอักษร ใช้ 500–600 คู่กับหัวข้อการ์ตูน","weights":[100,150,200,250,300,350,400,450,500,550,600,650,700,750,800,850,900]},{"name":"IBM Plex Sans Thai Looped","group":"ซับและบทเรียน","weight":600,"use":"ซับข่าว สารคดี ข้อมูลตัวเลข","tip":"ตัวมีหัวสำหรับข้อความที่ต้องอ่านละเอียด ระวังชื่อเฉพาะขาดกลางคำ","weights":[100,200,300,400,500,600,700]},{"name":"Niramit","group":"ซับและบทเรียน","weight":600,"use":"บทเรียน ประวัติศาสตร์ ชื่อแผนที่","tip":"ใช้กับข้อความรองหรือป้ายชื่อ ลองอ่านบนจอมือถือก่อนใช้จริง","weights":[275,300,400,500,600,700]},{"name":"Athiti","group":"ซับและบทเรียน","weight":600,"use":"คำอธิบายบนกระดานหรือภาพสไลด์","tip":"ใช้ 600 ขึ้นไปเมื่อพื้นหลังมีรายละเอียด หลีกเลี่ยงเส้นบางบนจอเล็ก","weights":[275,300,400,500,600,700]},{"name":"Trirong","group":"ประวัติศาสตร์และวรรณกรรม","weight":700,"use":"ชื่อยุค หัวข้อประวัติศาสตร์","tip":"ตัวมีเชิง ใช้เป็นหัวบท เว้นพื้นที่ให้ชื่อสถานที่และปี พ.ศ.","weights":[250,275,300,400,500,600,700,800,900]},{"name":"Noto Serif Thai","group":"ประวัติศาสตร์และวรรณกรรม","weight":700,"use":"แฟ้มคดี ชื่อบทสืบสวน วรรณกรรม","tip":"รักษาส่วนปลายของตัวอักษรด้วยพื้นเข้มเรียบและขนาดใหญ่","weights":[100,150,200,250,300,350,400,450,500,550,600,650,700,750,800,850,900]},{"name":"Pridi","group":"ประวัติศาสตร์และวรรณกรรม","weight":600,"use":"เรื่องเล่าและสารคดีสังคม","tip":"ใช้ 600 หรือ 700 กับหัวข้อ และวางคำอ่านยากไว้ในซับที่เรียบกว่า","weights":[275,300,400,500,600,700]},{"name":"Maitree","group":"ประวัติศาสตร์และวรรณกรรม","weight":600,"use":"เรื่องเล่าช้า ๆ คำคม และข้อความอ้างอิง","tip":"ใช้คำอ้างสั้น ๆ ขนาดใหญ่ เผื่อเวลาให้ผู้ชมอ่านจบ","weights":[275,300,400,500,600,700]},{"name":"Taviraj","group":"ประวัติศาสตร์และวรรณกรรม","weight":700,"use":"ชื่อบทวรรณคดีและศิลปวัฒนธรรม","tip":"เหมาะกับหัวเรื่องบนภาพนิ่งหรือฉากเคลื่อนช้า","weights":[250,275,300,400,500,600,700,800,900]},{"name":"Fahkwang","group":"ศิลป์และงานแบรนด์","weight":600,"use":"แฟชั่น ไลฟ์สไตล์ ชื่อคอลเลกชัน","tip":"ตัวกว้าง เหมาะกับหัวข้อสั้นที่มีพื้นที่ด้านข้างมาก","weights":[275,300,400,500,600,700]},{"name":"Thasadith","group":"ศิลป์และงานแบรนด์","weight":700,"use":"หัวข้อเรียบหรู เครดิตท้ายเรื่อง","tip":"เลือก 700 เมื่อขนาดเล็กลง หลีกเลี่ยงเส้นบางบนวิดีโอพื้นสว่าง","weights":[400,700]},{"name":"Charm","group":"ศิลป์และงานแบรนด์","weight":700,"use":"ชื่อเรื่องไทย ลายเซ็น และชื่อสถานที่","tip":"ปลายเส้นยาว ต้องเผื่อพื้นที่หัวท้ายคำและทดสอบสระซ้อน","weights":[400,700]},{"name":"Charmonman","group":"ศิลป์และงานแบรนด์","weight":700,"use":"ชื่อบทเชิงศิลป์ งานเทศกาล","tip":"ใช้เพียงหนึ่งบรรทัด เว้นด้านบนและล่างให้ส่วนโค้งของตัวเขียน","weights":[400,700]},{"name":"Srisakdi","group":"ศิลป์และงานแบรนด์","weight":700,"use":"ชื่อเรื่องย้อนยุค การ์ดเชิญ หัวบท","tip":"รูปอักษรมีรายละเอียด ให้ใช้บนพื้นเรียบและคู่ซับ Sarabun","weights":[400,700]}]};
+const $=id=>document.getElementById(id);
+const art={
+ cartoon:['cat','#ffe8af','#382344'],science:['orbit','#281469','#fff6da'],sketch:['cat','#e5f5dc','#142e35'],story:['book','#ffe2d6','#453038','#ffa572'],documentary:['city','#ffda53','#181623','#fff9dd'],mystery:['city','#14152b','#fff6e5','#cf4d39'],history:['book','#463127','#ffe8b1','#cf975a'],tech:['orbit','#092b41','#c3ffec'],brand:['chart','#223a3b','#fff3d7','#8bdcc3'],shorts:['orbit','#381454','#faff83'],data:['chart','#e5eefc','#152b57','#518ede'],lesson:['book','#d6eee7','#143d33','#ffbf5f']
+};
+const roles=['font','subtitleFont'];
+const weightField=r=>r==='font'?'fontWeight':'subtitleWeight';
+let group='ทั้งหมด', current;
+for(const p of db.presets)$('preset').add(new Option(p.label,p.id));
+for(const r of roles)for(const f of db.families)$(r).add(new Option(f.name,f.name));
+function setFont(role,name,w){
+  $(role).value=name;
+  const sel=$(weightField(role)),f=db.families.find(f=>f.name===name);
+  sel.replaceChildren();
+  for(const weight of f.weights)sel.add(new Option(weight,weight));
+  sel.value=w||f.weight;
+}
+function labelFor(el,name,w){
+  el.style.fontFamily='"'+name+'",sans-serif';el.style.fontWeight=w;
+}
+function suggest(){
+  current=db.presets.find(p=>p.id===$('preset').value);
+  for(const role of roles)setFont(role,current[role],current[weightField(role)]);
+  $('mine').value=current.title;$('line').value=current.caption;
+  const [shape,paper,ink,spot]=art[current.id];
+  $('preview').dataset.art=shape;
+  for(const [k,v] of Object.entries({ink,paper,spot}))$('preview').style.setProperty('--'+k,v);
+  paint();
+}
+function fit(){
+  const box=$('preview');
+  for (const [id,size,limit] of [['headline',8.6,0.64],['caption',3.3,0.245]]){
+    const el=$(id);let n=size;el.style.fontSize=n+'cqw';
+    while(el.offsetHeight>box.offsetHeight*limit && n>2.1){n-=.2;el.style.fontSize=n+'cqw'}
+  }
+}
+function paint(){
+  const name=$('font').value, weight=$('fontWeight').value, sub=$('subtitleFont').value, sw=$('subtitleWeight').value;
+  $('headline').textContent=$('mine').value||current.title;
+  $('caption').textContent=$('line').value||current.caption;
+  labelFor($('headline'),name,weight);labelFor($('caption'),sub,sw);
+  const unchanged=name===current.font&&sub===current.subtitleFont&&+weight===current.fontWeight&&+sw===current.subtitleWeight;
+  $('reason').textContent=unchanged?current.reason:'หัวข้อ '+name+' · '+db.families.find(f=>f.name===name).tip+'  ซับ '+sub+' · '+db.families.find(f=>f.name===sub).tip;
+  $('command').hidden=true;
+  $('status').textContent='คัดลอกแล้วนำไปวางในแชตที่ใช้สกิล yadeep-youtubeai';
+  document.querySelectorAll('[data-role]').forEach(btn=>btn.setAttribute('aria-pressed',$(btn.dataset.role).value===btn.dataset.family));
+  fit();document.fonts.ready.then(fit);
+}
+$('edit').onclick=()=>{
+  const open=$('custom').hidden;$('custom').hidden=!open;$('edit').setAttribute('aria-expanded',open);
+  $('edit').textContent=open?'ซ่อนช่องพิมพ์':'ลองข้อความ';
+  if(open)$('mine').focus();
+};
+$('reset').onclick=suggest;
+$('preset').onchange=suggest;
+for(const role of roles){
+  $(role).onchange=()=>{setFont(role,$(role).value);paint()};
+  $(weightField(role)).onchange=paint;
+}
+$('mine').oninput=$('line').oninput=paint;
+$('copy').onclick=async()=>{
+  const field=$('command');
+  field.value='$yadeep-youtubeai ใช้ชุดฟอนต์ '+current.label+' ('+current.id+') หัวข้อ '+$('font').value+' น้ำหนัก '+$('fontWeight').value+' ซับไทย '+$('subtitleFont').value+' น้ำหนัก '+$('subtitleWeight').value;
+  try{
+    await navigator.clipboard.writeText(field.value);
+    $('status').textContent='คัดลอกแล้ว วางในแชตแล้วพิมพ์เรื่องที่อยากทำต่อได้เลย';
+  }catch{
+    field.hidden=false;field.focus();field.select();
+    $('status').textContent='เลือกคำสั่งแล้ว กดคัดลอกได้เลย';
+  }
+};
+const groups=['ทั้งหมด',...new Set(db.families.map(f=>f.group))];
+function filter(){
+  let count=0;
+  document.querySelectorAll('article').forEach(el=>{el.hidden=group!=='ทั้งหมด'&&el.dataset.group!==group;if(!el.hidden)count++});
+  document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===group));
+  document.querySelector('.count').textContent=count+' ตระกูล';
+}
+for(const text of groups){
+  const b=document.createElement('button');b.textContent=text;
+  b.onclick=()=>{group=text;filter()};$('filters').append(b)
+}
+for(const f of db.families){
+  const el=document.createElement('article');
+  el.dataset.group=f.group;
+  el.innerHTML='<div class="name"><span></span><small></small></div><p class="spec"></p><h3></h3><p class="tip"></p><div class="pick"></div>';
+  el.querySelector('.name span').textContent=f.name;
+  el.querySelector('small').textContent='น้ำหนัก '+f.weight;
+  labelFor(el.querySelector('.spec'),f.name,f.weight);
+  el.querySelector('h3').textContent=f.use;
+  el.querySelector('.tip').textContent=f.tip;
+  for(const role of roles){
+    const b=document.createElement('button');b.dataset.role=role;b.dataset.family=f.name;
+    b.textContent=role==='font'?'ใช้กับหัวข้อ':'ใช้กับซับ';
+    b.setAttribute('aria-label',b.textContent+' '+f.name);
+    b.onclick=()=>{setFont(role,f.name);paint();$('preview').scrollIntoView({block:'center'});$(role).focus({preventScroll:true})};
+    el.querySelector('.pick').append(b);
+  }
+  $('list').append(el);
+}
+$('sample').oninput=()=>document.querySelectorAll('.spec').forEach(el=>el.textContent=$('sample').value||'เก้าอี้ใต้ต้นไม้ ๑๒๓');
+$('sample').oninput();suggest();filter();
+window.addEventListener('resize',fit);
+</script></body></html>

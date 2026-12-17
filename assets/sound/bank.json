@@ -1,0 +1,138 @@
+[
+  {
+    "id": "paper",
+    "name": "พลิกกระดาษสั้น",
+    "role": "foley",
+    "file": "paper.ogg",
+    "author": "rubberduck",
+    "license": "CC0-1.0",
+    "source": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sourceId": "80-cc0-rpg-sfx-book_01"
+  },
+  {
+    "id": "turn",
+    "name": "พลิกหน้าหนังสือ",
+    "role": "foley",
+    "file": "turn.ogg",
+    "author": "rubberduck",
+    "license": "CC0-1.0",
+    "source": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sourceId": "80-cc0-rpg-sfx-book_02"
+  },
+  {
+    "id": "glass",
+    "name": "แก้วกระทบเบา ๆ",
+    "role": "foley",
+    "file": "glass.ogg",
+    "author": "rubberduck",
+    "license": "CC0-1.0",
+    "source": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+    "sourceId": "breaking-falling-bfh1_glass_hit_01"
+  },
+  {
+    "id": "wood",
+    "name": "ไม้กระทบ",
+    "role": "foley",
+    "file": "wood.ogg",
+    "author": "rubberduck",
+    "license": "CC0-1.0",
+    "source": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sourceId": "80-cc0-rpg-sfx-item_wood_01"
+  },
+  {
+    "id": "bubble",
+    "name": "ฟองน้ำผุด",
+    "role": "sfx",
+    "file": "bubble.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "pop",
+    "name": "ป๊อปสั้น",
+    "role": "sfx",
+    "file": "pop.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "tick",
+    "name": "เข็มนาฬิกา",
+    "role": "foley",
+    "file": "tick.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "stamp",
+    "name": "ประทับตรา",
+    "role": "foley",
+    "file": "stamp.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "sweep",
+    "name": "ปาดภาพ",
+    "role": "transition",
+    "file": "sweep.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "air",
+    "name": "แรงดันลมฟู่",
+    "role": "sfx",
+    "file": "air.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "spark",
+    "name": "ประกายสรุปคำตอบ",
+    "role": "sfx",
+    "file": "spark.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "fizz",
+    "name": "ฟองโซดาแตกต่อเนื่อง",
+    "role": "ambience",
+    "file": "fizz.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "room",
+    "name": "บรรยากาศห้องเบา ๆ",
+    "role": "ambience",
+    "file": "room.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "bounce",
+    "name": "สนุกขี้เล่น · มาริมบาและเบส",
+    "role": "music",
+    "file": "bounce.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "wonder",
+    "name": "ชวนสงสัย · ซินธ์และเสียงดีด",
+    "role": "music",
+    "file": "wonder.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  },
+  {
+    "id": "mellow",
+    "name": "เล่าเรื่องอบอุ่น · เปียโนไฟฟ้า",
+    "role": "music",
+    "file": "mellow.mp3",
+    "author": "Yadeep · procedural",
+    "license": "Original synthetic audio"
+  }
+]

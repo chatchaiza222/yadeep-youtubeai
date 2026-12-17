@@ -1,0 +1,532 @@
+{
+  "presets": [
+    {
+      "id": "cartoon",
+      "label": "การ์ตูนเด็ก",
+      "font": "Itim",
+      "fontWeight": 400,
+      "subtitleFont": "Noto Sans Thai Looped",
+      "subtitleWeight": 600,
+      "reason": "ตัวกลมเหมือนเขียนด้วยมือ เหมาะกับชื่อตัวละครและคำอุทาน ซับมีหัวช่วยแยกรูปตัวอักษร",
+      "title": "ทำไมแมวมีหนวด?",
+      "caption": "หนวดช่วยให้แมวรับรู้สิ่งรอบตัว",
+      "styles": [
+        "ai-risk-creature-fable",
+        "evolution-agent-blobs",
+        "oversimplified-history-stage",
+        "desktop-stickman-studio",
+        "satire-punch-explainer"
+      ]
+    },
+    {
+      "id": "science",
+      "label": "การ์ตูนวิทยาศาสตร์",
+      "font": "Mitr",
+      "fontWeight": 600,
+      "subtitleFont": "Sarabun",
+      "subtitleWeight": 600,
+      "reason": "หัวข้อทรงมน เส้นหนา เห็นชัดบนภาพสีสด ซับเรียบช่วยให้อ่านศัพท์วิทยาศาสตร์ได้ต่อเนื่อง",
+      "title": "สีรุ้งมาจากไหน?",
+      "caption": "แสงแต่ละสีหักเหไม่เท่ากัน",
+      "styles": [
+        "kurzgesagt-cosmos",
+        "bio-cellular-micro",
+        "dopamine-brain-spike",
+        "clean-vector-explainer",
+        "intuitive-3d-physics",
+        "cellular-bio-3d",
+        "science-scale-journeys"
+      ]
+    },
+    {
+      "id": "sketch",
+      "label": "การ์ตูนวาดมือ",
+      "font": "Mali",
+      "fontWeight": 700,
+      "subtitleFont": "Krub",
+      "subtitleWeight": 600,
+      "reason": "ใช้ลายมือเขียนคำถามสั้น ๆ คู่ลูกศรและภาพวาด เว้นที่ให้สระบน ซับใช้เส้นสม่ำเสมอ",
+      "title": "วาดวงกลมได้ไหม?",
+      "caption": "ลองขยับมือไปพร้อมกันช้า ๆ",
+      "styles": [
+        "casually-minimal-doodle",
+        "stick-qa-history",
+        "cgpgrey-stick-logic",
+        "structural-load-sketch",
+        "mindset-minimal-ink",
+        "pharma-moa-whiteboard"
+      ]
+    },
+    {
+      "id": "story",
+      "label": "นิทานและภาพประกอบ",
+      "font": "Playpen Sans Thai",
+      "fontWeight": 650,
+      "subtitleFont": "Noto Sans Thai Looped",
+      "subtitleWeight": 500,
+      "reason": "ใช้หัวข้อคล้ายตัวเขียนในสมุดภาพ ซับเส้นเรียบช่วยแยกบทเล่าออกจากคำพูดในภาพ",
+      "title": "เมล็ดน้อยลอยลม",
+      "caption": "ลมพาเมล็ดเล็ก ๆ ข้ามภูเขา",
+      "styles": [
+        "teded-editorial-cutout",
+        "illustrated-civilization-story",
+        "schooloflife-vintage-collage",
+        "quote-highlighter-reel"
+      ]
+    },
+    {
+      "id": "documentary",
+      "label": "สารคดีและข่าว",
+      "font": "Kanit",
+      "fontWeight": 700,
+      "subtitleFont": "IBM Plex Sans Thai Looped",
+      "subtitleWeight": 600,
+      "reason": "หัวข้อกระชับสำหรับคำถามบนภาพถ่าย ใช้ซับมีหัวกับชื่อเมือง บุคคล และเนื้อหาที่อ่านต่อกัน",
+      "title": "ทำไมเมืองโตขึ้น?",
+      "caption": "รถไฟสายใหม่พาคนเข้าเมืองมากขึ้น",
+      "styles": [
+        "vox-halftone",
+        "coldfusion-empire",
+        "sunnyv2-rise-fall",
+        "dayone-docu-essay",
+        "aviation-design-chronicle",
+        "kento-bento-blueprint",
+        "hoog-3d-monolith",
+        "civic-infra-exploded"
+      ]
+    },
+    {
+      "id": "mystery",
+      "label": "สืบสวนและเรื่องลึกลับ",
+      "font": "Noto Serif Thai",
+      "fontWeight": 700,
+      "subtitleFont": "Sarabun",
+      "subtitleWeight": 600,
+      "reason": "หัวข้อมีเชิงช่วยสร้างบรรยากาศแฟ้มคดี ให้ซับสีสว่างมีพื้นรองเมื่อภาพมืดสลับสว่าง",
+      "title": "กุญแจหายไปไหน?",
+      "caption": "ประตูยังล็อกจากด้านใน",
+      "styles": [
+        "fern-3d-crime-room",
+        "lemmino-noir-dossier",
+        "macmave-3d-mystery",
+        "aviation-blackbox-radar",
+        "split-timeline-heist",
+        "magnates-corkboard",
+        "ponzi-pyramid-collapse",
+        "billion-dark-cinema"
+      ]
+    },
+    {
+      "id": "history",
+      "label": "ประวัติศาสตร์และวัฒนธรรม",
+      "font": "Trirong",
+      "fontWeight": 700,
+      "subtitleFont": "Sarabun",
+      "subtitleWeight": 600,
+      "reason": "ใช้หัวข้อมีเชิงกับชื่อยุคและสถานที่ ซับช่วยอ่านปี พ.ศ. และชื่อบุคคลยาว ๆ ให้ชัด",
+      "title": "ย้อนรอยเมืองเก่า",
+      "caption": "แม่น้ำสายนี้เคยเป็นเส้นทางการค้า",
+      "styles": [
+        "epichistory-3d-campaign",
+        "ancient-athens-3d",
+        "heritage-architecture-walk",
+        "empire-territory-timelapse",
+        "battle-map-tactics",
+        "siege-fortress-diagram",
+        "polity-year-morph",
+        "empire-rank-timeline",
+        "nation-animated-chronicle",
+        "rise-fall-map-essay",
+        "ancient-civ-mapboard",
+        "token-senate-diagram",
+        "bazbattles-war-parchment",
+        "eastory-frontline-map",
+        "geohistory-map-chronicle"
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "เทคโนโลยีและอวกาศ",
+      "font": "Chakra Petch",
+      "fontWeight": 700,
+      "subtitleFont": "IBM Plex Sans Thai",
+      "subtitleWeight": 500,
+      "reason": "เส้นเหลี่ยมเข้ากับชิ้นส่วนและภาพจำลอง ซับอ่านคำไทยสลับชื่อเทคโนโลยีภาษาอังกฤษได้ชัด",
+      "title": "ข้างในดาวเทียม",
+      "caption": "สัญญาณเดินทางกลับมาถึงโลก",
+      "styles": [
+        "agent-swarm-orch",
+        "cinema-code-diff",
+        "cli-terminal-launch",
+        "llm-transformer-3d",
+        "system-arch-iso",
+        "ai-automation-pipeline",
+        "old-vs-new-workflow",
+        "local-vs-cloud-stack",
+        "tool-stack-blueprint",
+        "branch-hardware-3d",
+        "blackhole-glsl",
+        "exploded-3d",
+        "astrum-space-odyssey",
+        "crash-physics-3d",
+        "lesics-engineering-3d",
+        "machine-cutaway-3d",
+        "industrial-flow-cutaway",
+        "nautical-diagram-cutaway",
+        "cosmos-ambient-odyssey",
+        "speculative-ship-systems",
+        "canon-ship-turntable",
+        "nasa-cosmos-sim",
+        "cyberpunk-glitch",
+        "github-3d-skyline"
+      ]
+    },
+    {
+      "id": "brand",
+      "label": "สินค้าและงานแบรนด์",
+      "font": "Prompt",
+      "fontWeight": 700,
+      "subtitleFont": "Anuphan",
+      "subtitleWeight": 500,
+      "reason": "ชื่อสินค้าสั้นและชัด จัดคำขยายด้วยน้ำหนักรอง ให้ซับช่วยอธิบายการใช้งานโดยไม่แย่งภาพสินค้า",
+      "title": "พกเบา ทำงานคล่อง",
+      "caption": "เปิดเครื่องแล้วเริ่มเขียนได้เลย",
+      "styles": [
+        "macbook-3d-showcase",
+        "saas-spatial-tour",
+        "iphone-spatial-reel",
+        "spatial-command-k",
+        "bento-keynote",
+        "product-hunt-teaser",
+        "before-after-ux-slider",
+        "pricing-tier-magnet",
+        "quantum-fluid-shader",
+        "swiss-kinetic",
+        "liquid-glass-manifesto"
+      ]
+    },
+    {
+      "id": "shorts",
+      "label": "คลิปสั้นและเกมทาย",
+      "font": "Kanit",
+      "fontWeight": 800,
+      "subtitleFont": "Noto Sans Thai",
+      "subtitleWeight": 600,
+      "reason": "ใช้คำเปิดเพียง 2–5 คำให้เห็นทันที เว้นพื้นที่ด้านล่างและขวาสำหรับปุ่มบนมือถือ",
+      "title": "ทายให้ทัน!",
+      "caption": "เห็นดาวทั้งหมดกี่ดวงในภาพนี้",
+      "styles": [
+        "kinetic-stomp-drums",
+        "social-thread-viral",
+        "year-wrapped-recap",
+        "quiz-countdown-hook",
+        "receipt-expose-scroll",
+        "day30-challenge-tracker",
+        "viral-retention-hook",
+        "sports-telestrator",
+        "motorsport-crash-replay"
+      ]
+    },
+    {
+      "id": "data",
+      "label": "ตัวเลข กราฟ และแผนที่",
+      "font": "Bai Jamjuree",
+      "fontWeight": 700,
+      "subtitleFont": "IBM Plex Sans Thai Looped",
+      "subtitleWeight": 600,
+      "reason": "ใช้หัวข้อกับตัวเลขและหน่วยเดียวกัน ทดสอบจุดทศนิยมและเลขไทย ซับอยู่แยกจากชื่อแกนกราฟ",
+      "title": "เงิน 100 บาท",
+      "caption": "ลองแบ่งเงินเป็น 4 ส่วนเท่า ๆ กัน",
+      "styles": [
+        "founder-mrr-milestone",
+        "infographics-flat-motion",
+        "kinetic-data-poster",
+        "stat-chart-race",
+        "prompt-to-profit-loop",
+        "side-hustle-scoreboard",
+        "api-cost-showdown",
+        "3d-globe-network",
+        "geopolitics-chokepoint",
+        "wealth-compounding",
+        "macro-cycle-clock",
+        "rich-vs-broke-cashflow",
+        "inflation-basket-shrink",
+        "spotlight-map-flyover",
+        "metro-line-growth",
+        "ops-room-track",
+        "military-toe-cards",
+        "naval-convoy-chart",
+        "border-microcartography",
+        "geo-puzzle-diagram",
+        "flotilla-track-diagram",
+        "finance-diorama-3d",
+        "polymatter-vector-econ",
+        "realdata-3d-columns",
+        "wealth-scale-skyscraper",
+        "globaldata-3d-scale"
+      ]
+    },
+    {
+      "id": "lesson",
+      "label": "บทเรียนและความรู้",
+      "font": "Anuphan",
+      "fontWeight": 700,
+      "subtitleFont": "Sarabun",
+      "subtitleWeight": 600,
+      "reason": "หัวข้อเรียบใช้แบ่งขั้นตอน ซับมีหัวเหมาะกับประโยคอธิบายยาว แบ่งบรรทัดตามใจความ",
+      "title": "เรียนรู้ทีละขั้น",
+      "caption": "เริ่มจากคำถามใกล้ตัวเพียงข้อเดียว",
+      "styles": [
+        "algorithm-manim-canvas",
+        "amerra-medical-3d",
+        "engineering-force-diagram",
+        "anatomy-orbit-tutorial",
+        "organ-physiology-anim",
+        "clinical-procedure-3d",
+        "domino-chain-3d",
+        "pareto-80-20-lever",
+        "domain-knowledge-poster"
+      ]
+    }
+  ],
+  "families": [
+    {
+      "name": "Itim",
+      "group": "การ์ตูนและลายมือ",
+      "weight": 400,
+      "use": "ชื่อเรื่องการ์ตูนเด็ก คำพูดสั้น ๆ",
+      "tip": "ตัวป้อมมน ใช้น้ำหนักจริง 400 ขยายขนาดแทนการทำตัวหนาปลอม"
+    },
+    {
+      "name": "Mali",
+      "group": "การ์ตูนและลายมือ",
+      "weight": 700,
+      "use": "ภาพวาดมือ สมุดเรียน หัวข้อสนุก ๆ",
+      "tip": "เว้นช่องไฟเหนืออักษรให้วรรณยุกต์ สำหรับซับยาวให้ใช้ Krub"
+    },
+    {
+      "name": "Playpen Sans Thai",
+      "group": "การ์ตูนและลายมือ",
+      "weight": 650,
+      "use": "นิทานและบทพูดตัวละคร",
+      "tip": "เลือกน้ำหนัก 600–700 เมื่อต้องอ่านบนจอเล็ก ลดจำนวนคำในกรอบคำพูด"
+    },
+    {
+      "name": "Mitr",
+      "group": "การ์ตูนและลายมือ",
+      "weight": 600,
+      "use": "การ์ตูนวิทยาศาสตร์ ป้ายคำสำคัญ",
+      "tip": "ทรงกลมหนา คุมป้ายให้สั้นเพื่อเหลือที่ให้ภาพอธิบาย"
+    },
+    {
+      "name": "Sriracha",
+      "group": "การ์ตูนและลายมือ",
+      "weight": 400,
+      "use": "คำอุทาน โน้ตข้างภาพ คำเน้น",
+      "tip": "มีลักษณะเอียง ใช้เป็นจุดเน้นคำเดียว ระวังปลายเส้นชิดขอบ"
+    },
+    {
+      "name": "Kodchasan",
+      "group": "การ์ตูนและลายมือ",
+      "weight": 600,
+      "use": "เกมทาย ป้ายชื่อตัวละคร",
+      "tip": "ทรงเรขาคณิตมน ลองกับคำถามสั้น ๆ คู่ภาพสีสด"
+    },
+    {
+      "name": "KoHo",
+      "group": "การ์ตูนและลายมือ",
+      "weight": 700,
+      "use": "คอมิกและหัวข้อวัยรุ่น",
+      "tip": "เส้นมีบุคลิก เหมาะกับป้ายสั้นบนภาพที่มีพื้นที่ว่าง"
+    },
+    {
+      "name": "K2D",
+      "group": "การ์ตูนและลายมือ",
+      "weight": 700,
+      "use": "เกม ตัวเลขคะแนน ความรู้สำหรับเด็ก",
+      "tip": "ใช้ตัวหนากับคำสั้น ทดสอบรูปเลขให้เห็นชัดขณะเคลื่อนไหว"
+    },
+    {
+      "name": "Kanit",
+      "group": "หัวข้อและคลิปสั้น",
+      "weight": 800,
+      "use": "คำเปิด Shorts ข่าว และปกคลิป",
+      "tip": "ใช้ 700 กับหัวข้อสารคดี และ 800 กับคำเปิดสั้น ๆ บนมือถือ"
+    },
+    {
+      "name": "Prompt",
+      "group": "หัวข้อและคลิปสั้น",
+      "weight": 700,
+      "use": "ชื่อสินค้า คำโปรย และราคา",
+      "tip": "ตัวค่อนข้างกว้าง ให้ขึ้นบรรทัดใหม่ตามความหมายถ้าชื่อยาว"
+    },
+    {
+      "name": "Chonburi",
+      "group": "หัวข้อและคลิปสั้น",
+      "weight": 400,
+      "use": "หัวหนังสือพิมพ์ ชื่อรายการ",
+      "tip": "เส้นหนาบางต่างกันมาก ใช้ขนาดใหญ่และพื้นหลังเรียบ"
+    },
+    {
+      "name": "Pattaya",
+      "group": "หัวข้อและคลิปสั้น",
+      "weight": 400,
+      "use": "ชื่อร้าน อาหาร ท่องเที่ยว",
+      "tip": "ใช้คำสั้นขนาดใหญ่หนึ่งตำแหน่ง เลี่ยงซับต่อเนื่อง"
+    },
+    {
+      "name": "Chakra Petch",
+      "group": "เทคโนโลยีและข้อมูล",
+      "weight": 700,
+      "use": "เทคโนโลยี วิศวกรรม อวกาศ",
+      "tip": "เส้นเหลี่ยมเข้ากับแผนผัง หลีกเลี่ยงป้ายจิ๋วที่อ่านไม่ทัน"
+    },
+    {
+      "name": "Bai Jamjuree",
+      "group": "เทคโนโลยีและข้อมูล",
+      "weight": 700,
+      "use": "กราฟ ตัวเลข ชื่อแผนที่",
+      "tip": "คงน้ำหนักเดียวกันตลอดกราฟ ตรวจสัญลักษณ์และจุดทศนิยม"
+    },
+    {
+      "name": "IBM Plex Sans Thai",
+      "group": "เทคโนโลยีและข้อมูล",
+      "weight": 500,
+      "use": "คำศัพท์ไทยปนอังกฤษ ซับเรื่องเทคโนโลยี",
+      "tip": "ใช้ 500–600 กับซับหรือคำอธิบายใต้วัตถุในฉากสามมิติ"
+    },
+    {
+      "name": "Google Sans",
+      "group": "เทคโนโลยีและข้อมูล",
+      "weight": 600,
+      "use": "สาธิตแอป ข้อความบนหน้าจอ",
+      "tip": "เหมาะกับคำสั่งสั้น ๆ และชื่อเมนูขนาดกลาง"
+    },
+    {
+      "name": "Anuphan",
+      "group": "ซับและบทเรียน",
+      "weight": 600,
+      "use": "บทเรียน งานแบรนด์ ซับไทย",
+      "tip": "ใช้ 500–600 สำหรับซับและ 700 สำหรับหัวข้อที่ต้องการความเรียบ"
+    },
+    {
+      "name": "Krub",
+      "group": "ซับและบทเรียน",
+      "weight": 600,
+      "use": "ซับภาพวาด ข้อความอธิบาย",
+      "tip": "เส้นกะทัดรัด เข้าคู่กับชื่อเรื่องลายมือที่เด่นกว่า"
+    },
+    {
+      "name": "Sarabun",
+      "group": "ซับและบทเรียน",
+      "weight": 600,
+      "use": "ซับสารคดี ชื่อบุคคล คำอธิบายยาว",
+      "tip": "เริ่มที่ 600 และแบ่งใจความให้จบภายในสองบรรทัด"
+    },
+    {
+      "name": "Noto Sans Thai",
+      "group": "ซับและบทเรียน",
+      "weight": 600,
+      "use": "ซับคลิปสั้นและข้อความทั่วไป",
+      "tip": "น้ำหนัก 500–600 ใช้เป็นซับบนพื้นรองที่ตัดกับภาพ"
+    },
+    {
+      "name": "Noto Sans Thai Looped",
+      "group": "ซับและบทเรียน",
+      "weight": 600,
+      "use": "ซับสำหรับเด็กและคนดูหลายวัย",
+      "tip": "ตัวมีหัวช่วยแยกรูปอักษร ใช้ 500–600 คู่กับหัวข้อการ์ตูน"
+    },
+    {
+      "name": "IBM Plex Sans Thai Looped",
+      "group": "ซับและบทเรียน",
+      "weight": 600,
+      "use": "ซับข่าว สารคดี ข้อมูลตัวเลข",
+      "tip": "ตัวมีหัวสำหรับข้อความที่ต้องอ่านละเอียด ระวังชื่อเฉพาะขาดกลางคำ"
+    },
+    {
+      "name": "Niramit",
+      "group": "ซับและบทเรียน",
+      "weight": 600,
+      "use": "บทเรียน ประวัติศาสตร์ ชื่อแผนที่",
+      "tip": "ใช้กับข้อความรองหรือป้ายชื่อ ลองอ่านบนจอมือถือก่อนใช้จริง"
+    },
+    {
+      "name": "Athiti",
+      "group": "ซับและบทเรียน",
+      "weight": 600,
+      "use": "คำอธิบายบนกระดานหรือภาพสไลด์",
+      "tip": "ใช้ 600 ขึ้นไปเมื่อพื้นหลังมีรายละเอียด หลีกเลี่ยงเส้นบางบนจอเล็ก"
+    },
+    {
+      "name": "Trirong",
+      "group": "ประวัติศาสตร์และวรรณกรรม",
+      "weight": 700,
+      "use": "ชื่อยุค หัวข้อประวัติศาสตร์",
+      "tip": "ตัวมีเชิง ใช้เป็นหัวบท เว้นพื้นที่ให้ชื่อสถานที่และปี พ.ศ."
+    },
+    {
+      "name": "Noto Serif Thai",
+      "group": "ประวัติศาสตร์และวรรณกรรม",
+      "weight": 700,
+      "use": "แฟ้มคดี ชื่อบทสืบสวน วรรณกรรม",
+      "tip": "รักษาส่วนปลายของตัวอักษรด้วยพื้นเข้มเรียบและขนาดใหญ่"
+    },
+    {
+      "name": "Pridi",
+      "group": "ประวัติศาสตร์และวรรณกรรม",
+      "weight": 600,
+      "use": "เรื่องเล่าและสารคดีสังคม",
+      "tip": "ใช้ 600 หรือ 700 กับหัวข้อ และวางคำอ่านยากไว้ในซับที่เรียบกว่า"
+    },
+    {
+      "name": "Maitree",
+      "group": "ประวัติศาสตร์และวรรณกรรม",
+      "weight": 600,
+      "use": "เรื่องเล่าช้า ๆ คำคม และข้อความอ้างอิง",
+      "tip": "ใช้คำอ้างสั้น ๆ ขนาดใหญ่ เผื่อเวลาให้ผู้ชมอ่านจบ"
+    },
+    {
+      "name": "Taviraj",
+      "group": "ประวัติศาสตร์และวรรณกรรม",
+      "weight": 700,
+      "use": "ชื่อบทวรรณคดีและศิลปวัฒนธรรม",
+      "tip": "เหมาะกับหัวเรื่องบนภาพนิ่งหรือฉากเคลื่อนช้า"
+    },
+    {
+      "name": "Fahkwang",
+      "group": "ศิลป์และงานแบรนด์",
+      "weight": 600,
+      "use": "แฟชั่น ไลฟ์สไตล์ ชื่อคอลเลกชัน",
+      "tip": "ตัวกว้าง เหมาะกับหัวข้อสั้นที่มีพื้นที่ด้านข้างมาก"
+    },
+    {
+      "name": "Thasadith",
+      "group": "ศิลป์และงานแบรนด์",
+      "weight": 700,
+      "use": "หัวข้อเรียบหรู เครดิตท้ายเรื่อง",
+      "tip": "เลือก 700 เมื่อขนาดเล็กลง หลีกเลี่ยงเส้นบางบนวิดีโอพื้นสว่าง"
+    },
+    {
+      "name": "Charm",
+      "group": "ศิลป์และงานแบรนด์",
+      "weight": 700,
+      "use": "ชื่อเรื่องไทย ลายเซ็น และชื่อสถานที่",
+      "tip": "ปลายเส้นยาว ต้องเผื่อพื้นที่หัวท้ายคำและทดสอบสระซ้อน"
+    },
+    {
+      "name": "Charmonman",
+      "group": "ศิลป์และงานแบรนด์",
+      "weight": 700,
+      "use": "ชื่อบทเชิงศิลป์ งานเทศกาล",
+      "tip": "ใช้เพียงหนึ่งบรรทัด เว้นด้านบนและล่างให้ส่วนโค้งของตัวเขียน"
+    },
+    {
+      "name": "Srisakdi",
+      "group": "ศิลป์และงานแบรนด์",
+      "weight": 700,
+      "use": "ชื่อเรื่องย้อนยุค การ์ดเชิญ หัวบท",
+      "tip": "รูปอักษรมีรายละเอียด ให้ใช้บนพื้นเรียบและคู่ซับ Sarabun"
+    }
+  ]
+}

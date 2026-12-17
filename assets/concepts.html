@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{topic}} · เลือกภาพเปิด</title>
+<style>
+:root{font-family:"Leelawadee UI",Tahoma,sans-serif;background:#101115;color:#fdf9ef;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0}main{width:min(94%,1660px);margin:4vh auto 3rem}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #3c3d40;padding:0 0 18px;gap:1rem}
+header strong{font-size:1.2rem;letter-spacing:-.025em}strong b{color:#ffcc54;margin-right:8px}
+header span{font-size:.9rem;color:#ceced3}h1{font-size:clamp(32px,4.3vw,76px);line-height:1.24;letter-spacing:-.045em;margin:40px 0 8px}
+h1+div{color:#ceced3;line-height:1.6;font-size:clamp(16px,1.2vw,20px)}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.8vw,32px);margin-top:2.6rem}
+article{display:flex;flex-direction:column;}a{display:block;border-radius:12px;overflow:hidden;outline-offset:4px}
+img{display:block;width:100%;max-height:55vh;object-fit:contain;background:#07080a}
+h2{display:flex;gap:.65em;align-items:baseline;font-size:clamp(18px,1.48vw,26px);line-height:1.45;letter-spacing:-.025em;font-weight:700;margin:1em 0 .4em}
+i{color:#ffd267;font-style:normal;font-variant-numeric:tabular-nums}p{color:#c8c8ce;line-height:1.65;margin:0 0 1.4rem}
+button{font:inherit;font-weight:700;color:#f8f5ee;border:1px solid #505156;border-radius:9px;background:#22242b;padding:13px 16px;cursor:pointer;align-self:flex-start;margin-top:auto}
+button:hover,button:focus-visible,button.active{background:#ffd267;color:#171204;border-color:#ffd267}
+output{display:block;margin:1rem 0;color:#ffd267;user-select:all}
+@media(max-width:850px){section{grid-template-columns:1fr;gap:2.6rem}main{width:90%;max-width:610px}header{flex-wrap:wrap}h1{margin-top:24px}}
+.sheet{margin-top:1.5rem}.sheet img{max-height:76vh}.sheet+section{margin-top:1rem}
+</style></head>
+<body><main><header><strong><b>▶</b> ภาพคอนเซปต์</strong><span>เลือกภาพเปิดคลิป · {{aspect}}</span></header>
+<h1>{{topic}}</h1><div>กดภาพเพื่อดูขนาดเต็ม แล้วส่งเลขแบบที่ชอบในแชต Codex เพื่อเริ่มทำคลิป</div>
+<section>{{cards}}</section><output aria-live="polite"></output></main>
+<script>
+const out=document.querySelector("output");
+for(const btn of document.querySelectorAll("button")){
+  btn.onclick=async()=>{
+    const msg="เลือกแบบ "+btn.dataset.number+" ทำคลิปเรื่อง "+document.querySelector("h1").textContent+" ต่อได้เลย";
+    document.querySelectorAll("button").forEach(b=>b.classList.toggle("active",b===btn));
+    try{await navigator.clipboard.writeText(msg);out.textContent="คัดลอกแล้ว นำไปวางในแชต Codex ได้เลย"}
+    catch{out.textContent=msg; window.getSelection().selectAllChildren(out)}
+  }
+}
+</script></body></html>

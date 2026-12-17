@@ -1,0 +1,259 @@
+@font-face{font-family:"Anuphan";font-style:normal;font-weight:100 700;font-display:swap;src:url("./anuphan/Anuphan[wght].ttf") format("truetype")}
+@font-face{font-family:"Athiti";font-style:normal;font-weight:700;font-display:swap;src:url("./athiti/Athiti-Bold.ttf") format("truetype")}
+@font-face{font-family:"Athiti";font-style:normal;font-weight:275;font-display:swap;src:url("./athiti/Athiti-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Athiti";font-style:normal;font-weight:300;font-display:swap;src:url("./athiti/Athiti-Light.ttf") format("truetype")}
+@font-face{font-family:"Athiti";font-style:normal;font-weight:500;font-display:swap;src:url("./athiti/Athiti-Medium.ttf") format("truetype")}
+@font-face{font-family:"Athiti";font-style:normal;font-weight:400;font-display:swap;src:url("./athiti/Athiti-Regular.ttf") format("truetype")}
+@font-face{font-family:"Athiti";font-style:normal;font-weight:600;font-display:swap;src:url("./athiti/Athiti-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:normal;font-weight:700;font-display:swap;src:url("./baijamjuree/BaiJamjuree-Bold.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:italic;font-weight:700;font-display:swap;src:url("./baijamjuree/BaiJamjuree-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:normal;font-weight:275;font-display:swap;src:url("./baijamjuree/BaiJamjuree-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:italic;font-weight:275;font-display:swap;src:url("./baijamjuree/BaiJamjuree-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:italic;font-weight:400;font-display:swap;src:url("./baijamjuree/BaiJamjuree-Italic.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:normal;font-weight:300;font-display:swap;src:url("./baijamjuree/BaiJamjuree-Light.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:italic;font-weight:300;font-display:swap;src:url("./baijamjuree/BaiJamjuree-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:normal;font-weight:500;font-display:swap;src:url("./baijamjuree/BaiJamjuree-Medium.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:italic;font-weight:500;font-display:swap;src:url("./baijamjuree/BaiJamjuree-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:normal;font-weight:400;font-display:swap;src:url("./baijamjuree/BaiJamjuree-Regular.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:normal;font-weight:600;font-display:swap;src:url("./baijamjuree/BaiJamjuree-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Bai Jamjuree";font-style:italic;font-weight:600;font-display:swap;src:url("./baijamjuree/BaiJamjuree-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:normal;font-weight:700;font-display:swap;src:url("./chakrapetch/ChakraPetch-Bold.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:italic;font-weight:700;font-display:swap;src:url("./chakrapetch/ChakraPetch-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:normal;font-weight:275;font-display:swap;src:url("./chakrapetch/ChakraPetch-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:italic;font-weight:275;font-display:swap;src:url("./chakrapetch/ChakraPetch-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:italic;font-weight:400;font-display:swap;src:url("./chakrapetch/ChakraPetch-Italic.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:normal;font-weight:300;font-display:swap;src:url("./chakrapetch/ChakraPetch-Light.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:italic;font-weight:300;font-display:swap;src:url("./chakrapetch/ChakraPetch-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:normal;font-weight:500;font-display:swap;src:url("./chakrapetch/ChakraPetch-Medium.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:italic;font-weight:500;font-display:swap;src:url("./chakrapetch/ChakraPetch-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:normal;font-weight:400;font-display:swap;src:url("./chakrapetch/ChakraPetch-Regular.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:normal;font-weight:600;font-display:swap;src:url("./chakrapetch/ChakraPetch-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Chakra Petch";font-style:italic;font-weight:600;font-display:swap;src:url("./chakrapetch/ChakraPetch-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Charm";font-style:normal;font-weight:700;font-display:swap;src:url("./charm/Charm-Bold.ttf") format("truetype")}
+@font-face{font-family:"Charm";font-style:normal;font-weight:400;font-display:swap;src:url("./charm/Charm-Regular.ttf") format("truetype")}
+@font-face{font-family:"Charmonman";font-style:normal;font-weight:700;font-display:swap;src:url("./charmonman/Charmonman-Bold.ttf") format("truetype")}
+@font-face{font-family:"Charmonman";font-style:normal;font-weight:400;font-display:swap;src:url("./charmonman/Charmonman-Regular.ttf") format("truetype")}
+@font-face{font-family:"Chonburi";font-style:normal;font-weight:400;font-display:swap;src:url("./chonburi/Chonburi-Regular.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:normal;font-weight:700;font-display:swap;src:url("./fahkwang/Fahkwang-Bold.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:italic;font-weight:700;font-display:swap;src:url("./fahkwang/Fahkwang-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:normal;font-weight:275;font-display:swap;src:url("./fahkwang/Fahkwang-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:italic;font-weight:275;font-display:swap;src:url("./fahkwang/Fahkwang-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:italic;font-weight:400;font-display:swap;src:url("./fahkwang/Fahkwang-Italic.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:normal;font-weight:300;font-display:swap;src:url("./fahkwang/Fahkwang-Light.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:italic;font-weight:300;font-display:swap;src:url("./fahkwang/Fahkwang-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:normal;font-weight:500;font-display:swap;src:url("./fahkwang/Fahkwang-Medium.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:italic;font-weight:500;font-display:swap;src:url("./fahkwang/Fahkwang-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:normal;font-weight:400;font-display:swap;src:url("./fahkwang/Fahkwang-Regular.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:normal;font-weight:600;font-display:swap;src:url("./fahkwang/Fahkwang-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Fahkwang";font-style:italic;font-weight:600;font-display:swap;src:url("./fahkwang/Fahkwang-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Google Sans";font-style:italic;font-weight:400 700;font-display:swap;src:url("./googlesans/GoogleSans-Italic[GRAD,opsz,wght].ttf") format("truetype")}
+@font-face{font-family:"Google Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url("./googlesans/GoogleSans[GRAD,opsz,wght].ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai";font-style:normal;font-weight:700;font-display:swap;src:url("./ibmplexsansthai/IBMPlexSansThai-Bold.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai";font-style:normal;font-weight:200;font-display:swap;src:url("./ibmplexsansthai/IBMPlexSansThai-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai";font-style:normal;font-weight:300;font-display:swap;src:url("./ibmplexsansthai/IBMPlexSansThai-Light.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai";font-style:normal;font-weight:500;font-display:swap;src:url("./ibmplexsansthai/IBMPlexSansThai-Medium.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai";font-style:normal;font-weight:400;font-display:swap;src:url("./ibmplexsansthai/IBMPlexSansThai-Regular.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai";font-style:normal;font-weight:600;font-display:swap;src:url("./ibmplexsansthai/IBMPlexSansThai-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai";font-style:normal;font-weight:100;font-display:swap;src:url("./ibmplexsansthai/IBMPlexSansThai-Thin.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai Looped";font-style:normal;font-weight:700;font-display:swap;src:url("./ibmplexsansthailooped/IBMPlexSansThaiLooped-Bold.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai Looped";font-style:normal;font-weight:200;font-display:swap;src:url("./ibmplexsansthailooped/IBMPlexSansThaiLooped-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai Looped";font-style:normal;font-weight:300;font-display:swap;src:url("./ibmplexsansthailooped/IBMPlexSansThaiLooped-Light.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai Looped";font-style:normal;font-weight:500;font-display:swap;src:url("./ibmplexsansthailooped/IBMPlexSansThaiLooped-Medium.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai Looped";font-style:normal;font-weight:400;font-display:swap;src:url("./ibmplexsansthailooped/IBMPlexSansThaiLooped-Regular.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai Looped";font-style:normal;font-weight:600;font-display:swap;src:url("./ibmplexsansthailooped/IBMPlexSansThaiLooped-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"IBM Plex Sans Thai Looped";font-style:normal;font-weight:100;font-display:swap;src:url("./ibmplexsansthailooped/IBMPlexSansThaiLooped-Thin.ttf") format("truetype")}
+@font-face{font-family:"Itim";font-style:normal;font-weight:400;font-display:swap;src:url("./itim/Itim-Regular.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:normal;font-weight:700;font-display:swap;src:url("./k2d/K2D-Bold.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:italic;font-weight:700;font-display:swap;src:url("./k2d/K2D-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:normal;font-weight:800;font-display:swap;src:url("./k2d/K2D-ExtraBold.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:italic;font-weight:800;font-display:swap;src:url("./k2d/K2D-ExtraBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:normal;font-weight:275;font-display:swap;src:url("./k2d/K2D-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:italic;font-weight:275;font-display:swap;src:url("./k2d/K2D-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:italic;font-weight:400;font-display:swap;src:url("./k2d/K2D-Italic.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:normal;font-weight:300;font-display:swap;src:url("./k2d/K2D-Light.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:italic;font-weight:300;font-display:swap;src:url("./k2d/K2D-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:normal;font-weight:500;font-display:swap;src:url("./k2d/K2D-Medium.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:italic;font-weight:500;font-display:swap;src:url("./k2d/K2D-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:normal;font-weight:400;font-display:swap;src:url("./k2d/K2D-Regular.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:normal;font-weight:600;font-display:swap;src:url("./k2d/K2D-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:italic;font-weight:600;font-display:swap;src:url("./k2d/K2D-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:normal;font-weight:100;font-display:swap;src:url("./k2d/K2D-Thin.ttf") format("truetype")}
+@font-face{font-family:"K2D";font-style:italic;font-weight:100;font-display:swap;src:url("./k2d/K2D-ThinItalic.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:900;font-display:swap;src:url("./kanit/Kanit-Black.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:900;font-display:swap;src:url("./kanit/Kanit-BlackItalic.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:700;font-display:swap;src:url("./kanit/Kanit-Bold.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:700;font-display:swap;src:url("./kanit/Kanit-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:800;font-display:swap;src:url("./kanit/Kanit-ExtraBold.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:800;font-display:swap;src:url("./kanit/Kanit-ExtraBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:275;font-display:swap;src:url("./kanit/Kanit-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:275;font-display:swap;src:url("./kanit/Kanit-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:400;font-display:swap;src:url("./kanit/Kanit-Italic.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:300;font-display:swap;src:url("./kanit/Kanit-Light.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:300;font-display:swap;src:url("./kanit/Kanit-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:500;font-display:swap;src:url("./kanit/Kanit-Medium.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:500;font-display:swap;src:url("./kanit/Kanit-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:400;font-display:swap;src:url("./kanit/Kanit-Regular.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:600;font-display:swap;src:url("./kanit/Kanit-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:600;font-display:swap;src:url("./kanit/Kanit-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:250;font-display:swap;src:url("./kanit/Kanit-Thin.ttf") format("truetype")}
+@font-face{font-family:"Kanit";font-style:italic;font-weight:250;font-display:swap;src:url("./kanit/Kanit-ThinItalic.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:normal;font-weight:700;font-display:swap;src:url("./koho/KoHo-Bold.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:italic;font-weight:700;font-display:swap;src:url("./koho/KoHo-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:normal;font-weight:275;font-display:swap;src:url("./koho/KoHo-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:italic;font-weight:275;font-display:swap;src:url("./koho/KoHo-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:italic;font-weight:400;font-display:swap;src:url("./koho/KoHo-Italic.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:normal;font-weight:300;font-display:swap;src:url("./koho/KoHo-Light.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:italic;font-weight:300;font-display:swap;src:url("./koho/KoHo-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:normal;font-weight:500;font-display:swap;src:url("./koho/KoHo-Medium.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:italic;font-weight:500;font-display:swap;src:url("./koho/KoHo-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:normal;font-weight:400;font-display:swap;src:url("./koho/KoHo-Regular.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:normal;font-weight:600;font-display:swap;src:url("./koho/KoHo-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"KoHo";font-style:italic;font-weight:600;font-display:swap;src:url("./koho/KoHo-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:normal;font-weight:700;font-display:swap;src:url("./kodchasan/Kodchasan-Bold.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:italic;font-weight:700;font-display:swap;src:url("./kodchasan/Kodchasan-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:normal;font-weight:275;font-display:swap;src:url("./kodchasan/Kodchasan-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:italic;font-weight:275;font-display:swap;src:url("./kodchasan/Kodchasan-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:italic;font-weight:400;font-display:swap;src:url("./kodchasan/Kodchasan-Italic.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:normal;font-weight:300;font-display:swap;src:url("./kodchasan/Kodchasan-Light.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:italic;font-weight:300;font-display:swap;src:url("./kodchasan/Kodchasan-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:normal;font-weight:500;font-display:swap;src:url("./kodchasan/Kodchasan-Medium.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:italic;font-weight:500;font-display:swap;src:url("./kodchasan/Kodchasan-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:normal;font-weight:400;font-display:swap;src:url("./kodchasan/Kodchasan-Regular.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:normal;font-weight:600;font-display:swap;src:url("./kodchasan/Kodchasan-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Kodchasan";font-style:italic;font-weight:600;font-display:swap;src:url("./kodchasan/Kodchasan-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:normal;font-weight:700;font-display:swap;src:url("./krub/Krub-Bold.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:italic;font-weight:700;font-display:swap;src:url("./krub/Krub-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:normal;font-weight:275;font-display:swap;src:url("./krub/Krub-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:italic;font-weight:275;font-display:swap;src:url("./krub/Krub-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:italic;font-weight:400;font-display:swap;src:url("./krub/Krub-Italic.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:normal;font-weight:300;font-display:swap;src:url("./krub/Krub-Light.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:italic;font-weight:300;font-display:swap;src:url("./krub/Krub-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:normal;font-weight:500;font-display:swap;src:url("./krub/Krub-Medium.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:italic;font-weight:500;font-display:swap;src:url("./krub/Krub-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:normal;font-weight:400;font-display:swap;src:url("./krub/Krub-Regular.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:normal;font-weight:600;font-display:swap;src:url("./krub/Krub-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Krub";font-style:italic;font-weight:600;font-display:swap;src:url("./krub/Krub-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Maitree";font-style:normal;font-weight:700;font-display:swap;src:url("./maitree/Maitree-Bold.ttf") format("truetype")}
+@font-face{font-family:"Maitree";font-style:normal;font-weight:275;font-display:swap;src:url("./maitree/Maitree-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Maitree";font-style:normal;font-weight:300;font-display:swap;src:url("./maitree/Maitree-Light.ttf") format("truetype")}
+@font-face{font-family:"Maitree";font-style:normal;font-weight:500;font-display:swap;src:url("./maitree/Maitree-Medium.ttf") format("truetype")}
+@font-face{font-family:"Maitree";font-style:normal;font-weight:400;font-display:swap;src:url("./maitree/Maitree-Regular.ttf") format("truetype")}
+@font-face{font-family:"Maitree";font-style:normal;font-weight:600;font-display:swap;src:url("./maitree/Maitree-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:normal;font-weight:700;font-display:swap;src:url("./mali/Mali-Bold.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:italic;font-weight:700;font-display:swap;src:url("./mali/Mali-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:normal;font-weight:275;font-display:swap;src:url("./mali/Mali-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:italic;font-weight:275;font-display:swap;src:url("./mali/Mali-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:italic;font-weight:400;font-display:swap;src:url("./mali/Mali-Italic.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:normal;font-weight:300;font-display:swap;src:url("./mali/Mali-Light.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:italic;font-weight:300;font-display:swap;src:url("./mali/Mali-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:normal;font-weight:500;font-display:swap;src:url("./mali/Mali-Medium.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:italic;font-weight:500;font-display:swap;src:url("./mali/Mali-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:normal;font-weight:400;font-display:swap;src:url("./mali/Mali-Regular.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:normal;font-weight:600;font-display:swap;src:url("./mali/Mali-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Mali";font-style:italic;font-weight:600;font-display:swap;src:url("./mali/Mali-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Mitr";font-style:normal;font-weight:700;font-display:swap;src:url("./mitr/Mitr-Bold.ttf") format("truetype")}
+@font-face{font-family:"Mitr";font-style:normal;font-weight:275;font-display:swap;src:url("./mitr/Mitr-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Mitr";font-style:normal;font-weight:300;font-display:swap;src:url("./mitr/Mitr-Light.ttf") format("truetype")}
+@font-face{font-family:"Mitr";font-style:normal;font-weight:500;font-display:swap;src:url("./mitr/Mitr-Medium.ttf") format("truetype")}
+@font-face{font-family:"Mitr";font-style:normal;font-weight:400;font-display:swap;src:url("./mitr/Mitr-Regular.ttf") format("truetype")}
+@font-face{font-family:"Mitr";font-style:normal;font-weight:600;font-display:swap;src:url("./mitr/Mitr-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:normal;font-weight:700;font-display:swap;src:url("./niramit/Niramit-Bold.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:italic;font-weight:700;font-display:swap;src:url("./niramit/Niramit-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:normal;font-weight:275;font-display:swap;src:url("./niramit/Niramit-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:italic;font-weight:275;font-display:swap;src:url("./niramit/Niramit-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:italic;font-weight:400;font-display:swap;src:url("./niramit/Niramit-Italic.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:normal;font-weight:300;font-display:swap;src:url("./niramit/Niramit-Light.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:italic;font-weight:300;font-display:swap;src:url("./niramit/Niramit-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:normal;font-weight:500;font-display:swap;src:url("./niramit/Niramit-Medium.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:italic;font-weight:500;font-display:swap;src:url("./niramit/Niramit-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:normal;font-weight:400;font-display:swap;src:url("./niramit/Niramit-Regular.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:normal;font-weight:600;font-display:swap;src:url("./niramit/Niramit-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Niramit";font-style:italic;font-weight:600;font-display:swap;src:url("./niramit/Niramit-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Noto Sans Thai";font-style:normal;font-weight:100 900;font-display:swap;src:url("./notosansthai/NotoSansThai[wdth,wght].ttf") format("truetype")}
+@font-face{font-family:"Noto Sans Thai Looped";font-style:normal;font-weight:100 900;font-display:swap;src:url("./notosansthailooped/NotoSansThaiLooped[wdth,wght].ttf") format("truetype")}
+@font-face{font-family:"Noto Serif Thai";font-style:normal;font-weight:100 900;font-display:swap;src:url("./notoserifthai/NotoSerifThai[wdth,wght].ttf") format("truetype")}
+@font-face{font-family:"Pattaya";font-style:normal;font-weight:400;font-display:swap;src:url("./pattaya/Pattaya-Regular.ttf") format("truetype")}
+@font-face{font-family:"Playpen Sans Thai";font-style:normal;font-weight:100 800;font-display:swap;src:url("./playpensansthai/PlaypenSansThai[wght].ttf") format("truetype")}
+@font-face{font-family:"Pridi";font-style:normal;font-weight:700;font-display:swap;src:url("./pridi/Pridi-Bold.ttf") format("truetype")}
+@font-face{font-family:"Pridi";font-style:normal;font-weight:275;font-display:swap;src:url("./pridi/Pridi-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Pridi";font-style:normal;font-weight:300;font-display:swap;src:url("./pridi/Pridi-Light.ttf") format("truetype")}
+@font-face{font-family:"Pridi";font-style:normal;font-weight:500;font-display:swap;src:url("./pridi/Pridi-Medium.ttf") format("truetype")}
+@font-face{font-family:"Pridi";font-style:normal;font-weight:400;font-display:swap;src:url("./pridi/Pridi-Regular.ttf") format("truetype")}
+@font-face{font-family:"Pridi";font-style:normal;font-weight:600;font-display:swap;src:url("./pridi/Pridi-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:900;font-display:swap;src:url("./prompt/Prompt-Black.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:italic;font-weight:900;font-display:swap;src:url("./prompt/Prompt-BlackItalic.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:700;font-display:swap;src:url("./prompt/Prompt-Bold.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:italic;font-weight:700;font-display:swap;src:url("./prompt/Prompt-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:800;font-display:swap;src:url("./prompt/Prompt-ExtraBold.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:italic;font-weight:800;font-display:swap;src:url("./prompt/Prompt-ExtraBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:275;font-display:swap;src:url("./prompt/Prompt-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:italic;font-weight:275;font-display:swap;src:url("./prompt/Prompt-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:italic;font-weight:400;font-display:swap;src:url("./prompt/Prompt-Italic.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:300;font-display:swap;src:url("./prompt/Prompt-Light.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:italic;font-weight:300;font-display:swap;src:url("./prompt/Prompt-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:500;font-display:swap;src:url("./prompt/Prompt-Medium.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:italic;font-weight:500;font-display:swap;src:url("./prompt/Prompt-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:400;font-display:swap;src:url("./prompt/Prompt-Regular.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:600;font-display:swap;src:url("./prompt/Prompt-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:italic;font-weight:600;font-display:swap;src:url("./prompt/Prompt-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:normal;font-weight:250;font-display:swap;src:url("./prompt/Prompt-Thin.ttf") format("truetype")}
+@font-face{font-family:"Prompt";font-style:italic;font-weight:250;font-display:swap;src:url("./prompt/Prompt-ThinItalic.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:700;font-display:swap;src:url("./sarabun/Sarabun-Bold.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:italic;font-weight:700;font-display:swap;src:url("./sarabun/Sarabun-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:800;font-display:swap;src:url("./sarabun/Sarabun-ExtraBold.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:italic;font-weight:800;font-display:swap;src:url("./sarabun/Sarabun-ExtraBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:275;font-display:swap;src:url("./sarabun/Sarabun-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:italic;font-weight:275;font-display:swap;src:url("./sarabun/Sarabun-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:italic;font-weight:400;font-display:swap;src:url("./sarabun/Sarabun-Italic.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:300;font-display:swap;src:url("./sarabun/Sarabun-Light.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:italic;font-weight:300;font-display:swap;src:url("./sarabun/Sarabun-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:500;font-display:swap;src:url("./sarabun/Sarabun-Medium.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:italic;font-weight:500;font-display:swap;src:url("./sarabun/Sarabun-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:400;font-display:swap;src:url("./sarabun/Sarabun-Regular.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:600;font-display:swap;src:url("./sarabun/Sarabun-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:italic;font-weight:600;font-display:swap;src:url("./sarabun/Sarabun-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:normal;font-weight:250;font-display:swap;src:url("./sarabun/Sarabun-Thin.ttf") format("truetype")}
+@font-face{font-family:"Sarabun";font-style:italic;font-weight:250;font-display:swap;src:url("./sarabun/Sarabun-ThinItalic.ttf") format("truetype")}
+@font-face{font-family:"Sriracha";font-style:normal;font-weight:400;font-display:swap;src:url("./sriracha/Sriracha-Regular.ttf") format("truetype")}
+@font-face{font-family:"Srisakdi";font-style:normal;font-weight:700;font-display:swap;src:url("./srisakdi/Srisakdi-Bold.ttf") format("truetype")}
+@font-face{font-family:"Srisakdi";font-style:normal;font-weight:400;font-display:swap;src:url("./srisakdi/Srisakdi-Regular.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:normal;font-weight:900;font-display:swap;src:url("./taviraj/Taviraj-Black.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:italic;font-weight:900;font-display:swap;src:url("./taviraj/Taviraj-BlackItalic.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:normal;font-weight:700;font-display:swap;src:url("./taviraj/Taviraj-Bold.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:italic;font-weight:700;font-display:swap;src:url("./taviraj/Taviraj-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:normal;font-weight:800;font-display:swap;src:url("./taviraj/Taviraj-ExtraBold.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:italic;font-weight:800;font-display:swap;src:url("./taviraj/Taviraj-ExtraBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:normal;font-weight:275;font-display:swap;src:url("./taviraj/Taviraj-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:italic;font-weight:275;font-display:swap;src:url("./taviraj/Taviraj-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:italic;font-weight:400;font-display:swap;src:url("./taviraj/Taviraj-Italic.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:normal;font-weight:300;font-display:swap;src:url("./taviraj/Taviraj-Light.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:italic;font-weight:300;font-display:swap;src:url("./taviraj/Taviraj-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:normal;font-weight:500;font-display:swap;src:url("./taviraj/Taviraj-Medium.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:italic;font-weight:500;font-display:swap;src:url("./taviraj/Taviraj-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:normal;font-weight:400;font-display:swap;src:url("./taviraj/Taviraj-Regular.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:normal;font-weight:600;font-display:swap;src:url("./taviraj/Taviraj-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:italic;font-weight:600;font-display:swap;src:url("./taviraj/Taviraj-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:normal;font-weight:250;font-display:swap;src:url("./taviraj/Taviraj-Thin.ttf") format("truetype")}
+@font-face{font-family:"Taviraj";font-style:italic;font-weight:250;font-display:swap;src:url("./taviraj/Taviraj-ThinItalic.ttf") format("truetype")}
+@font-face{font-family:"Thasadith";font-style:normal;font-weight:700;font-display:swap;src:url("./thasadith/Thasadith-Bold.ttf") format("truetype")}
+@font-face{font-family:"Thasadith";font-style:italic;font-weight:700;font-display:swap;src:url("./thasadith/Thasadith-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Thasadith";font-style:italic;font-weight:400;font-display:swap;src:url("./thasadith/Thasadith-Italic.ttf") format("truetype")}
+@font-face{font-family:"Thasadith";font-style:normal;font-weight:400;font-display:swap;src:url("./thasadith/Thasadith-Regular.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:normal;font-weight:900;font-display:swap;src:url("./trirong/Trirong-Black.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:italic;font-weight:900;font-display:swap;src:url("./trirong/Trirong-BlackItalic.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:normal;font-weight:700;font-display:swap;src:url("./trirong/Trirong-Bold.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:italic;font-weight:700;font-display:swap;src:url("./trirong/Trirong-BoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:normal;font-weight:800;font-display:swap;src:url("./trirong/Trirong-ExtraBold.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:italic;font-weight:800;font-display:swap;src:url("./trirong/Trirong-ExtraBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:normal;font-weight:275;font-display:swap;src:url("./trirong/Trirong-ExtraLight.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:italic;font-weight:275;font-display:swap;src:url("./trirong/Trirong-ExtraLightItalic.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:italic;font-weight:400;font-display:swap;src:url("./trirong/Trirong-Italic.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:normal;font-weight:300;font-display:swap;src:url("./trirong/Trirong-Light.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:italic;font-weight:300;font-display:swap;src:url("./trirong/Trirong-LightItalic.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:normal;font-weight:500;font-display:swap;src:url("./trirong/Trirong-Medium.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:italic;font-weight:500;font-display:swap;src:url("./trirong/Trirong-MediumItalic.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:normal;font-weight:400;font-display:swap;src:url("./trirong/Trirong-Regular.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:normal;font-weight:600;font-display:swap;src:url("./trirong/Trirong-SemiBold.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:italic;font-weight:600;font-display:swap;src:url("./trirong/Trirong-SemiBoldItalic.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:normal;font-weight:250;font-display:swap;src:url("./trirong/Trirong-Thin.ttf") format("truetype")}
+@font-face{font-family:"Trirong";font-style:italic;font-weight:250;font-display:swap;src:url("./trirong/Trirong-ThinItalic.ttf") format("truetype")}

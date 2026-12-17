@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="th"><meta charset="utf-8"><title>ยาดีฟ YouTube AI</title>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<body><script type="module">
+import {ExplainerStage,ASPECT_PRESETS} from "/core/runtime/stage.js";
+import {draw} from "/scene.js";
+const {plan,timing,aspect,geometry} = window.job;
+plan.aspect=aspect;
+if (!ASPECT_PRESETS[aspect]) ASPECT_PRESETS[aspect]=geometry;
+const {font,fontWeight,subtitleFont,subtitleWeight}=plan;
+await document.fonts.ready;
+for (const [name,weight] of [[font,fontWeight],[subtitleFont,subtitleWeight]]) {
+  const loaded = await document.fonts.load(weight+' 56px "'+name+'"','ภาษาไทย เก้าอี้');
+  if (!loaded.length) throw Error("โหลดฟอนต์ไม่สำเร็จ "+name);
+}
+const st = new ExplainerStage({id:plan.style,title:plan.topic,duration:timing.seconds,capture:true});
+const c=st.ctx, W=st.W,H=st.H;
+const segments=new Intl.Segmenter('th',{granularity:'word'});
+function caption(text){
+  const width=st.safe.w-52;
+  const scale=Math.min(W,H)/1080, minSize=Math.max(1,Math.round(37*scale));
+  let lines=[],size=Math.round((st.isPortrait?55:50)*scale);
+  for(;size>=minSize;size-=Math.max(1,Math.round(2*scale))){
+    c.font=subtitleWeight+' '+size+'px "'+subtitleFont+'"';
+    let line=''; lines=[];
+    for(const {segment} of segments.segment(text)){
+      if(line && c.measureText(line+segment).width>width){lines.push(line.trim());line='';}
+      line+=segment;
+    }
+    if(line.trim())lines.push(line.trim());
+    if(lines.length<=2 && lines.every(l=>c.measureText(l).width<=width))break;
+  }
+  if(size<minSize) throw Error("แบ่งซับให้สั้นลง "+text);
+  const step=size*1.44;
+  const baseline=st.safe.bottom-30;
+  const y=baseline-step*(lines.length-1);
+  const w=Math.max(...lines.map(l=>c.measureText(l).width))+48;
+  c.fillStyle='rgba(10,9,44,.90)';
+  c.beginPath();c.roundRect((W-w)/2,y-size*1.22,w,step*lines.length+14,20);c.fill();
+  lines.forEach((l,i)=>st.drawText(l,W/2,y+step*i,{family:subtitleFont,size,weight:subtitleWeight,align:'center',role:'subtitle'}));
+}
+st.start(t=>{
+  let index=timing.scenes.findIndex(s=>s.end>t);
+  if(index<0) index=timing.scenes.length-1;
+  const beat=timing.scenes[index],scene=plan.scenes[index];
+  const progress=(t-beat.start)/(beat.end-beat.start);
+  c.save();
+  draw({st,c,W,H,t,portrait:st.isPortrait,progress,beat,index,scene,plan,font,fontWeight,subtitleFont,subtitleWeight,timing});
+  c.restore();
+  if (plan.captions!==false && scene.captions!==false && !scene.titleCard && beat.caption) caption(beat.caption);
+});
+const preview = timing.draft ? document.createElement("canvas") : null;
+if(preview){
+  // Preserve the exact aspect and even pixels for H.264, also for custom formats.
+  const gcd=(a,b)=>b?gcd(b,a%b):a;
+  const unit=gcd(W,H), scale=2*Math.max(1,Math.round(unit/4));
+  preview.width=W/unit*scale;
+  preview.height=H/unit*scale;
+}
+window.drawFrame=t=>{
+  st.seekTo(t);
+  const bad=st.frameTexts.find(b=>b.alpha>.2 && (b.x0<0 || b.y0<0 || b.x1>W || b.y1>H));
+  if(bad)throw Error("ข้อความล้น "+bad.text+" @"+t);
+  if(preview){
+    preview.getContext("2d").drawImage(st.canvas,0,0,preview.width,preview.height);
+    return preview.toDataURL("image/jpeg",.88).split(",")[1];
+  }
+  return st.canvas.toDataURL("image/jpeg",0.955).split(",")[1];
+};
+</script></body></html>

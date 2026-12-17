@@ -1,0 +1,2561 @@
+[
+ {
+  "id": "macbook-3d-showcase",
+  "title": "เปิดตัวแล็ปท็อปไทเทเนียม",
+  "category": "แนะนำสินค้าและแอป",
+  "channel": "",
+  "en": "Titanium Laptop Reveal",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#D4D4D8",
+   "#18181B",
+   "#2563EB",
+   "#52525B"
+  ]
+ },
+ {
+  "id": "saas-spatial-tour",
+  "title": "พาชมแอปด้วยภาพสามมิติ",
+  "category": "แนะนำสินค้าและแอป",
+  "channel": "",
+  "en": "Spatial Glass Walkthrough",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#EAE5DC",
+   "#2563EB",
+   "#93C5FD",
+   "#14161C"
+  ]
+ },
+ {
+  "id": "iphone-spatial-reel",
+  "title": "เปิดตัวแอปมือถือในสตูดิโอ",
+  "category": "แนะนำสินค้าและแอป",
+  "channel": "",
+  "en": "Mobile Studio Reel",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F5EFE6",
+   "#111827",
+   "#2563EB",
+   "#EC4899",
+   "#10B981"
+  ]
+ },
+ {
+  "id": "spatial-command-k",
+  "title": "สั่งงานทั้งระบบด้วยคีย์ลัด",
+  "category": "แนะนำสินค้าและแอป",
+  "channel": "",
+  "en": "Command-K Spotlight",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F2EFE9",
+   "#DDD7CC",
+   "#18181B",
+   "#D97706",
+   "#2563EB"
+  ]
+ },
+ {
+  "id": "github-3d-skyline",
+  "title": "จากโค้ดสู่เมืองสามมิติ",
+  "category": "แนะนำสินค้าและแอป",
+  "channel": "",
+  "en": "Commit Skyline",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#060D14",
+   "#10B981",
+   "#34D399",
+   "#FACC15",
+   "#E2E8F0"
+  ]
+ },
+ {
+  "id": "bento-keynote",
+  "title": "หกฟีเจอร์เด่นในภาพเดียว",
+  "category": "แนะนำสินค้าและแอป",
+  "channel": "",
+  "en": "Keynote Bento Grid",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#E5E0D5",
+   "#18181B",
+   "#D4AF37",
+   "#2563EB"
+  ]
+ },
+ {
+  "id": "product-hunt-teaser",
+  "title": "เบื้องหลังแอปมาแรง",
+  "category": "แนะนำสินค้าและแอป",
+  "channel": "",
+  "en": "Launch Day Reel",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F2EFE9",
+   "#DDD7CC",
+   "#EA580C",
+   "#D4AF37",
+   "#18181B"
+  ]
+ },
+ {
+  "id": "before-after-ux-slider",
+  "title": "ก่อนและหลังปรับหน้าแอป",
+  "category": "แนะนำสินค้าและแอป",
+  "channel": "",
+  "en": "Before & After Split Wipe",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#EAE5DC",
+   "#2563EB",
+   "#94A3B8",
+   "#14161C"
+  ]
+ },
+ {
+  "id": "pricing-tier-magnet",
+  "title": "เลือกราคารายเดือนหรือรายปี",
+  "category": "แนะนำสินค้าและแอป",
+  "channel": "",
+  "en": "SaaS Pricing & Pro-Tier Spotlight",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#EAE5DC",
+   "#2563EB",
+   "#D4AF37",
+   "#14161C"
+  ]
+ },
+ {
+  "id": "founder-mrr-milestone",
+  "title": "เส้นทางสู่รายได้ก้อนแรก",
+  "category": "แนะนำสินค้าและแอป",
+  "channel": "",
+  "en": "Founder Revenue Milestone",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#DCEAF7",
+   "#1E4E8C",
+   "#FFFFFF",
+   "#D4AF37",
+   "#0F172A"
+  ]
+ },
+ {
+  "id": "kinetic-stomp-drums",
+  "title": "ตัวอักษรขยับตามจังหวะ",
+  "category": "คลิปสั้น",
+  "channel": "",
+  "en": "Percussion Type Stomp",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#BEF264",
+   "#09090B",
+   "#2563EB",
+   "#FB7185",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "id": "social-thread-viral",
+  "title": "จากโค้ดสู่โพสต์ไวรัล",
+  "category": "คลิปสั้น",
+  "channel": "",
+  "en": "Thread & Chat Breakdown",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#EAE5DC",
+   "#0284C7",
+   "#F43F5E",
+   "#14161C"
+  ]
+ },
+ {
+  "id": "year-wrapped-recap",
+  "title": "สรุปผลงานตลอดปี",
+  "category": "คลิปสั้น",
+  "channel": "",
+  "en": "Annual Wrapped Reel",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#1E0038",
+   "#FF007F",
+   "#CCFF00",
+   "#00F5D4",
+   "#FF6D00"
+  ]
+ },
+ {
+  "id": "satire-punch-explainer",
+  "title": "แก้เรื่องเดียว ทำไมพังสามอย่าง",
+  "category": "คลิปสั้น",
+  "channel": "@theangryexplainer",
+  "en": "Satire Punch Explainer",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#020202",
+   "#5DDDE5",
+   "#F8F8F4",
+   "#FF3D41",
+   "#4DE983",
+   "#62A6FF",
+   "#FF863D",
+   "#FFD454"
+  ]
+ },
+ {
+  "id": "quiz-countdown-hook",
+  "title": "เกมทายใจกระดาษพับ",
+  "category": "คลิปสั้น",
+  "channel": "",
+  "en": "5-Second Brain-Teaser Quiz Reel",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#EAE5DC",
+   "#2563EB",
+   "#D97706",
+   "#14161C"
+  ]
+ },
+ {
+  "id": "receipt-expose-scroll",
+  "title": "ไขปริศนาใบเสร็จที่พัก",
+  "category": "คลิปสั้น",
+  "channel": "",
+  "en": "Itemized Cost Receipt Unroll",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#211D22",
+   "#FF5C68",
+   "#EABB84",
+   "#FFF0CE",
+   "#75696C"
+  ]
+ },
+ {
+  "id": "day30-challenge-tracker",
+  "title": "ทดลองขายภาพพิมพ์ 30 วัน",
+  "category": "คลิปสั้น",
+  "channel": "",
+  "en": "30-Day Experiment Scoreboard",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F2EFE9",
+   "#DDD7CC",
+   "#D97706",
+   "#059669",
+   "#18181B"
+  ]
+ },
+ {
+  "id": "quote-highlighter-reel",
+  "title": "ขีดเส้นใต้คำคม",
+  "category": "คลิปสั้น",
+  "channel": "",
+  "en": "Editorial Book Quote Highlighter",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#372E2B",
+   "#D79A35",
+   "#438E73",
+   "#FAEBCB",
+   "#382B22"
+  ]
+ },
+ {
+  "id": "viral-retention-hook",
+  "title": "ทำไมลูกบอลถึงเด้งขึ้น",
+  "category": "คลิปสั้น",
+  "channel": "",
+  "en": "3-Second Pattern-Interrupt Hook",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#EAE5DC",
+   "#E11D48",
+   "#2563EB",
+   "#14161C"
+  ]
+ },
+ {
+  "id": "casually-minimal-doodle",
+  "title": "การ์ตูนล้อเลียนชีวิตในห้องประชุม",
+  "category": "คลิปสั้น",
+  "channel": "@CasuallyExplained",
+  "en": "Deadpan Minimalist Stick Doodle",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#000000",
+   "#79C9FF",
+   "#F40000",
+   "#F7BA61",
+   "#C5ECFD",
+   "#FAFF0C",
+   "#BB3EE0",
+   "#75FF59"
+  ]
+ },
+ {
+  "id": "infographics-flat-motion",
+  "title": "คูปองส่วนลดกับการลงทุน",
+  "category": "คลิปสั้น",
+  "channel": "@TheInfographicsShow",
+  "en": "Bold Flat Motion Infographic",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#2DC9B3",
+   "#6FE0CC",
+   "#D9A947",
+   "#AD3131",
+   "#6C8782",
+   "#0D0C2B",
+   "#F5F3E7"
+  ]
+ },
+ {
+  "id": "agent-swarm-orch",
+  "title": "ทีมผู้ช่วย AI ทำงานร่วมกัน",
+  "category": "AI และเทคโนโลยี",
+  "channel": "",
+  "en": "Multi-Agent Topology",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#0F1117",
+   "#1B1F2A",
+   "#F59E0B",
+   "#38BDF8",
+   "#F8FAFC"
+  ]
+ },
+ {
+  "id": "cinema-code-diff",
+  "title": "ปรับโค้ดให้ทำงานเร็วขึ้น",
+  "category": "AI และเทคโนโลยี",
+  "channel": "",
+  "en": "Code Diff & Flamegraph",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F2EFE9",
+   "#DDD7CC",
+   "#DC2626",
+   "#059669",
+   "#18181B"
+  ]
+ },
+ {
+  "id": "cli-terminal-launch",
+  "title": "เปิดตัวเครื่องมือผ่านหน้าคำสั่ง",
+  "category": "AI และเทคโนโลยี",
+  "channel": "",
+  "en": "Frosted CLI Walkthrough",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F2EFE9",
+   "#D4D4D8",
+   "#18181B",
+   "#EA580C",
+   "#059669"
+  ]
+ },
+ {
+  "id": "llm-transformer-3d",
+  "title": "AI เดาคำถัดไปได้อย่างไร",
+  "category": "AI และเทคโนโลยี",
+  "channel": "@3blue1brown",
+  "en": "3D Neural & Math Matrix",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#080808",
+   "#FAF9F5",
+   "#58C4DD",
+   "#83C167",
+   "#FC6255",
+   "#FFFF00",
+   "#FFE36A"
+  ]
+ },
+ {
+  "id": "system-arch-iso",
+  "title": "ทำไมแคชถึงทำให้เว็บเร็วขึ้น",
+  "category": "AI และเทคโนโลยี",
+  "channel": "@ByteByteGo",
+  "en": "Isometric Cloud Diagram",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#050505",
+   "#71E1BE",
+   "#80CBFF",
+   "#EED48B",
+   "#DC362E"
+  ]
+ },
+ {
+  "id": "algorithm-manim-canvas",
+  "title": "แข่งกันหาเส้นทางสั้นที่สุด",
+  "category": "AI และเทคโนโลยี",
+  "channel": "@Reducible",
+  "en": "Animated Algorithm Visualizer",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#100D25",
+   "#361080",
+   "#7B32E3",
+   "#D9C6FF",
+   "#A7C5FF",
+   "#FFF568",
+   "#FFFBFF"
+  ]
+ },
+ {
+  "id": "intuitive-3d-physics",
+  "title": "ทรานซิสเตอร์ทำงานอย่างไร",
+  "category": "AI และเทคโนโลยี",
+  "channel": "@EugeneKhutoryansky",
+  "en": "Intuitive 3D Physics",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#000000",
+   "#FFCA22",
+   "#FF1018",
+   "#173DFF",
+   "#28ED42",
+   "#75E5FF"
+  ]
+ },
+ {
+  "id": "kinetic-data-poster",
+  "title": "ยอดส่งมอบรถยนต์ไฟฟ้า",
+  "category": "AI และเทคโนโลยี",
+  "channel": "@visualcap",
+  "en": "Kinetic Data Poster",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#211E36",
+   "#FFCF49",
+   "#F9F7EF",
+   "#EA2643",
+   "#829BCD",
+   "#100F19"
+  ]
+ },
+ {
+  "id": "stat-chart-race",
+  "title": "กราฟแท่งแข่งกันข้ามเวลา",
+  "category": "AI และเทคโนโลยี",
+  "channel": "@DataIsBeautifulOfficial",
+  "en": "Animated Bar Chart Race",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#131D32",
+   "#40B6B3",
+   "#F47358",
+   "#DA407C",
+   "#265AF1",
+   "#FFB734"
+  ]
+ },
+ {
+  "id": "ai-risk-creature-fable",
+  "title": "เมื่อ AI ได้คะแนนเต็ม",
+  "category": "AI และเทคโนโลยี",
+  "channel": "@RationalAnimations",
+  "en": "Illustrated Thought-Experiment Fable",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#0D0A12",
+   "#FA202C",
+   "#741526",
+   "#FFF0CB",
+   "#FFC34D",
+   "#599F95"
+  ]
+ },
+ {
+  "id": "ai-automation-pipeline",
+  "title": "ระบบอัตโนมัติทำงานต่อกัน",
+  "category": "AI และเทคโนโลยี",
+  "channel": "",
+  "en": "Autonomous Content & Lead Pipeline",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F2EFE9",
+   "#D4AF37",
+   "#2563EB",
+   "#18181B",
+   "#DDD7CC"
+  ]
+ },
+ {
+  "id": "old-vs-new-workflow",
+  "title": "เทียบเวลาทำงานสองวิธี",
+  "category": "AI และเทคโนโลยี",
+  "channel": "",
+  "en": "Manual vs. AI Split Comparison",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F2EFE9",
+   "#DDD7CC",
+   "#DC2626",
+   "#2563EB",
+   "#18181B"
+  ]
+ },
+ {
+  "id": "prompt-to-profit-loop",
+  "title": "หนึ่งไอเดียต่อยอดได้กี่แบบ",
+  "category": "AI และเทคโนโลยี",
+  "channel": "",
+  "en": "Multi-Channel Content Flywheel",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#EAE5DC",
+   "#D4AF37",
+   "#2563EB",
+   "#14161C"
+  ]
+ },
+ {
+  "id": "side-hustle-scoreboard",
+  "title": "เปรียบเทียบรายได้เสริม",
+  "category": "AI และเทคโนโลยี",
+  "channel": "",
+  "en": "ROI Tier & Ranking Scoreboard",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#DCEAF7",
+   "#1E4E8C",
+   "#FFFFFF",
+   "#D4AF37",
+   "#0F172A"
+  ]
+ },
+ {
+  "id": "api-cost-showdown",
+  "title": "แกะบิลค่าใช้ AI",
+  "category": "AI และเทคโนโลยี",
+  "channel": "",
+  "en": "SaaS vs. Open-Source Cost Breakdown",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#EAE5DC",
+   "#18181B",
+   "#0284C7",
+   "#E11D48"
+  ]
+ },
+ {
+  "id": "local-vs-cloud-stack",
+  "title": "เมื่อส่งคำสั่งให้ AI ข้อมูลไปไหน",
+  "category": "AI และเทคโนโลยี",
+  "channel": "",
+  "en": "Cloud vs. Local AI Architecture",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F2EFE9",
+   "#DDD7CC",
+   "#18181B",
+   "#059669",
+   "#DC2626"
+  ]
+ },
+ {
+  "id": "tool-stack-blueprint",
+  "title": "เครื่องมือสำหรับสตูดิโอคนเดียว",
+  "category": "AI และเทคโนโลยี",
+  "channel": "",
+  "en": "Solo Creator Tech Stack Layers",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#0B1832",
+   "#7DE7FF",
+   "#C8FF7A",
+   "#EFF7FC",
+   "#AC9FFF"
+  ]
+ },
+ {
+  "id": "branch-hardware-3d",
+  "title": "เจาะลึกชิปประมวลผล",
+  "category": "AI และเทคโนโลยี",
+  "channel": "@BranchEducation",
+  "en": "3D Microchip & Silicon Cutaway",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#1E1E1E",
+   "#BEBFBA",
+   "#58615E",
+   "#AAA9A3",
+   "#C77B4E",
+   "#FBEC65",
+   "#30D7F4"
+  ]
+ },
+ {
+  "id": "coldfusion-empire",
+  "title": "จากเกมสู่ธุรกิจ AI",
+  "category": "สารคดี",
+  "channel": "@ColdFusion",
+  "en": "Dark Tech Empire Documentary",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#07111E",
+   "#343438",
+   "#CDCDCE",
+   "#FEFEFE",
+   "#83BDD1",
+   "#FFC728",
+   "#C50035",
+   "#62330D"
+  ]
+ },
+ {
+  "id": "vox-halftone",
+  "title": "ทำไมแวนคูเวอร์ถึงมีตึกสูง",
+  "category": "สารคดี",
+  "channel": "@Vox",
+  "en": "Editorial Halftone & Relief Map",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FFDB26",
+   "#FFFDF7",
+   "#131313",
+   "#E9DBBE",
+   "#8FB4B4",
+   "#183953",
+   "#231425"
+  ]
+ },
+ {
+  "id": "magnates-corkboard",
+  "title": "ตามรอยเงินในบัญชีลับ",
+  "category": "สารคดี",
+  "channel": "@MagnatesMedia",
+  "en": "Investigative Evidence Board",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#171213",
+   "#855736",
+   "#E7AC51",
+   "#F32238",
+   "#FFF4DC"
+  ]
+ },
+ {
+  "id": "split-timeline-heist",
+  "title": "สิบวินาทีก่อนลงจอด",
+  "category": "สารคดี",
+  "channel": "@primalspace",
+  "en": "Split Timeline Heist",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#C5B8A4",
+   "#F5EBD6",
+   "#17232B",
+   "#EAB565",
+   "#FF560B",
+   "#F32809",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "id": "sunnyv2-rise-fall",
+  "title": "สี่ปีสู่จุดสูงสุดของช่อง",
+  "category": "สารคดี",
+  "channel": "@SunnyV2",
+  "en": "Creator Rise & Fall Documentary",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#000000",
+   "#FFFFFF",
+   "#CC0714",
+   "#F8BE58",
+   "#E9A28A"
+  ]
+ },
+ {
+  "id": "aviation-blackbox-radar",
+  "title": "สัญญาณสุดท้ายบนจอเรดาร์",
+  "category": "สารคดี",
+  "channel": "@MiniAirCrashInvestigation",
+  "en": "Flight Radar & Black-Box Timeline",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#15376E",
+   "#91C0EA",
+   "#FF3436",
+   "#FFFCF2",
+   "#061823",
+   "#65F3BA",
+   "#FFB655"
+  ]
+ },
+ {
+  "id": "fern-3d-crime-room",
+  "title": "7 วินาทีในห้องนิรภัย",
+  "category": "สารคดี",
+  "channel": "@fern-tv",
+  "en": "3D Isometric Crime Scene",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#0A1420",
+   "#90A4AF",
+   "#72E6FF",
+   "#FFAA42",
+   "#FF3752",
+   "#F4F4EC"
+  ]
+ },
+ {
+  "id": "ponzi-pyramid-collapse",
+  "title": "เงินของผู้ลงทุนคนแรกมาจากไหน",
+  "category": "สารคดี",
+  "channel": "@Explains101",
+  "en": "3D Ponzi Liquidity Collapse",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#BC2026",
+   "#FFFFFF",
+   "#090909",
+   "#ED554C",
+   "#28A6D9",
+   "#AACA35",
+   "#FFD450",
+   "#D49B33"
+  ]
+ },
+ {
+  "id": "dayone-docu-essay",
+  "title": "เล่าเรื่องผ่านค่ำคืนในเมือง",
+  "category": "สารคดี",
+  "channel": "@dayonefilmsofficial",
+  "en": "Monochrome Ink & Crimson Essay",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#0C0C0C",
+   "#040404",
+   "#2B2C3E",
+   "#646470",
+   "#DFDECD",
+   "#EEE9D5",
+   "#CF2D32"
+  ]
+ },
+ {
+  "id": "aviation-design-chronicle",
+  "title": "เที่ยวบินเหนือขั้วโลก",
+  "category": "สารคดี",
+  "channel": "@MustardChannel",
+  "en": "Cinematic 3D Aviation Cutaway",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#141426",
+   "#144555",
+   "#77CEC7",
+   "#F6FBF3",
+   "#FFC662",
+   "#CD502B"
+  ]
+ },
+ {
+  "id": "kento-bento-blueprint",
+  "title": "ปริศนาสุนัขจิ้งจอกที่หายไป",
+  "category": "สารคดี",
+  "channel": "@KentoBento",
+  "en": "Paper-Cut Heist Blueprint",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#18171F",
+   "#EEB474",
+   "#38452B",
+   "#476C96",
+   "#4E2B4B",
+   "#FAF3ED",
+   "#B53031"
+  ]
+ },
+ {
+  "id": "lemmino-noir-dossier",
+  "title": "สืบคดีผ่านแฟ้มหลักฐาน",
+  "category": "สารคดี",
+  "channel": "@LEMMiNO",
+  "en": "Dark Minimalist Mystery Dossier",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#101010",
+   "#EAE9E5",
+   "#C9CDD0",
+   "#D83D43",
+   "#98B7BA",
+   "#C7AD79"
+  ]
+ },
+ {
+  "id": "epichistory-3d-campaign",
+  "title": "ย้อนรอยประวัติศาสตร์ช่องแคบ",
+  "category": "สารคดี",
+  "channel": "@EpichistoryTv",
+  "en": "Atmospheric 3D Historical Campaign",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#DCECF4",
+   "#535660",
+   "#420F45",
+   "#661D26",
+   "#D7AB64",
+   "#1A303C",
+   "#457267",
+   "#F6EEE2"
+  ]
+ },
+ {
+  "id": "macmave-3d-mystery",
+  "title": "ปริศนาแสงที่สอง",
+  "category": "สารคดี",
+  "channel": "@MacMaveStudios",
+  "en": "Noir 3D Night Mystery Scene",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#021627",
+   "#1F3A53",
+   "#3C5E7D",
+   "#82A1B9",
+   "#062024",
+   "#46120C",
+   "#CC8C48",
+   "#E5CF99"
+  ]
+ },
+ {
+  "id": "3d-globe-network",
+  "title": "ข้อความข้ามมหาสมุทรได้อย่างไร",
+  "category": "การเงินและแผนที่",
+  "channel": "@neoexplains",
+  "en": "3D Subsea & Orbital Network",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#142235",
+   "#344A61",
+   "#ECF2F6",
+   "#1761AB",
+   "#65CEDD",
+   "#FFAD52"
+  ]
+ },
+ {
+  "id": "geopolitics-chokepoint",
+  "title": "ช่องแคบสำคัญต่อการขนส่งอย่างไร",
+  "category": "การเงินและแผนที่",
+  "channel": "@johnnyharris",
+  "en": "3D Geopolitical Map & Globe",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#0B2531",
+   "#DBC39A",
+   "#F4EBD4",
+   "#FFDA36",
+   "#71E9ED",
+   "#FF4A32"
+  ]
+ },
+ {
+  "id": "wealth-compounding",
+  "title": "พลังของดอกเบี้ยทบต้น",
+  "category": "การเงินและแผนที่",
+  "channel": "@HowMoneyWorks",
+  "en": "Editorial Finance & Compounding",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#395E3D",
+   "#051B14",
+   "#FFFDF7",
+   "#F6C15A",
+   "#86BBA0"
+  ]
+ },
+ {
+  "id": "macro-cycle-clock",
+  "title": "วงจรสินเชื่อหมุนอย่างไร",
+  "category": "การเงินและแผนที่",
+  "channel": "@principlesbyraydalio",
+  "en": "Macroeconomic Gear Train",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#030921",
+   "#FBF8EE",
+   "#D7BD83",
+   "#9D6230",
+   "#B35132",
+   "#274263"
+  ]
+ },
+ {
+  "id": "rich-vs-broke-cashflow",
+  "title": "เงินเดือนเท่ากัน ทำไมเหลือไม่เท่ากัน",
+  "category": "การเงินและแผนที่",
+  "channel": "@escaping.ordinary",
+  "en": "Dual-Path Cashflow Diagram",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#60275F",
+   "#FFD51B",
+   "#FFFFFF",
+   "#504B92",
+   "#EB1764",
+   "#14345A",
+   "#27D699"
+  ]
+ },
+ {
+  "id": "inflation-basket-shrink",
+  "title": "เงินเฟ้อกับตะกร้าของชำ",
+  "category": "การเงินและแผนที่",
+  "channel": "@EconomicsExplained",
+  "en": "Purchasing Power & Shrinkflation",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FFCF36",
+   "#101116",
+   "#FFF6DE",
+   "#C42021",
+   "#AB732B"
+  ]
+ },
+ {
+  "id": "spotlight-map-flyover",
+  "title": "การขนส่งสู่หมู่เกาะฮาวาย",
+  "category": "การเงินและแผนที่",
+  "channel": "@Wendoverproductions",
+  "en": "Dark Topographic Spotlight Map",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#061827",
+   "#137384",
+   "#55DDD3",
+   "#FFC134",
+   "#FA4939",
+   "#FFFDF6",
+   "#050506"
+  ]
+ },
+ {
+  "id": "empire-territory-timelapse",
+  "title": "ศูนย์กระจายสินค้าแห่งเดียว",
+  "category": "การเงินและแผนที่",
+  "channel": "@RealLifeLore",
+  "en": "Market Conquest Map Timelapse",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#070707",
+   "#FF8A00",
+   "#FFFFFF",
+   "#FFEA19",
+   "#C99865",
+   "#176575"
+  ]
+ },
+ {
+  "id": "battle-map-tactics",
+  "title": "ย้อนรอยยุทธการคานเน",
+  "category": "การเงินและแผนที่",
+  "channel": "@KingsandGenerals",
+  "en": "Tactical Battle Maps",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#E5CB99",
+   "#9F192C",
+   "#184C98",
+   "#F5C765",
+   "#FFF4D7",
+   "#488F91",
+   "#312016"
+  ]
+ },
+ {
+  "id": "billion-dark-cinema",
+  "title": "การออมที่เริ่มจากก้าวเล็ก ๆ",
+  "category": "การเงินและแผนที่",
+  "channel": "@billioninspire",
+  "en": "Dark Minimalist Wealth Essay",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#08090B",
+   "#222329",
+   "#895024",
+   "#E7B665",
+   "#FFF3D9"
+  ]
+ },
+ {
+  "id": "metro-line-growth",
+  "title": "ร้อยปีรถไฟฟ้าเปลี่ยนเมือง",
+  "category": "การเงินและแผนที่",
+  "channel": "@MetroLiner",
+  "en": "Metro Line Growth",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#ACCCDF",
+   "#DEDEDC",
+   "#EC1625",
+   "#1244C7",
+   "#008949",
+   "#E7AA00",
+   "#101216"
+  ]
+ },
+ {
+  "id": "ops-room-track",
+  "title": "บันทึกเส้นทางบนแผนที่",
+  "category": "การเงินและแผนที่",
+  "channel": "@TheOperationsRoom",
+  "en": "Tactical Radar & Naval Unit Tracks",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#071C29",
+   "#226065",
+   "#81905A",
+   "#64DBFF",
+   "#FF6552",
+   "#FFCF78",
+   "#FFF9E9"
+  ]
+ },
+ {
+  "id": "military-toe-cards",
+  "title": "แผนผังการขนส่ง",
+  "category": "การเงินและแผนที่",
+  "channel": "@BattleOrder",
+  "en": "Military TO&E Cards",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#101913",
+   "#F8EBC7",
+   "#697345",
+   "#0B3531",
+   "#F6A435",
+   "#C33922"
+  ]
+ },
+ {
+  "id": "siege-fortress-diagram",
+  "title": "ป้อมเมืองแคนเดีย",
+  "category": "การเงินและแผนที่",
+  "channel": "@SandRhomanHistory",
+  "en": "Siege Fortress Diagram",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#209FE4",
+   "#699342",
+   "#F5E3BD",
+   "#91232B",
+   "#201A1C"
+  ]
+ },
+ {
+  "id": "naval-convoy-chart",
+  "title": "ขบวนเรือผ่านช่องแคบลูซอน",
+  "category": "การเงินและแผนที่",
+  "channel": "@HoH",
+  "en": "Naval Convoy Chart",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#121725",
+   "#454F65",
+   "#B6B9C2",
+   "#F4EDDA",
+   "#AB3026",
+   "#EBA755"
+  ]
+ },
+ {
+  "id": "polity-year-morph",
+  "title": "อาณาจักรยุคแรกบนแผนที่",
+  "category": "การเงินและแผนที่",
+  "channel": "@OllieBye",
+  "en": "Year-by-Year Political Atlas",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#151516",
+   "#535355",
+   "#61F345",
+   "#198DE4",
+   "#38D7F5",
+   "#F73E85",
+   "#F29A24",
+   "#E02134"
+  ]
+ },
+ {
+  "id": "empire-rank-timeline",
+  "title": "ห้าจักรวรรดิที่ใหญ่ที่สุด",
+  "category": "การเงินและแผนที่",
+  "channel": "@Cottereau1",
+  "en": "Empire Rank Timeline",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#393E41",
+   "#5CABCB",
+   "#EBEBEB",
+   "#FF8083",
+   "#F5B840",
+   "#389672",
+   "#9369BA",
+   "#E94C58"
+  ]
+ },
+ {
+  "id": "border-microcartography",
+  "title": "ประเทศที่ซ่อนอยู่ในประเทศอื่น",
+  "category": "การเงินและแผนที่",
+  "channel": "@WonderWhy",
+  "en": "Border Microcartography",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#0D304E",
+   "#768445",
+   "#DFCB96",
+   "#D00D30",
+   "#050507",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "id": "geo-puzzle-diagram",
+  "title": "เมืองท่าโบราณที่อยู่ไกลทะเล",
+  "category": "การเงินและแผนที่",
+  "channel": "@KhAnubis",
+  "en": "Geography Puzzles",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#E4CBA9",
+   "#4866A4",
+   "#548479",
+   "#FFDA16",
+   "#151419",
+   "#DA4328"
+  ]
+ },
+ {
+  "id": "nation-animated-chronicle",
+  "title": "สามครั้งที่โปแลนด์ถูกแบ่ง",
+  "category": "การเงินและแผนที่",
+  "channel": "@Suibhne",
+  "en": "Nation Animated Chronicle",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#A32140",
+   "#E6B15B",
+   "#36567B",
+   "#428575",
+   "#EED4A1",
+   "#20151E"
+  ]
+ },
+ {
+  "id": "rise-fall-map-essay",
+  "title": "เรื่องราวการซื้ออะแลสกา",
+  "category": "การเงินและแผนที่",
+  "channel": "@HistoryScope",
+  "en": "Bold Flat History Character & Map",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F57783",
+   "#067447",
+   "#F5CD4B",
+   "#010026",
+   "#3CD96C",
+   "#F3B351",
+   "#181419",
+   "#FFF6D9",
+   "#679FA4"
+  ]
+ },
+ {
+  "id": "ancient-civ-mapboard",
+  "title": "ชาวฟิลิสเตียคือใคร",
+  "category": "การเงินและแผนที่",
+  "channel": "@EpimetheusHistory",
+  "en": "Ancient Civilization Mapboard",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FCF8EE",
+   "#211711",
+   "#E61710",
+   "#E4BD78",
+   "#87B9BB",
+   "#203D62"
+  ]
+ },
+ {
+  "id": "token-senate-diagram",
+  "title": "การลงคะแนนเรื่องธัญพืช",
+  "category": "การเงินและแผนที่",
+  "channel": "@HistoriaCivilis",
+  "en": "Senate Token Diagram",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#94B2CD",
+   "#DAC169",
+   "#201D19",
+   "#EDE4CF",
+   "#366BA5",
+   "#C14D3E"
+  ]
+ },
+ {
+  "id": "flotilla-track-diagram",
+  "title": "ประวัติศาสตร์ทางทะเล",
+  "category": "การเงินและแผนที่",
+  "channel": "@historigraph",
+  "en": "Flotilla Track Diagram",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#041524",
+   "#FFD21B",
+   "#33CFFA",
+   "#FAFBEE",
+   "#F76410",
+   "#56BC2C"
+  ]
+ },
+ {
+  "id": "finance-diorama-3d",
+  "title": "ใบเสร็จธนาคารที่บอมเบย์",
+  "category": "การเงินและแผนที่",
+  "channel": "@DOK_io",
+  "en": "Stylized Finance History Diorama",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#19191F",
+   "#1C2335",
+   "#614136",
+   "#AB7954",
+   "#F9F2D9",
+   "#45635D",
+   "#C95356"
+  ]
+ },
+ {
+  "id": "polymatter-vector-econ",
+  "title": "สินค้าใบเดียว ทำไมมีสองราคา",
+  "category": "การเงินและแผนที่",
+  "channel": "@PolyMatter",
+  "en": "Pastel Vector Economics",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#191F18",
+   "#F0F7EF",
+   "#13359D",
+   "#F9F4E8",
+   "#D56242",
+   "#64AEA5",
+   "#192D49",
+   "#64C66A"
+  ]
+ },
+ {
+  "id": "realdata-3d-columns",
+  "title": "เทียบความสูงของรูปปั้นทั่วโลก",
+  "category": "การเงินและแผนที่",
+  "channel": "@RealDatacomparison",
+  "en": "3D Monument Scale Comparison",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#DDF9FA",
+   "#899FB2",
+   "#384F77",
+   "#10151D",
+   "#FFFFFF",
+   "#F9D525",
+   "#DD8D32",
+   "#68A997"
+  ]
+ },
+ {
+  "id": "bazbattles-war-parchment",
+  "title": "เรื่องเล่าริมแม่น้ำดราวา",
+  "category": "การเงินและแผนที่",
+  "channel": "@BazBattles",
+  "en": "Parchment Heraldry Battle Map",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#681B20",
+   "#44151B",
+   "#485D5B",
+   "#181509",
+   "#375328",
+   "#C8B8A9",
+   "#FFFCD7"
+  ]
+ },
+ {
+  "id": "eastory-frontline-map",
+  "title": "บันทึกแผนที่ยุโรปตะวันออก",
+  "category": "การเงินและแผนที่",
+  "channel": "@eastory",
+  "en": "Animated Frontline War Map",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#736E5B",
+   "#B56548",
+   "#E9EDED",
+   "#557093",
+   "#D3675E",
+   "#E8B598",
+   "#742F28",
+   "#F3DF69"
+  ]
+ },
+ {
+  "id": "geohistory-map-chronicle",
+  "title": "การรวมเยอรมนี",
+  "category": "การเงินและแผนที่",
+  "channel": "@GeoHistory",
+  "en": "Flat Atlas & Border Timelapse",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#1585AB",
+   "#F2F2F2",
+   "#F55464",
+   "#8EA2F9",
+   "#F690F6",
+   "#FFDE14"
+  ]
+ },
+ {
+  "id": "oversimplified-history-stage",
+  "title": "ศึกแย่งแครอตหัวสุดท้าย",
+  "category": "การเงินและแผนที่",
+  "channel": "@OverSimplified",
+  "en": "Comic Character & Map History",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FAF0E7",
+   "#393536",
+   "#538B34",
+   "#5DAA2A",
+   "#646043",
+   "#3B51B7",
+   "#C31136",
+   "#BC682A"
+  ]
+ },
+ {
+  "id": "blackhole-glsl",
+  "title": "ถ้าตกลงไปในหลุมดำ จะเห็นอะไร",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@ScienceClicEN",
+  "en": "Relativistic Black Hole",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#090519",
+   "#56245E",
+   "#FF5321",
+   "#FFBF52",
+   "#3865FC",
+   "#8EEBFF",
+   "#FFFDEB",
+   "#FF1015"
+  ]
+ },
+ {
+  "id": "exploded-3d",
+  "title": "แยกชิ้นส่วนซูเปอร์ชิป AI",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@Animagraffs",
+  "en": "3D Compute Node Cutaway",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#101C29",
+   "#C7D4DE",
+   "#E58649",
+   "#42D7FF",
+   "#63F5BD",
+   "#FFC266"
+  ]
+ },
+ {
+  "id": "kurzgesagt-cosmos",
+  "title": "สายรุ้งในผลึกแก้ว",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@kurzgesagt",
+  "en": "Flat Vector Science Cosmos",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#78EBF9",
+   "#56FFE8",
+   "#153E32",
+   "#3D1662",
+   "#FF5770",
+   "#ED278F",
+   "#FFD349",
+   "#F2FFFA"
+  ]
+ },
+ {
+  "id": "bio-cellular-micro",
+  "title": "สำรวจภายในตับอ่อน",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@nucleusmedicalmedia",
+  "en": "Clinical Anatomy & Cellular Cutaways",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#CDE7FA",
+   "#9F4225",
+   "#F2ACA3",
+   "#EBC184",
+   "#922E48",
+   "#414990"
+  ]
+ },
+ {
+  "id": "wealth-scale-skyscraper",
+  "title": "หนึ่งพันล้านใหญ่แค่ไหน",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@MetaBallStudios",
+  "en": "3D City-Scale Size Comparison",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#040710",
+   "#1467D3",
+   "#FFEA19",
+   "#FF2010",
+   "#FAFCFF",
+   "#E8A62C"
+  ]
+ },
+ {
+  "id": "dopamine-brain-spike",
+  "title": "โดพามีนกับระบบรางวัล",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@Alilamedicalmedia",
+  "en": "Neural Pathway Medical Diagram",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#000000",
+   "#081478",
+   "#244BFF",
+   "#FFF576",
+   "#48C474",
+   "#FFA36D",
+   "#81E6CA",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "id": "clean-vector-explainer",
+  "title": "การตัดสินใจที่กลายเป็นนิสัย",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@simplyanimatedvisuals",
+  "en": "Clean Vector Explainer",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#B9E6F7",
+   "#162A45",
+   "#FF7848",
+   "#3677F6",
+   "#16B994",
+   "#FFF8E6"
+  ]
+ },
+ {
+  "id": "motorsport-crash-replay",
+  "title": "ย้อนจังหวะรถแข่งเข้าโค้ง",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@3dcrash",
+  "en": "Motorsport Crash Replay",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#E71024",
+   "#1353C7",
+   "#FFC328",
+   "#58595D",
+   "#0B1018",
+   "#F7FAFF"
+  ]
+ },
+ {
+  "id": "heritage-architecture-walk",
+  "title": "สร้างเมืองโบราณขึ้นใหม่",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@historyin3d",
+  "en": "Heritage Architecture Walk",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F0E3CB",
+   "#CBB494",
+   "#AA5032",
+   "#762F2B",
+   "#C99C51",
+   "#394638",
+   "#342924"
+  ]
+ },
+ {
+  "id": "amerra-medical-3d",
+  "title": "การเดินทางของละอองในจมูก",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@Amerra",
+  "en": "Clinical 3D Tissue Cutaway",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#E4FFF6",
+   "#81C8B8",
+   "#204C3D",
+   "#FDD0C5",
+   "#FBD4DA",
+   "#FBEF56",
+   "#A7364F",
+   "#502628",
+   "#BBDFE6",
+   "#745F5E"
+  ]
+ },
+ {
+  "id": "ancient-athens-3d",
+  "title": "ย้อนเวลาไปเอเธนส์",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@AncientAthens3D",
+  "en": "3D Classical Temple Reconstruction",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#EEF2F5",
+   "#C4DBF2",
+   "#9094C0",
+   "#9D8F75",
+   "#312429",
+   "#3E2512",
+   "#483B46"
+  ]
+ },
+ {
+  "id": "astrum-space-odyssey",
+  "title": "การเดินทางของวอยเอเจอร์",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@astrumspace",
+  "en": "Deep Space Planetary Flyby",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#04060A",
+   "#141C35",
+   "#404A57",
+   "#828377",
+   "#D5EEFD",
+   "#563A3C",
+   "#F5FCFD"
+  ]
+ },
+ {
+  "id": "cellular-bio-3d",
+  "title": "โลกจิ๋วในเซลล์",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@corticalstudios",
+  "en": "Bioluminescent Microscopic 3D Biology",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#4F0A1E",
+   "#E7C1C3",
+   "#032B34",
+   "#176864",
+   "#95C9C2",
+   "#C8ECF4",
+   "#29424E",
+   "#628997",
+   "#183643"
+  ]
+ },
+ {
+  "id": "crash-physics-3d",
+  "title": "จำลองแรงกระแทกของรถ",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@need1228",
+  "en": "3D Vehicle Trajectory & Impact Physics",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#D8E233",
+   "#A8D3EA",
+   "#C4BDB7",
+   "#24272B",
+   "#5A181F",
+   "#FBF3B7",
+   "#A0E9CF"
+  ]
+ },
+ {
+  "id": "evolution-agent-blobs",
+  "title": "วิวัฒนาการของการร่วมมือ",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@PrimerBlobs",
+  "en": "Evolutionary Blob Agents",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#1B1C1E",
+   "#F6F3EB",
+   "#F4EC66",
+   "#4799BF",
+   "#EF705B",
+   "#FFBD29"
+  ]
+ },
+ {
+  "id": "hoog-3d-monolith",
+  "title": "ถนนที่ยกตัวได้",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@Hoog",
+  "en": "Stylized 3D Civil Engineering",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#DEDBCD",
+   "#944347",
+   "#C98A37",
+   "#12181E",
+   "#1F2520",
+   "#F3F6F5"
+  ]
+ },
+ {
+  "id": "lesics-engineering-3d",
+  "title": "กลไกมอเตอร์พัดลม",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@Lesics",
+  "en": "3D Electromechanical Cutaway",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F2F2F2",
+   "#9E9E9E",
+   "#29292C",
+   "#BFC1C3",
+   "#CB733B",
+   "#00F2FA",
+   "#F4AC19",
+   "#00C848",
+   "#FFED16"
+  ]
+ },
+ {
+  "id": "science-scale-journeys",
+  "title": "เหนือเมฆไปไกลแค่ไหน",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@ScienceTime24",
+  "en": "3D Aerospace & Cosmic Scale",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#CFD4C4",
+   "#525E69",
+   "#F9F6E8",
+   "#B1110C",
+   "#E87F36",
+   "#483C6C",
+   "#3D84B2",
+   "#112732",
+   "#000000"
+  ]
+ },
+ {
+  "id": "pharma-moa-whiteboard",
+  "title": "ยาลดกรดทำงานอย่างไร",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@SpeedPharmacology",
+  "en": "Pharmacology MOA Whiteboard",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#131315",
+   "#39B7F6",
+   "#F3B4A7",
+   "#247E55",
+   "#8346B5",
+   "#C82B39"
+  ]
+ },
+ {
+  "id": "machine-cutaway-3d",
+  "title": "กลไกรถดันดิน",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@JaredOwen",
+  "en": "3D Engineering Cutaway",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#090A0C",
+   "#F4B633",
+   "#C6CDD2",
+   "#40C363",
+   "#169BFF",
+   "#FF5627"
+  ]
+ },
+ {
+  "id": "engineering-force-diagram",
+  "title": "การไหลกับความดัน",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@TheEfficientEngineer",
+  "en": "Engineering Force Diagram",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#073782",
+   "#080F28",
+   "#900037",
+   "#49DEFF",
+   "#FFD458",
+   "#FAFCFF"
+  ]
+ },
+ {
+  "id": "civic-infra-exploded",
+  "title": "อินเทอร์เน็ตข้ามทะเลได้อย่างไร",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@explodedworks",
+  "en": "Civic Infrastructure Exploded",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#041626",
+   "#126479",
+   "#73DDE8",
+   "#FF9845",
+   "#FFE0A1",
+   "#F6FAFF"
+  ]
+ },
+ {
+  "id": "structural-load-sketch",
+  "title": "อะไรทำให้กำแพงกันดินตั้งอยู่ได้",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@StructuresExplained",
+  "en": "Structural Load Sketches",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#0B4067",
+   "#1C618D",
+   "#A6592E",
+   "#D3D6D8",
+   "#FF493C",
+   "#FFE451",
+   "#79F591"
+  ]
+ },
+ {
+  "id": "industrial-flow-cutaway",
+  "title": "ภายในหอกลั่น",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@Jaescompany",
+  "en": "Industrial Flow Cutaway",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#030608",
+   "#94DFE9",
+   "#D7DFE6",
+   "#FF941B",
+   "#FFF126"
+  ]
+ },
+ {
+  "id": "nautical-diagram-cutaway",
+  "title": "ทำไมเรือลำนี้มีสามท้อง",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@CasualNavigation",
+  "en": "Nautical Engineering Cutaways",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#04224A",
+   "#007ACE",
+   "#67E5FF",
+   "#F6FBFF",
+   "#FF9827",
+   "#FF303A",
+   "#B5FF32"
+  ]
+ },
+ {
+  "id": "anatomy-orbit-tutorial",
+  "title": "กล้ามเนื้อสี่มัดในหัวไหล่",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@Anatomyzone",
+  "en": "3D Anatomy Orbit Tutorial",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#343C46",
+   "#B6C3D8",
+   "#F2E4CB",
+   "#AC3929",
+   "#FFDA43",
+   "#206E6B"
+  ]
+ },
+ {
+  "id": "organ-physiology-anim",
+  "title": "เส้นทางเลือดกลับสู่หัวใจ",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@AniMedical-Animations",
+  "en": "Clean Clinical Anatomy & Bloodflow",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FFFFFF",
+   "#0D0306",
+   "#AA060D",
+   "#D9B078",
+   "#101010",
+   "#213EB2",
+   "#FEAA9C",
+   "#783B91",
+   "#4D767A"
+  ]
+ },
+ {
+  "id": "clinical-procedure-3d",
+  "title": "ภาพจำลองการผ่าคลอด",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@RMHAnimations",
+  "en": "Clinical Procedures & Childbirth in 3D",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#072A34",
+   "#12666B",
+   "#ECA378",
+   "#D87561",
+   "#FFF6E9"
+  ]
+ },
+ {
+  "id": "cosmos-ambient-odyssey",
+  "title": "ไกลกว่าขอบจักรวาลที่มองเห็น",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@SEA",
+  "en": "Ambient Cosmos Odyssey",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#02040C",
+   "#235796",
+   "#91DFFF",
+   "#856ACD",
+   "#FE948E",
+   "#FFF6E9"
+  ]
+ },
+ {
+  "id": "speculative-ship-systems",
+  "title": "ระบบขับเคลื่อนยานอวกาศจำลอง",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@Spacedock",
+  "en": "Speculative Ship Systems",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FFCC00",
+   "#0A0B0D",
+   "#F9E3C7",
+   "#DA2139",
+   "#71E8FF",
+   "#F4F6F8"
+  ]
+ },
+ {
+  "id": "canon-ship-turntable",
+  "title": "ช่วงล่างของยานสำรวจ",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@ECHenry",
+  "en": "Cinematic Ship Turntable",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#101722",
+   "#718499",
+   "#D5D2BF",
+   "#EB4828",
+   "#FFC256"
+  ]
+ },
+ {
+  "id": "globaldata-3d-scale",
+  "title": "ดวงจันทร์ใหญ่แค่ไหน",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@globaldata1",
+  "en": "Dark Studio 3D Scale Arena",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#000000",
+   "#545454",
+   "#343434",
+   "#C0B9B3",
+   "#BABDC4",
+   "#C3B09C",
+   "#F4F4F4"
+  ]
+ },
+ {
+  "id": "nasa-cosmos-sim",
+  "title": "แสงรอบหลุมดำ",
+  "category": "วิทยาศาสตร์และ 3D",
+  "channel": "@NASAGoddard",
+  "en": "Scientific Orbital & Space Simulation",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#060606",
+   "#1B1C30",
+   "#80604E",
+   "#9991B8",
+   "#E1D6E7",
+   "#F67720",
+   "#F9D972",
+   "#FDF8B1"
+  ]
+ },
+ {
+  "id": "domino-chain-3d",
+  "title": "โดมิโนตัวที่สามสิบ",
+  "category": "ความรู้และหนังสือ",
+  "channel": "@Dominoeffectsimulation",
+  "en": "Exponential Domino Chain",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#D9DEDA",
+   "#596976",
+   "#EFD9AC",
+   "#908547",
+   "#91BEED",
+   "#22282D"
+  ]
+ },
+ {
+  "id": "pareto-80-20-lever",
+  "title": "ทำน้อยได้มากด้วยกฎ 80/20",
+  "category": "ความรู้และหนังสือ",
+  "channel": "@BetterThanYesterday",
+  "en": "Minimalist Productivity & Lever Diagram",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F8F8F8",
+   "#009ECC",
+   "#E9090B",
+   "#F5B638",
+   "#101013"
+  ]
+ },
+ {
+  "id": "desktop-stickman-studio",
+  "title": "เมื่อเคอร์เซอร์ลุกขึ้นมาป่วน",
+  "category": "ความรู้และหนังสือ",
+  "channel": "@alanbecker",
+  "en": "Desktop Stickman Animation",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#191732",
+   "#FF5724",
+   "#FFBD54",
+   "#10E6DC",
+   "#346CFA",
+   "#F8F5FF"
+  ]
+ },
+ {
+  "id": "mindset-minimal-ink",
+  "title": "ลดเสียงรบกวนในความคิด",
+  "category": "ความรู้และหนังสือ",
+  "channel": "@abettermind",
+  "en": "Minimal Ink Mindset Essays",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#30302F",
+   "#FAF7EF",
+   "#FF6461",
+   "#B6B5AD",
+   "#454542"
+  ]
+ },
+ {
+  "id": "stick-qa-history",
+  "title": "ทำไมฝรั่งเศสถึงขายลุยเซียนา",
+  "category": "ความรู้และหนังสือ",
+  "channel": "@HistoryMatters",
+  "en": "Stick-Figure History Q&A",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#507B9D",
+   "#0B2B51",
+   "#FFFCF1",
+   "#D63245",
+   "#F9C34D",
+   "#17171D"
+  ]
+ },
+ {
+  "id": "illustrated-civilization-story",
+  "title": "อ่านตราประทับโบราณ",
+  "category": "ความรู้และหนังสือ",
+  "channel": "@OddCompass",
+  "en": "Hand-Drawn Chalkboard History",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#232726",
+   "#242328",
+   "#DCDCDC",
+   "#171219",
+   "#F3C441",
+   "#E6C68B",
+   "#BD2A3A",
+   "#27728B",
+   "#614B78"
+  ]
+ },
+ {
+  "id": "domain-knowledge-poster",
+  "title": "แผนที่โลกฟิสิกส์",
+  "category": "ความรู้และหนังสือ",
+  "channel": "@DomainofScience",
+  "en": "Subject Map & Knowledge Poster",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FFBDA8",
+   "#A9D9EF",
+   "#DAADE2",
+   "#ACD488",
+   "#FFF6DD",
+   "#211B23"
+  ]
+ },
+ {
+  "id": "cgpgrey-stick-logic",
+  "title": "ปริศนาใครได้หมวก",
+  "category": "ความรู้และหนังสือ",
+  "channel": "@CGPGrey",
+  "en": "Monochrome Stick-Figure Logic",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#050505",
+   "#D4D4D4",
+   "#B4B4B4",
+   "#393F49",
+   "#487EA4",
+   "#6C8F59",
+   "#183998",
+   "#C21223",
+   "#087458",
+   "#F9CE49"
+  ]
+ },
+ {
+  "id": "schooloflife-vintage-collage",
+  "title": "ทำไมต้องเป็นเขา",
+  "category": "ความรู้และหนังสือ",
+  "channel": "@theschooloflifetv",
+  "en": "Vintage Paper-Collage Essay",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#CE9E54",
+   "#F8D5B5",
+   "#8C4845",
+   "#8A6F42",
+   "#60493B",
+   "#C8ACDD",
+   "#F74F0E",
+   "#13E3CB",
+   "#0F0E0D",
+   "#FCFCFC"
+  ]
+ },
+ {
+  "id": "quantum-fluid-shader",
+  "title": "คลื่นควอนตัมเคลื่อนไหว",
+  "category": "งานสร้างสรรค์และแบรนด์",
+  "channel": "",
+  "en": "Iridescent Wavefield",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#0F1117",
+   "#1B1F2A",
+   "#38BDF8",
+   "#E2E8F0",
+   "#F59E0B"
+  ]
+ },
+ {
+  "id": "swiss-kinetic",
+  "title": "จัดตัวอักษรสไตล์สวิส",
+  "category": "งานสร้างสรรค์และแบรนด์",
+  "channel": "",
+  "en": "Swiss Grid Typography",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#F4F1EA",
+   "#0D0D0D",
+   "#FF3B00",
+   "#2563EB",
+   "#78716C"
+  ]
+ },
+ {
+  "id": "cyberpunk-glitch",
+  "title": "ภาพดิจิทัลสไตล์ไซเบอร์พังก์",
+  "category": "งานสร้างสรรค์และแบรนด์",
+  "channel": "",
+  "en": "Industrial Glitch HUD",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#0F1117",
+   "#1B1F2A",
+   "#F43F5E",
+   "#22D3EE",
+   "#F8FAFC"
+  ]
+ },
+ {
+  "id": "liquid-glass-manifesto",
+  "title": "ประติมากรรมแก้วเคลื่อนไหว",
+  "category": "งานสร้างสรรค์และแบรนด์",
+  "channel": "",
+  "en": "Liquid Glass & Serif Manifesto",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#FBF9F5",
+   "#14161C",
+   "#E11D48",
+   "#93C5FD",
+   "#5A5E6B"
+  ]
+ },
+ {
+  "id": "teded-editorial-cutout",
+  "title": "การเดินทางของเมล็ดพันธุ์",
+  "category": "งานสร้างสรรค์และแบรนด์",
+  "channel": "@TEDEd",
+  "en": "Storybook Paper-Cut Animation",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#86AEA2",
+   "#5FB7A5",
+   "#A5AF9D",
+   "#5C6D45",
+   "#F4AC9C",
+   "#D76343",
+   "#B5DAE3",
+   "#DACD7E",
+   "#F3AF45",
+   "#272849",
+   "#321F19"
+  ]
+ },
+ {
+  "id": "sports-telestrator",
+  "title": "การวิ่งตอนไม่มีบอลเปลี่ยนเกมอย่างไร",
+  "category": "งานสร้างสรรค์และแบรนด์",
+  "channel": "@Tifo",
+  "en": "3D Sports Tactical Telestrator",
+  "aspects": [
+   "16:9",
+   "9:16"
+  ],
+  "palette": [
+   "#2BCE7D",
+   "#128455",
+   "#FFDA59",
+   "#101827",
+   "#F5FF40",
+   "#ED3651",
+   "#FFFEF2"
+  ]
+ }
+]

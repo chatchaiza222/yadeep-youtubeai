@@ -1,0 +1,14 @@
+settings.local.json
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.sqlite*
+.venv/
+.voice-cache/
+projects/
+temp/
+*.pem
+*.key
+.DS_Store
+Thumbs.db

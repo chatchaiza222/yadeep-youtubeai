@@ -1,0 +1,1764 @@
+{
+  "source": "https://fonts.google.com/?subset=thai",
+  "repo": "https://github.com/google/fonts/tree/214da10a99e5a6d390cb7465c4bd217f4d3f41ce",
+  "families": [
+    {
+      "name": "Anuphan",
+      "license": "anuphan/OFL.txt",
+      "files": [
+        {
+          "path": "anuphan/Anuphan[wght].ttf",
+          "weight": "100 700",
+          "style": "normal",
+          "sha256": "7ec47ebcaa9d6459d974691cbb42fae52e1449478a607b071bfaf3ccdb433ce4"
+        }
+      ]
+    },
+    {
+      "name": "Athiti",
+      "license": "athiti/OFL.txt",
+      "files": [
+        {
+          "path": "athiti/Athiti-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "164aaaf1c046e834f418bc79ba5ffe636c79c2a26ec9146e1eaf9487cbeea833"
+        },
+        {
+          "path": "athiti/Athiti-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "12737cd3ab743baa423ce14dde806672181c53aeca3fc596966da3a54c9db6e9"
+        },
+        {
+          "path": "athiti/Athiti-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "f0a732e2336296b16c5d52cddd640902bac94a65b48d732e964f6f5a2a9627d6"
+        },
+        {
+          "path": "athiti/Athiti-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "72d2657716b16233c8b093924d584044ab91a9ed997bc72dee152ca23c731bc9"
+        },
+        {
+          "path": "athiti/Athiti-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "666f5474258cbffd537b494e2d6a441ee849778e2175a4e222d4d625c6efe0e5"
+        },
+        {
+          "path": "athiti/Athiti-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "2e76cacba59a3e9d39cea52292d2e8a8ad9a6459336ab811bab0f141103544f3"
+        }
+      ]
+    },
+    {
+      "name": "Bai Jamjuree",
+      "license": "baijamjuree/OFL.txt",
+      "files": [
+        {
+          "path": "baijamjuree/BaiJamjuree-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "74784411504a295a5255e736e0a8389892af2c8a14e914d3e194329b59279223"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "afeefa87666738ec8689bb018dfc971a532c8fd9e8cba649d1be0176759d93c1"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "da49f9d1efd6f190ac444af02a25606c0cd38fc78d4fc1e459d8e0171b65af11"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "4dfac6888704172ca10ee1986d6de89de820a29310b489282b879b69f0304128"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "96e5f86f49442f60fd72cfc7728fde740870cccd3b8bc8a30e75dd8d9fc4b3b4"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "8db41d9372b7425e7c717ba7bd3883965bada642412bccc0545102f9024d6acb"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "78e092d9c144538e575da8242888de255e02897eab0a86d75e4bc1e6b33d82fb"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "95782f3c3e07866749fb28e1d1a356e383e8f2bdcc7b88d4e3a3fc546613137f"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "f37dc3ccb6597e851e7c23fed94e6ab0df9668fb5c5d166360e81c00dd84b0bc"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "72b5a30cb78966823eb326c09b9004b0d03b4bddcdfcfd1b8cdbffb6c414547d"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "daaa68bc721e893861f948f40542b9f1ea8496a3fe4250a0ffc86dab0aee8f3c"
+        },
+        {
+          "path": "baijamjuree/BaiJamjuree-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "cdc9cd3c2f168d1791871b72b5d62bfed7a5b87efec1bb0ba356f7fad6d623fd"
+        }
+      ]
+    },
+    {
+      "name": "Chakra Petch",
+      "license": "chakrapetch/OFL.txt",
+      "files": [
+        {
+          "path": "chakrapetch/ChakraPetch-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "65fbf76d95651697275e19db4d717c0e95a789ddd3476478b05292104db278a0"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "bf012ce1894ffcf7d32d3e6548b90df7c40f30161b5cc295eb54ff61c21fab19"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "1bbaf8f6f9f32dcabb723071ae7fca72f5c66a106f2613f2bd9210722debec36"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "f927e3d4d9ac40165f30238079fa887056691ac3b3dd5c6a1f4b5e50c3320a88"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "3aeea48f0ffab0d6ad8d3cd0cb9c0ceb98ecbcf363521ce56fceea51ecbb1d1f"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "13a106a367b903fb509ed11e7c921589a0d42c22540510d3ca8f6c7343bef76b"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "67e426488e221d5d9e5a3b62a34b45f1f534dabd1078bdc77fcdfe43630cbee0"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "d480f4f97405fac3600652e2e14fd0b14339031c0af4da11582994878f04d919"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "3a9185b6735897aeb38fdd132aae761a9092001c7615ac9e2238131bf9b099ed"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "98fcd638baa5c81ff0316b7538ce330ee3b23b1302726de3526d5933a8ecf986"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "45264de3204ddbd5fb3e14a2402acd5c630d16650ae5fc221d2c52da46a6734b"
+        },
+        {
+          "path": "chakrapetch/ChakraPetch-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "4e11c1bec71511bbea8a3bc3f4cebff479bb9681961d691a36f99e5234d8fe89"
+        }
+      ]
+    },
+    {
+      "name": "Charm",
+      "license": "charm/OFL.txt",
+      "files": [
+        {
+          "path": "charm/Charm-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "6e1fa92fda7ab74fcce8ed5d7a9de10a0fb43d777590e8ef9f6931da6e932481"
+        },
+        {
+          "path": "charm/Charm-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "daae102e411243377016dbeb8cb9d53087d13074064fe79658afa966a9ac330e"
+        }
+      ]
+    },
+    {
+      "name": "Charmonman",
+      "license": "charmonman/OFL.txt",
+      "files": [
+        {
+          "path": "charmonman/Charmonman-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "8bf4f82298997010662de35cec504c0504456e51d3d9a9a6b4f3788e4b04abee"
+        },
+        {
+          "path": "charmonman/Charmonman-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "7ec5575c6c87a6be69de7839b3ecd1027b7ba6510ad3e49bc30b73cc9ee1bce0"
+        }
+      ]
+    },
+    {
+      "name": "Chonburi",
+      "license": "chonburi/OFL.txt",
+      "files": [
+        {
+          "path": "chonburi/Chonburi-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "aa0dac4df08af10785ba1dc10121492227f8e4288f0a23d11dd1d1f5a7f6ebfa"
+        }
+      ]
+    },
+    {
+      "name": "Fahkwang",
+      "license": "fahkwang/OFL.txt",
+      "files": [
+        {
+          "path": "fahkwang/Fahkwang-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "f44512b78dae665290e0bcbc0b5198462694c894d3300019b69a30d87341f042"
+        },
+        {
+          "path": "fahkwang/Fahkwang-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "607383c7dece1337b2bb573a09136223addc8a54d5e0a34dcd146280052c4805"
+        },
+        {
+          "path": "fahkwang/Fahkwang-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "abf6583c1f8f05e9a053e2cf3832e4a2859d28777da0d45232fcec519055d0ca"
+        },
+        {
+          "path": "fahkwang/Fahkwang-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "c03eba5baf576d98216027a1b0eedc4035dc13ce7af1d44316d80538bca50c1a"
+        },
+        {
+          "path": "fahkwang/Fahkwang-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "7455131628894aba848b3fe9ba8c2fa99f6cbc41f52391934e630a4aa8860fab"
+        },
+        {
+          "path": "fahkwang/Fahkwang-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "2ac5586f842987801e5f4a391e6cf0c9d2f26e53b8a3bc2442a7640127fda02b"
+        },
+        {
+          "path": "fahkwang/Fahkwang-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "eff441c47bdef712477f4ecc9fbe8c9663551bccca1f158b1674dc7df668544a"
+        },
+        {
+          "path": "fahkwang/Fahkwang-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "050aba7762b61b85f3392423adbe221b71c854312ccb548709c4bc61e4518741"
+        },
+        {
+          "path": "fahkwang/Fahkwang-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "0404d0e69c5f21f8be5b65fc2c215ee08c7de9ee89473801c17fb1a5e95a5da6"
+        },
+        {
+          "path": "fahkwang/Fahkwang-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "ce596ef9da1e40d894a1f6dbaca54aab3c699763e2715a649a8146e6ef32fb2b"
+        },
+        {
+          "path": "fahkwang/Fahkwang-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "3c8eaee7f138efe3b2925571f8d9af9275af25662a2a8baddf0dc3af2790fde3"
+        },
+        {
+          "path": "fahkwang/Fahkwang-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "6662235fa26919dccdb65697cc4a664814e1dca57498c168b9e24a0948a8a497"
+        }
+      ]
+    },
+    {
+      "name": "Google Sans",
+      "license": "googlesans/OFL.txt",
+      "files": [
+        {
+          "path": "googlesans/GoogleSans-Italic[GRAD,opsz,wght].ttf",
+          "weight": "400 700",
+          "style": "italic",
+          "sha256": "b6662abd2131cad1b248750149a7f2b644f871ebcc9af7fe4cd1135cd290b6d1"
+        },
+        {
+          "path": "googlesans/GoogleSans[GRAD,opsz,wght].ttf",
+          "weight": "400 700",
+          "style": "normal",
+          "sha256": "d0a87d835a944b8b40d0e82a5651bb59ab97b936a2aeed5946eb57e7b2a3a90a"
+        }
+      ]
+    },
+    {
+      "name": "IBM Plex Sans Thai",
+      "license": "ibmplexsansthai/OFL.txt",
+      "files": [
+        {
+          "path": "ibmplexsansthai/IBMPlexSansThai-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "f88fbe0a3717c93deddf4b13e50a05c9adcd38f58d675d9d5d0b869961851667"
+        },
+        {
+          "path": "ibmplexsansthai/IBMPlexSansThai-ExtraLight.ttf",
+          "weight": "200",
+          "style": "normal",
+          "sha256": "b1ba0c97d959657832c1a0929c274e4d4d8128ca2c52d24c6835cf87fb4a5a04"
+        },
+        {
+          "path": "ibmplexsansthai/IBMPlexSansThai-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "b8e2da56ec11f1965af59a7119ee0b9b78773a9c9a89ae049b4975c9197b5c8d"
+        },
+        {
+          "path": "ibmplexsansthai/IBMPlexSansThai-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "46ba1b7365cc2c583914f23914cce46e836a72662e34f6e3029b15aaa10b792e"
+        },
+        {
+          "path": "ibmplexsansthai/IBMPlexSansThai-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "eee061d1bac39be40f9bb94498898cd1894f5d3d9a2f0ee6cbd48a6bd03d052b"
+        },
+        {
+          "path": "ibmplexsansthai/IBMPlexSansThai-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "9d7526a0c8dfad63c49815d0cce9eea1026f018468b81c579997e953620a67d3"
+        },
+        {
+          "path": "ibmplexsansthai/IBMPlexSansThai-Thin.ttf",
+          "weight": "100",
+          "style": "normal",
+          "sha256": "65f2cd4ed6f23048622bba1a1062c05c2ff80e603d202fdccf303cf3d5d085e5"
+        }
+      ]
+    },
+    {
+      "name": "IBM Plex Sans Thai Looped",
+      "license": "ibmplexsansthailooped/OFL.txt",
+      "files": [
+        {
+          "path": "ibmplexsansthailooped/IBMPlexSansThaiLooped-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "df53c5c794b910f68bb8f3075a6c9bf59261c3ad964bd2be0ddff1bd4c79c7a9"
+        },
+        {
+          "path": "ibmplexsansthailooped/IBMPlexSansThaiLooped-ExtraLight.ttf",
+          "weight": "200",
+          "style": "normal",
+          "sha256": "1d8ae33823d3e797b32f5d884ff04879b8d1e266da24e4e9465a50bb209d7a96"
+        },
+        {
+          "path": "ibmplexsansthailooped/IBMPlexSansThaiLooped-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "9827df92fc68774d9e51203b11bb831351bfe7bb11509788aeec8dc85ef78365"
+        },
+        {
+          "path": "ibmplexsansthailooped/IBMPlexSansThaiLooped-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "0219cd6e21c9bb226378fa60ebd73e2550b1adb245fec821c817e2b1efcb1f04"
+        },
+        {
+          "path": "ibmplexsansthailooped/IBMPlexSansThaiLooped-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "6d7910d13a7a9e33872d5501fd81a71f84ee532f729bfb72c6ffa94d1f13009e"
+        },
+        {
+          "path": "ibmplexsansthailooped/IBMPlexSansThaiLooped-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "90535e0096a25940788473d2f51ca2dbe4a2404b9fad570b92dc80b792ab22d1"
+        },
+        {
+          "path": "ibmplexsansthailooped/IBMPlexSansThaiLooped-Thin.ttf",
+          "weight": "100",
+          "style": "normal",
+          "sha256": "3ad5c3c2a6b9107a8105250c450e1b2bbaa539a40da58e305c4b61b853e30126"
+        }
+      ]
+    },
+    {
+      "name": "Itim",
+      "license": "itim/OFL.txt",
+      "files": [
+        {
+          "path": "itim/Itim-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "9164d7eb92ca717b53b07193e3445c96782222d24215151b8d2851b576b17645"
+        }
+      ]
+    },
+    {
+      "name": "K2D",
+      "license": "k2d/OFL.txt",
+      "files": [
+        {
+          "path": "k2d/K2D-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "0876882908abb4ee3bcf9f73007128dddd52b77fe36414101fb12da0a67edb3d"
+        },
+        {
+          "path": "k2d/K2D-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "6128b62d3da6a8dfdbba554a74538afce7bbe08e9881108596f8efa8485e7d78"
+        },
+        {
+          "path": "k2d/K2D-ExtraBold.ttf",
+          "weight": "800",
+          "style": "normal",
+          "sha256": "46aa84ed5ffa8f7c1e156ddff85441ebbc1913b8aa3349bf3cd722e7b97df761"
+        },
+        {
+          "path": "k2d/K2D-ExtraBoldItalic.ttf",
+          "weight": "800",
+          "style": "italic",
+          "sha256": "fb0c965d96921d852426426709344dacdd8107d2f405513a092601b0077b4e89"
+        },
+        {
+          "path": "k2d/K2D-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "3b3c724b0ae259e1b163e9f4451f6c25903b13f3a2049ea73bea7f635d171dc4"
+        },
+        {
+          "path": "k2d/K2D-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "ce3a2cb01a913733de2d85159cd1b757c766fa79a0266363f1c60b489e3fb2e9"
+        },
+        {
+          "path": "k2d/K2D-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "e423a6554e790cefa6841af2ee34837465f9313fd5e6a1074f9b795d7073b504"
+        },
+        {
+          "path": "k2d/K2D-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "f69664fb42121ad85555822d821bfd6ccde64f201984d5b688c22f300a1efb3d"
+        },
+        {
+          "path": "k2d/K2D-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "56d2f1171dc62770c3668964f231562fae0d882914609133fca914cd82bea203"
+        },
+        {
+          "path": "k2d/K2D-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "0ea9a92a4d005f69a6cf53b1eaed244f70817a477dcd66bc06fef1f4d9821795"
+        },
+        {
+          "path": "k2d/K2D-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "29cda60bfda134132fdc72cb02a74604ffe9120cba1f038ed2522edfe210bc5c"
+        },
+        {
+          "path": "k2d/K2D-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "bfab1193b93b9200455119c968f0ccac24b68d2408d26a8123a4c3c01fb11821"
+        },
+        {
+          "path": "k2d/K2D-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "7d6225a49110e9981d24bbccaf06ae5774b641297edef16ffa2b372497840d07"
+        },
+        {
+          "path": "k2d/K2D-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "57d890588743f161b1644ffffc18907c49115b64cd32d2e9bcc5f6f0c99326ea"
+        },
+        {
+          "path": "k2d/K2D-Thin.ttf",
+          "weight": "100",
+          "style": "normal",
+          "sha256": "33ca61459477f91ac726e551eb9ecb4d470af41afc33ddcb5cc1a985e4869adb"
+        },
+        {
+          "path": "k2d/K2D-ThinItalic.ttf",
+          "weight": "100",
+          "style": "italic",
+          "sha256": "c1813a64b87902729d730f57a3bb920727abf8b1e25a35610f9e213b237b5791"
+        }
+      ]
+    },
+    {
+      "name": "Kanit",
+      "license": "kanit/OFL.txt",
+      "files": [
+        {
+          "path": "kanit/Kanit-Black.ttf",
+          "weight": "900",
+          "style": "normal",
+          "sha256": "5d290c2cc9926764bd782aa6abc47a8f55bd64641d0afb56e115ee522698ee7e"
+        },
+        {
+          "path": "kanit/Kanit-BlackItalic.ttf",
+          "weight": "900",
+          "style": "italic",
+          "sha256": "7fe3f1d87e33e165eae2d664e42a31faf542d24e431a2e7da36f4e4eee5f8529"
+        },
+        {
+          "path": "kanit/Kanit-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "5dec5b080dab13de9d2295437c0ff3ec05c9e75587dfc31358c005eb4efa5e70"
+        },
+        {
+          "path": "kanit/Kanit-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "194d26ba90b782465bd4653cc5a1cdf7a9bed7b9e271df4f6fb41b5dba359d78"
+        },
+        {
+          "path": "kanit/Kanit-ExtraBold.ttf",
+          "weight": "800",
+          "style": "normal",
+          "sha256": "70082870d1f5bb6ae9faa708572b2c36de3c076caae187edae753f709d0de984"
+        },
+        {
+          "path": "kanit/Kanit-ExtraBoldItalic.ttf",
+          "weight": "800",
+          "style": "italic",
+          "sha256": "e874a96de66b5340174ddf9c621593280a21e9adb8e07bb1587112de274acad5"
+        },
+        {
+          "path": "kanit/Kanit-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "f90e440b41170f2f75f2930d3273dbe9ed7a5ac49f7dbdc375ba5f8d2e224745"
+        },
+        {
+          "path": "kanit/Kanit-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "e62305565471f6ef1139581e2afbcd0b108fc2a8b140052cd06ec2852aad9cf9"
+        },
+        {
+          "path": "kanit/Kanit-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "7cbe69393a7bf948dd49e575369344a907f06b0182e7a618c033c67208abb27d"
+        },
+        {
+          "path": "kanit/Kanit-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "7c04b0be6011782fcc4c032f4033ef6f6ba1fef99b135ba1ee68b800c53017ec"
+        },
+        {
+          "path": "kanit/Kanit-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "e5cd0a7ce9ce65b7be59287320d247b7627b0a437a6a3bd1174440ceed4af1c6"
+        },
+        {
+          "path": "kanit/Kanit-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "50a237034244026a7c63fe55e24e0b4298babe363cde043e032075b764c545a2"
+        },
+        {
+          "path": "kanit/Kanit-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "266a8044e599ce2feef7dffa8e3ce7648c94927daba20c4838629054633cf8c4"
+        },
+        {
+          "path": "kanit/Kanit-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "27170c049660b2f962d3ed28441fd20f4c743503ca031fec9c2b4542d6c52736"
+        },
+        {
+          "path": "kanit/Kanit-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "67e64baf1a7e6e076435518ff0e6bf25c4d74b98143cd1a2688db906c0abce11"
+        },
+        {
+          "path": "kanit/Kanit-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "df1f635f3022306a7f61ed03cdc1a90364f31e19454bd287cffe45f98ca805d0"
+        },
+        {
+          "path": "kanit/Kanit-Thin.ttf",
+          "weight": "250",
+          "style": "normal",
+          "sha256": "740d8a4d92ddae394d13a3caea845c048b6d62b58f9fb92ed4ac0118ed38c083"
+        },
+        {
+          "path": "kanit/Kanit-ThinItalic.ttf",
+          "weight": "250",
+          "style": "italic",
+          "sha256": "6f61a638ba025b495fbf23a05f96af31ae3e9ca710506da123e3d63abdcf7d40"
+        }
+      ]
+    },
+    {
+      "name": "KoHo",
+      "license": "koho/OFL.txt",
+      "files": [
+        {
+          "path": "koho/KoHo-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "ad66b62adef88839e0292bbf4a1dfb5d9345826a19a3ffd780d34f7bc669e1b1"
+        },
+        {
+          "path": "koho/KoHo-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "e040183789349e09b44bd98058687e59793cd8cda5c3b2aa6d3c7fa4319a37f0"
+        },
+        {
+          "path": "koho/KoHo-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "de98ca80b3696c4b182bde204d63a30a5d4a071e4b7078f9433064bf3d24c478"
+        },
+        {
+          "path": "koho/KoHo-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "7237959faa377f413d3d10ded225217ab6aa60b1a554ebeae5222ae9adab0259"
+        },
+        {
+          "path": "koho/KoHo-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "436be41906dc80786358d7546ed279b5051ffb3e10dab86154d0b100d89eb6a0"
+        },
+        {
+          "path": "koho/KoHo-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "5cfb9a15757cf45f5a0b1a37dc8cc0991a8f3f9570c74d8fcde9e66a940535c6"
+        },
+        {
+          "path": "koho/KoHo-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "f15e5b6444466997bba7b40abde407863a94db89fb6a001e42524dac0cda7dcf"
+        },
+        {
+          "path": "koho/KoHo-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "8c32e67f574b150164ff616209e8239192949bb18f3e94e01ac91fb5419286b9"
+        },
+        {
+          "path": "koho/KoHo-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "14d8bba68904145404c88d6e1c0117b512f8d089340db4b56cc6616691f66400"
+        },
+        {
+          "path": "koho/KoHo-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "d9dfeb7f627c7ce3ed9437c8130504daf2644ece5f54a27b9f7930dbdd45ad30"
+        },
+        {
+          "path": "koho/KoHo-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "5396d7a25b9d571c6ba5505452c46dfda299513c4bfff9c727ac2c309ac0b84f"
+        },
+        {
+          "path": "koho/KoHo-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "22be368fcf0a729d95fea1a66d35a3ceccf1390ab43d377bba12ed63390d3515"
+        }
+      ]
+    },
+    {
+      "name": "Kodchasan",
+      "license": "kodchasan/OFL.txt",
+      "files": [
+        {
+          "path": "kodchasan/Kodchasan-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "2cd93da17fb98eea83461cde3b4fd99f0bc33c7a3df7a5c8d668d64bd1c6f223"
+        },
+        {
+          "path": "kodchasan/Kodchasan-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "e9c1d503796239a8d3c24207d788b22922145bbdcd1a330cdf3ce913089c365a"
+        },
+        {
+          "path": "kodchasan/Kodchasan-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "822421bbdacb93d31b5f24f59216abcea5828f9c5a3c5b1d48ce2c9e66575235"
+        },
+        {
+          "path": "kodchasan/Kodchasan-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "934fa55ffe7da4ed30d0819d7615b42a16d5b497552d424eae618313d679da3d"
+        },
+        {
+          "path": "kodchasan/Kodchasan-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "aede59bddb42c3bb1cf46e6f4a631ca9f41558be7967e1468eb78c6c1c0f5994"
+        },
+        {
+          "path": "kodchasan/Kodchasan-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "31e78081f32a72613b3d60402cd836801427582257991ea040c6cd7f2fcce194"
+        },
+        {
+          "path": "kodchasan/Kodchasan-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "28dca3671a0acc2358f7bd699eab80434b5ef5281c291f0c0c27687ee97b0721"
+        },
+        {
+          "path": "kodchasan/Kodchasan-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "3f48225a6ab583c863a06ce311e9c799eed469aa129c3a6ff8efcf87d2822318"
+        },
+        {
+          "path": "kodchasan/Kodchasan-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "776227be9caf1e5b67794a17a593c1aa22425e5b9a2a4b6eaecbb96076d1079b"
+        },
+        {
+          "path": "kodchasan/Kodchasan-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "14c3507f90ad8a0f9de5ebb53997ec8111416a06983ab1d9d83a58427808f6f7"
+        },
+        {
+          "path": "kodchasan/Kodchasan-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "b0c8bca75251be375fdd50c48fa782fa8d7ebc5f67809f7559a2c7d5f4498241"
+        },
+        {
+          "path": "kodchasan/Kodchasan-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "599aab7046c1a2593dfbb237e7ddaa1c530ec2f3db2ee90c482ab93d1a6aaf44"
+        }
+      ]
+    },
+    {
+      "name": "Krub",
+      "license": "krub/OFL.txt",
+      "files": [
+        {
+          "path": "krub/Krub-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "0b8c2684736742e181f48ed7d9b0aed10ac2d4e1e3a02c8346e5300a4a07f100"
+        },
+        {
+          "path": "krub/Krub-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "b4363ba5369dc7cd1380932d7e4adcdce0f2190ae6ad659dea37cb7a45448d25"
+        },
+        {
+          "path": "krub/Krub-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "6b5b32c071d7b6656f2a34a58ac78991c5dca5679f300ee59e12a6ee434fde37"
+        },
+        {
+          "path": "krub/Krub-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "bf6139882b5f3dbbfa000844145ee51df7ce3bb4b330943602094558a18fcba6"
+        },
+        {
+          "path": "krub/Krub-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "3b1b9a1740e0ee096806c5d82867d3e28816575bfffb07885d84f7b4d9fe2937"
+        },
+        {
+          "path": "krub/Krub-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "bb537914c72d5bbb305d161546dc3ccccfdd7bef69c59e27ce4b740b9ea39bf3"
+        },
+        {
+          "path": "krub/Krub-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "eb4290e7174a37f0cc71b9096813a2d8a9c7119c93467ab6f7c0028955d80229"
+        },
+        {
+          "path": "krub/Krub-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "cdf7274a4822c9e0eebc1b503650ab3703bc968082a7ebbaaf69a3bfb605d477"
+        },
+        {
+          "path": "krub/Krub-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "6f4059366153fa39f651ab2c0b193b7a030fdae305ea9ae5877681d099a87904"
+        },
+        {
+          "path": "krub/Krub-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "24e5c4084ee9e878d54e70bfe5fceccf3ae46fd4aae73a794c04df4091f5e69d"
+        },
+        {
+          "path": "krub/Krub-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "9a3403dad454c45cc4f1fbe0bfc0001c842302ddda514c47285925b7921f5602"
+        },
+        {
+          "path": "krub/Krub-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "c273f16ce968d402bf144e5bb82e074e6af9bc261c200c374d57d13bf077af4e"
+        }
+      ]
+    },
+    {
+      "name": "Maitree",
+      "license": "maitree/OFL.txt",
+      "files": [
+        {
+          "path": "maitree/Maitree-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "59899168d044143108b18fce46003c6774217019a4878d4313f6793b9d17fbf2"
+        },
+        {
+          "path": "maitree/Maitree-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "aaa310f9bc913882863b1d39bd70978b7d068ac831ef3789bd921f781392343d"
+        },
+        {
+          "path": "maitree/Maitree-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "64096b22cb796958391c704992d0cf698deb3478d4af6c131f1b5a435e851e08"
+        },
+        {
+          "path": "maitree/Maitree-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "6314fda8d95a2f69f16b63e8eca4a4a82e1b1ca519ec7039f99565d5d2b34e16"
+        },
+        {
+          "path": "maitree/Maitree-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "0b175f9b468961d37faf21bfbf27207c5aeda9f2b029841bccaf2747c2c269be"
+        },
+        {
+          "path": "maitree/Maitree-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "d160545b5b802658431d17bac37f016c7ea6b8a16ae8cecd7f9389da52581216"
+        }
+      ]
+    },
+    {
+      "name": "Mali",
+      "license": "mali/OFL.txt",
+      "files": [
+        {
+          "path": "mali/Mali-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "3e2f421036c3f91eb5ef34650a5cd2116c737a542147769437a9856a455d4462"
+        },
+        {
+          "path": "mali/Mali-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "ed51d1fa721e4dc4a43dba34926442a007f8a300543c1171887810a547e5b23b"
+        },
+        {
+          "path": "mali/Mali-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "1ee5ea883fde78e4ec8b66ba3606348cd48171cc42072090df8f7500a82e3f33"
+        },
+        {
+          "path": "mali/Mali-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "0295ac94b941c9ee00997aaf83459f100a99986b3f4e2f2c19d211961e3986b4"
+        },
+        {
+          "path": "mali/Mali-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "feb2808bbd3827949b5eda93179d5820b0fbbb2bfd6154866b0d05e1b8f25f8c"
+        },
+        {
+          "path": "mali/Mali-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "0cd365c361b4a394583746ae222b136ca627b344a35cf84c6a65c2cf4ba7a97c"
+        },
+        {
+          "path": "mali/Mali-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "47e58abc37bbd0279d2e349956a529a069fc08866b2cdb97e17131aeb05d39a3"
+        },
+        {
+          "path": "mali/Mali-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "aa3320845e281de05d7076aed9be5a09df4bf11e6c46165027a0b57a0c8f5dc9"
+        },
+        {
+          "path": "mali/Mali-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "2c37d78ccf7e6095526f13ee020c7e48c15e91cf42a8b115a22467ff68fc2eca"
+        },
+        {
+          "path": "mali/Mali-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "e3212f0f9be130743d32a4f174b7d79628daa5db0d72ca4c63c799ae465597bb"
+        },
+        {
+          "path": "mali/Mali-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "0ba6d92b46369ec5040d119f87a17586be96364fac743fbf510b54a3ead1adcc"
+        },
+        {
+          "path": "mali/Mali-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "3a83a53f2b88e8464a09f8788cd4ad4e96ae3008e3bb2128de34693bd2ad6ed1"
+        }
+      ]
+    },
+    {
+      "name": "Mitr",
+      "license": "mitr/OFL.txt",
+      "files": [
+        {
+          "path": "mitr/Mitr-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "92349c05cd6a35549d0fb3e9b0d7d73059717e212cbda182ee28e5917150bc34"
+        },
+        {
+          "path": "mitr/Mitr-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "dc3e6a03603bb0db3dc6833042e218a917d211d52d93bca426aa606f129d4488"
+        },
+        {
+          "path": "mitr/Mitr-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "0ddb2f43bc071cd1546d1abdb0447c4a411e06450e69d97c838c2725fc8064a6"
+        },
+        {
+          "path": "mitr/Mitr-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "847340933424d473bff6d011bc08543a2a2d2a670985a93e3431e3ac8926068f"
+        },
+        {
+          "path": "mitr/Mitr-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "3763923ca8d860f9c06f483f663cd3d8d94e9ed8c2f35a7ce35bb6b13e1219fd"
+        },
+        {
+          "path": "mitr/Mitr-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "257e8612923ed13838b2f0a0f9b25527aa83513c657df049a5ee608e6d4a059d"
+        }
+      ]
+    },
+    {
+      "name": "Niramit",
+      "license": "niramit/OFL.txt",
+      "files": [
+        {
+          "path": "niramit/Niramit-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "2ec7ae17137a0ba06017675e38280289a6716a6f6dc6ac210f0b54b2563eac64"
+        },
+        {
+          "path": "niramit/Niramit-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "58cb12e37eecdd59076b5fff00fd70f22347e3bbd5088f5a7d0b8f7e2a83d5f9"
+        },
+        {
+          "path": "niramit/Niramit-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "3e3000d2c03a0922282785b16b2fe747bb3599d37281ef3ae3bc500de722f8f3"
+        },
+        {
+          "path": "niramit/Niramit-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "bf8df5b484521f573ddf745345ed038dcf7bc40a021177d0d11d04c98a4cdf96"
+        },
+        {
+          "path": "niramit/Niramit-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "f452832218722dc74160b6b17822b26029dbb1f9d388ceaf2a758581a51373e8"
+        },
+        {
+          "path": "niramit/Niramit-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "8377d35d330aa20db2f60c96c7c190215bbf543fa2755a2a3ac9ef34dff0ff9e"
+        },
+        {
+          "path": "niramit/Niramit-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "a94c0512966e89ca2d4efe596d504389bfab862d018ca9a230fc29dcad2b5791"
+        },
+        {
+          "path": "niramit/Niramit-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "3d081b3dd75de218493d2d7b8aa2079beaaa841ecf92015b870519e1f239fa56"
+        },
+        {
+          "path": "niramit/Niramit-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "dac47a23ba915b18661510c0a17fed53544cf1beeef6b7bf8d6992ea2055449d"
+        },
+        {
+          "path": "niramit/Niramit-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "04148fad64b055f6a062604c983be26409bfd3e4e1390279288a4eb839909ce0"
+        },
+        {
+          "path": "niramit/Niramit-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "b37c5e9d01592e3c1d8e381917fe6e2e96aabfa1064cd05e4f1b3ad349ee8e7c"
+        },
+        {
+          "path": "niramit/Niramit-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "ba4009ff541aec471256e2a8e8f4933525d520dc98df05fe6fc832eff84a686f"
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Thai",
+      "license": "notosansthai/OFL.txt",
+      "files": [
+        {
+          "path": "notosansthai/NotoSansThai[wdth,wght].ttf",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "5a1c559bb539583c8a1fd99d1c5b9491e5e14478c9cd2bd0970d5c3096cc9ef8"
+        }
+      ]
+    },
+    {
+      "name": "Noto Sans Thai Looped",
+      "license": "notosansthailooped/OFL.txt",
+      "files": [
+        {
+          "path": "notosansthailooped/NotoSansThaiLooped[wdth,wght].ttf",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "a6d220ea215bc2c4bfcd5c5efc4103e20302443f87f6dca7a9ce733a11f2cfbd"
+        }
+      ]
+    },
+    {
+      "name": "Noto Serif Thai",
+      "license": "notoserifthai/OFL.txt",
+      "files": [
+        {
+          "path": "notoserifthai/NotoSerifThai[wdth,wght].ttf",
+          "weight": "100 900",
+          "style": "normal",
+          "sha256": "34a7ad11647c845303aabdde639059806c56b84719e5d2ceb28eb038711bdf53"
+        }
+      ]
+    },
+    {
+      "name": "Pattaya",
+      "license": "pattaya/OFL.txt",
+      "files": [
+        {
+          "path": "pattaya/Pattaya-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "02b77f7f5b52e718a91230c8ea153bfe746e1d748dabded4e41d7e6765fa9889"
+        }
+      ]
+    },
+    {
+      "name": "Playpen Sans Thai",
+      "license": "playpensansthai/OFL.txt",
+      "files": [
+        {
+          "path": "playpensansthai/PlaypenSansThai[wght].ttf",
+          "weight": "100 800",
+          "style": "normal",
+          "sha256": "14ac51adb087ad8d0395e4b6c0a976d33421ecbc5fe3e3506415505da95f47ef"
+        }
+      ]
+    },
+    {
+      "name": "Pridi",
+      "license": "pridi/OFL.txt",
+      "files": [
+        {
+          "path": "pridi/Pridi-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "7ed16f946290c59f336c1cb031a80a5fd4ae60e6c261bffa9e06c92df6865ff4"
+        },
+        {
+          "path": "pridi/Pridi-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "12f2ed9cd258b585083be1a6faa490c6e41917d95a4fbe045fdb43819eed8a9c"
+        },
+        {
+          "path": "pridi/Pridi-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "3f328cfdface42003202df36d275b0d3498c7484dd384add3fbb066c5829dab0"
+        },
+        {
+          "path": "pridi/Pridi-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "d38ca6dd91f8ede51cb793dc05c56c2381a4933a8849ddc09281ecb50943294b"
+        },
+        {
+          "path": "pridi/Pridi-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "cc5a2ea9660d78fc64c909c29582ab8bd7195128f81bed825d7cee985369a4da"
+        },
+        {
+          "path": "pridi/Pridi-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "afb99e891ab2ada5072940193766bffb53a836f7e75cd8ec85213a61edde4ce4"
+        }
+      ]
+    },
+    {
+      "name": "Prompt",
+      "license": "prompt/OFL.txt",
+      "files": [
+        {
+          "path": "prompt/Prompt-Black.ttf",
+          "weight": "900",
+          "style": "normal",
+          "sha256": "4fbb63f90ce9ea4214461942b521b13f6d2f7194a67de848363d829c3fdf3e66"
+        },
+        {
+          "path": "prompt/Prompt-BlackItalic.ttf",
+          "weight": "900",
+          "style": "italic",
+          "sha256": "b1b27215efa6a451c2a1549c5de4c96bb389cf89e86921b3ee488ddb6702e09a"
+        },
+        {
+          "path": "prompt/Prompt-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "02813ca4f93c1df27e271f10fef3db6e34e66751ae1f4a3ed82ae06cb20150ea"
+        },
+        {
+          "path": "prompt/Prompt-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "d1c26068cd1291d238c04a064e169ce867315aab256bf7bd12cbe0969bb36b3a"
+        },
+        {
+          "path": "prompt/Prompt-ExtraBold.ttf",
+          "weight": "800",
+          "style": "normal",
+          "sha256": "f19ebea740940d6c6eb080d5ede1c78e5e68bd5b1faa34efbac251bb84740100"
+        },
+        {
+          "path": "prompt/Prompt-ExtraBoldItalic.ttf",
+          "weight": "800",
+          "style": "italic",
+          "sha256": "23560ab8e908c1041befa0ac6873fbaa710de6d0ae21bc60c5b2fdedd83eeb86"
+        },
+        {
+          "path": "prompt/Prompt-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "5492f48c746a6f725ad21a787bb49ec4e948dbed7a3fa1e357b0efc1eef8d881"
+        },
+        {
+          "path": "prompt/Prompt-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "19236c1e38938799c326ceb78ad55712b6f13bccacdd0561292a8368803f03b1"
+        },
+        {
+          "path": "prompt/Prompt-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "c1188176de49e376990dff829c1bc0d686b17df96dd465f9e9368ccb2f2883cd"
+        },
+        {
+          "path": "prompt/Prompt-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "79412cf5ef7f60d7f1dff4e178707b0bc662dd76608697a7a36b4769454f8b82"
+        },
+        {
+          "path": "prompt/Prompt-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "58a64e6d2d3a2e37f0f488f68995f458a5e2b6c15fa0b2cd07e5b38fb613f45f"
+        },
+        {
+          "path": "prompt/Prompt-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "6a42451be692eba473c639f4bcdc6c6d9160a3d632319a64287e3ed1fae15d6b"
+        },
+        {
+          "path": "prompt/Prompt-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "e2cf416eeb5cd1f2f57ddaab7b05b9dae81178aac8f43bf8a77263f5217a104c"
+        },
+        {
+          "path": "prompt/Prompt-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "dbd497803cec3caffbc6b7f599ca6fed8beea0ed7e0ad1e098130c5ebbc4fd42"
+        },
+        {
+          "path": "prompt/Prompt-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "3285c9e6a4ebc480a6476a1a26b44d6eb0f9874025fa96e42afd52172b7f02b9"
+        },
+        {
+          "path": "prompt/Prompt-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "f01838c433f60813dfbdcd7f2c935169011298f0d621c318ca8e352d776c8354"
+        },
+        {
+          "path": "prompt/Prompt-Thin.ttf",
+          "weight": "250",
+          "style": "normal",
+          "sha256": "a389f077b15b3eae6681d4824ee04bc081dbe0ebdcc160ab65a3282171608b1e"
+        },
+        {
+          "path": "prompt/Prompt-ThinItalic.ttf",
+          "weight": "250",
+          "style": "italic",
+          "sha256": "5c3c28a7210430ff457279b4cb57d0d444d0d0b21d5465e556e6a068a9d8630b"
+        }
+      ]
+    },
+    {
+      "name": "Sarabun",
+      "license": "sarabun/OFL.txt",
+      "files": [
+        {
+          "path": "sarabun/Sarabun-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "d38308ca27d067b9a1b79006337c1f9a66c29aa016d96a9d88d3801da7fa83b9"
+        },
+        {
+          "path": "sarabun/Sarabun-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "5ef1b930f9a3afed5ec83374b5617cad3a89d91a8fc5e372dc028c2aa2950f8d"
+        },
+        {
+          "path": "sarabun/Sarabun-ExtraBold.ttf",
+          "weight": "800",
+          "style": "normal",
+          "sha256": "1f4ba0daad63c802d825885341bd7f1f054306a669ea2b183f2b20ee65a0a043"
+        },
+        {
+          "path": "sarabun/Sarabun-ExtraBoldItalic.ttf",
+          "weight": "800",
+          "style": "italic",
+          "sha256": "4b699f0ae018a58df04bd2a2a7c37d71c29c5359cb9df48abc70210ba2564ef9"
+        },
+        {
+          "path": "sarabun/Sarabun-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "8aa9fba8885554545c7bce3f1db5efd914c74c0ce8ae58e9e4cb477b5824fe9d"
+        },
+        {
+          "path": "sarabun/Sarabun-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "c2da92eae4674589bfb7ec04ecb5041c0bbe7768adf65fdddcfc1c9af3bbbb2f"
+        },
+        {
+          "path": "sarabun/Sarabun-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "595a968e97a8b8179a6bde2d74d4f91b11475dcfb6cf270037d76d8ed71160ea"
+        },
+        {
+          "path": "sarabun/Sarabun-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "9efd75e5ebb6d7755cca3faa5906c77a4bbd39c9aac0ed23bf7f4ba33b02f688"
+        },
+        {
+          "path": "sarabun/Sarabun-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "50c12a64ff7fb67fa7ca525c2ed2def9660c97c3ca443acea622e35beee97c33"
+        },
+        {
+          "path": "sarabun/Sarabun-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "cc7c3016daab3321674fdf6e2ef59850dc0c07503de1cbdb8b90fe8080ada2b4"
+        },
+        {
+          "path": "sarabun/Sarabun-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "263e6bb51d80c228c201a0770e6100181115119fdca7968445d44d2fb94ab009"
+        },
+        {
+          "path": "sarabun/Sarabun-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "226d4f368fbc0457990ddef2692679badfd2c1a4e89e5ac4d43c10ba7743b2f1"
+        },
+        {
+          "path": "sarabun/Sarabun-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "c0bb057d86e4a12097d701ac0953597e315788d47a446f5b63a6604ab21dceba"
+        },
+        {
+          "path": "sarabun/Sarabun-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "982bd56d4683c60e7e4c9cd84bfafae7b700c4b514d9655b8810bb7478063e5c"
+        },
+        {
+          "path": "sarabun/Sarabun-Thin.ttf",
+          "weight": "250",
+          "style": "normal",
+          "sha256": "fa55eab332e998acb4bb64c43d9bd1cef791d88d5d15d63570f43741688d7057"
+        },
+        {
+          "path": "sarabun/Sarabun-ThinItalic.ttf",
+          "weight": "250",
+          "style": "italic",
+          "sha256": "c520d004674d257f4e539926c04ec9b77cbab2239aaa2b468df9693a369bb884"
+        }
+      ]
+    },
+    {
+      "name": "Sriracha",
+      "license": "sriracha/OFL.txt",
+      "files": [
+        {
+          "path": "sriracha/Sriracha-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "c3128c30cb21e8724b792586c87059d1b5eceae10d9957ba2ab26c80bbed3669"
+        }
+      ]
+    },
+    {
+      "name": "Srisakdi",
+      "license": "srisakdi/OFL.txt",
+      "files": [
+        {
+          "path": "srisakdi/Srisakdi-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "c017270f68bac7c3b282c9d80e6665f56ad4f5d670db590a2851dcb9c0a75f57"
+        },
+        {
+          "path": "srisakdi/Srisakdi-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "073d1694bda5cf42082574a4b7d57df298d7f2cfc9ee997f8f5ab9b214cf72c9"
+        }
+      ]
+    },
+    {
+      "name": "Taviraj",
+      "license": "taviraj/OFL.txt",
+      "files": [
+        {
+          "path": "taviraj/Taviraj-Black.ttf",
+          "weight": "900",
+          "style": "normal",
+          "sha256": "81f3c81155733a73c4b5914d7d6857832e7dcad5b5e63f7992d797907e327a17"
+        },
+        {
+          "path": "taviraj/Taviraj-BlackItalic.ttf",
+          "weight": "900",
+          "style": "italic",
+          "sha256": "33b178920c742a79fc5dab4b55585b61ea0a099ce152c8fabaddccc2f8be11e8"
+        },
+        {
+          "path": "taviraj/Taviraj-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "ece5631dc38d8a229148ec87830fa10aa4ba8d8641c719ea25eef2c37474ba21"
+        },
+        {
+          "path": "taviraj/Taviraj-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "30d45de52374cec3a07e602841e7aadbf45316fcd5bb8191bf9c2337c7175aab"
+        },
+        {
+          "path": "taviraj/Taviraj-ExtraBold.ttf",
+          "weight": "800",
+          "style": "normal",
+          "sha256": "964ba956d8953ac4242471d7f20c898c266c8f2cf7c983a51008be0acfb3ef19"
+        },
+        {
+          "path": "taviraj/Taviraj-ExtraBoldItalic.ttf",
+          "weight": "800",
+          "style": "italic",
+          "sha256": "1eed5bf0b32cd8d7123b81fc190d1a2695199e2752ef0716b6675aa1e80e9a87"
+        },
+        {
+          "path": "taviraj/Taviraj-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "79cc55234fc8b85121bb3e4563dd8e35af7c805d438ece34d484f7066da8b00e"
+        },
+        {
+          "path": "taviraj/Taviraj-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "e59c5c8aee9545014a90a8c00b5f974ab1078f0635a3bdff65a2ca7ac3bf47b7"
+        },
+        {
+          "path": "taviraj/Taviraj-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "fa1cc9f894d97f4a40a0b02438dc3b515570e7d3db296d2a503ba3d32cc6c613"
+        },
+        {
+          "path": "taviraj/Taviraj-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "57670abb418f67f90031eb073e7afb69d98e041b7ef824a0d68981104f13beed"
+        },
+        {
+          "path": "taviraj/Taviraj-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "9ea582249b84f20f3bd7a5d782de86abf86ecfaddf2120445e0ce1d199e6c8ee"
+        },
+        {
+          "path": "taviraj/Taviraj-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "126a0ed061ff96c499b314bdcdacfa1c2ccd153fcd78e4fbb3575c88e98dae3d"
+        },
+        {
+          "path": "taviraj/Taviraj-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "d4d395f9cad1b34c290eba6c93da85ea99a90e8ba5884adf7a4504ffcf0b8033"
+        },
+        {
+          "path": "taviraj/Taviraj-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "077e6299711fddca973f9d43455949018459c2d29c6e790666d41017ee1a27d5"
+        },
+        {
+          "path": "taviraj/Taviraj-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "7f4780e18a823b464421ac2da16b190ce3cf6177e78145a1005228efddbe622c"
+        },
+        {
+          "path": "taviraj/Taviraj-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "fb1d37bd556db119d4b46e26f22bf668cbacbab20ed3748170090a16b9a750fa"
+        },
+        {
+          "path": "taviraj/Taviraj-Thin.ttf",
+          "weight": "250",
+          "style": "normal",
+          "sha256": "3bbc37644f9eda2475bd5627798b0d97c765cf668297973a21fe8266c351071e"
+        },
+        {
+          "path": "taviraj/Taviraj-ThinItalic.ttf",
+          "weight": "250",
+          "style": "italic",
+          "sha256": "4180da968771442706c2a88b034d04defcf71e5fe15b835c0d7e4e1cd4252322"
+        }
+      ]
+    },
+    {
+      "name": "Thasadith",
+      "license": "thasadith/OFL.txt",
+      "files": [
+        {
+          "path": "thasadith/Thasadith-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "110accc7df90be398eafe46918bc7b563a34e11ebbaa4fe4047e070a1e14974f"
+        },
+        {
+          "path": "thasadith/Thasadith-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "563858a700b4cbfd3348749e1c9a8e00e030157fdfd538acb6257702303e148b"
+        },
+        {
+          "path": "thasadith/Thasadith-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "0bf85061df17f275d10dbf600fc98b3c3a7c333927e4c43683eb50a36f063754"
+        },
+        {
+          "path": "thasadith/Thasadith-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "82f16de51287233efb2711386542105e4b7d5dbf1d7f460fefa8700b3fcef5eb"
+        }
+      ]
+    },
+    {
+      "name": "Trirong",
+      "license": "trirong/OFL.txt",
+      "files": [
+        {
+          "path": "trirong/Trirong-Black.ttf",
+          "weight": "900",
+          "style": "normal",
+          "sha256": "56bead49f2bb6975660de599a4a4920a26cd2a3272c52004fa63145eea7e9210"
+        },
+        {
+          "path": "trirong/Trirong-BlackItalic.ttf",
+          "weight": "900",
+          "style": "italic",
+          "sha256": "be60e1e694cd13b196e603a793e2c95e3dfb6741ec1767fcaa99d5222c93d23a"
+        },
+        {
+          "path": "trirong/Trirong-Bold.ttf",
+          "weight": "700",
+          "style": "normal",
+          "sha256": "5f763f2ab302d0d81f8e0435db073bfb50a447d52dc1a060594f3dc3420ba8ae"
+        },
+        {
+          "path": "trirong/Trirong-BoldItalic.ttf",
+          "weight": "700",
+          "style": "italic",
+          "sha256": "42ee8cb33788730a02e0168f159b372e5f07513829bfa5415f7998932ca37676"
+        },
+        {
+          "path": "trirong/Trirong-ExtraBold.ttf",
+          "weight": "800",
+          "style": "normal",
+          "sha256": "f63665b55d81823643de251a242f296c3165de839ae377eaf7b5d1849808fa48"
+        },
+        {
+          "path": "trirong/Trirong-ExtraBoldItalic.ttf",
+          "weight": "800",
+          "style": "italic",
+          "sha256": "042c70fcc2c30f7f9292390d145102b5dbe58bab2cdecbe6bb2e718a66d0e2ad"
+        },
+        {
+          "path": "trirong/Trirong-ExtraLight.ttf",
+          "weight": "275",
+          "style": "normal",
+          "sha256": "b8795c42c38837fcb9b265ea467cc49974c113f64933f34c092e3e19a56ac947"
+        },
+        {
+          "path": "trirong/Trirong-ExtraLightItalic.ttf",
+          "weight": "275",
+          "style": "italic",
+          "sha256": "67c0c3d74a01d2586f680aeacc528a5e0620fb244832ee32ec767c13a00fea99"
+        },
+        {
+          "path": "trirong/Trirong-Italic.ttf",
+          "weight": "400",
+          "style": "italic",
+          "sha256": "c705d591725d650ad241c4bed032e553c13756849f4c68aa2a5426a006eb67a6"
+        },
+        {
+          "path": "trirong/Trirong-Light.ttf",
+          "weight": "300",
+          "style": "normal",
+          "sha256": "4302056ccc54744ae2d9b80f34b6377c6858cb95cd534ce2531fb13a4a780793"
+        },
+        {
+          "path": "trirong/Trirong-LightItalic.ttf",
+          "weight": "300",
+          "style": "italic",
+          "sha256": "001e8ad176b4e565573d6bf6a354a1875ecc89b7dd442fe38119dca4952b9216"
+        },
+        {
+          "path": "trirong/Trirong-Medium.ttf",
+          "weight": "500",
+          "style": "normal",
+          "sha256": "7d9baefbf837849e8767f8649f19dd6eb9ef83d5f63baca0268efdc566e2fe03"
+        },
+        {
+          "path": "trirong/Trirong-MediumItalic.ttf",
+          "weight": "500",
+          "style": "italic",
+          "sha256": "5f7b430504320c4a7d3f9079f1f863d7bc195d60b918ba5dd41860036c377d6a"
+        },
+        {
+          "path": "trirong/Trirong-Regular.ttf",
+          "weight": "400",
+          "style": "normal",
+          "sha256": "3cd19b35a24df5fcf12c1f917324cf821d5aa582f7ea36fb0d2a91ba5e8ccd05"
+        },
+        {
+          "path": "trirong/Trirong-SemiBold.ttf",
+          "weight": "600",
+          "style": "normal",
+          "sha256": "4e8cb898fb7992db7ec9d5bc2c46f265d76dd61938ecdbcdcddd937384f501b2"
+        },
+        {
+          "path": "trirong/Trirong-SemiBoldItalic.ttf",
+          "weight": "600",
+          "style": "italic",
+          "sha256": "f6380bdd5a89d62d45cb2fee8b7c3cc922acbfc673b3d12a982253c43e20f353"
+        },
+        {
+          "path": "trirong/Trirong-Thin.ttf",
+          "weight": "250",
+          "style": "normal",
+          "sha256": "c45158916cd678d789f27bf956b04aa8f7d185bfcb0e2c644d3efd0bc1bea613"
+        },
+        {
+          "path": "trirong/Trirong-ThinItalic.ttf",
+          "weight": "250",
+          "style": "italic",
+          "sha256": "64124db72dc25a153c096b0fc03810a976b2918681674fa604dc9bb5583c2c14"
+        }
+      ]
+    }
+  ]
+}

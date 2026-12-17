@@ -1,0 +1,96 @@
+<!doctype html><html lang="th"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เลือกเสียงพากย์ • ยาดีฟ</title><link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101113;color:#faf9f4;font:16px Anuphan,sans-serif;color-scheme:dark}main,.control,header{width:min(1190px,92vw);margin:auto}main{padding:40px 0 164px}header{display:flex;align-items:center;justify-content:space-between;height:74px;border-bottom:1px solid #323237}
+strong,h1,h2{font-family:Kanit,Anuphan,sans-serif}strong{font-size:26px}strong span{color:#ff664e;margin-right:10px}header small{font-size:15px;color:#d6d2c7}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.15;margin:0;letter-spacing:-.03em}h1 i{font-style:normal;color:#ffd568}p{color:#c7c6cc;margin:10px 0 30px;line-height:1.65}
+.filters{display:grid;grid-template-columns:2.5fr 1.3fr 1.1fr 1.1fr;gap:10px}
+button,input,select{font:inherit;min-width:0;color:inherit;border-radius:10px;background:#202125;padding:12px 16px;border:1px solid #3b3c43}button,select{cursor:pointer}button:hover,select:hover{border-color:#ffce58}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #ffce58}
+.summary{display:flex;align-items:center;justify-content:space-between;margin:21px 0 14px;color:#bdbec6}#reset{background:none;border:0;color:#ffd568;padding:0}
+#voices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+article{background:#1b1c20;border:1px solid #313238;border-radius:15px;display:flex;flex-direction:column;padding:19px;min-width:0;gap:12px}
+article.on{border-color:#ffd568}article h2{font-size:21px;font-weight:500;line-height:1.2;margin:0;overflow-wrap:anywhere}
+.meta{display:flex;align-items:center;justify-content:space-between;font-size:14px;gap:10px;color:#c4c4cc}
+.meta b{color:#ffda7a;font-size:14px}.meta b.free{color:#84ecc1}.details{font-size:14px;color:#c6c6cd;line-height:1.6;overflow-wrap:anywhere}
+.actions{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:6px}.play{background:#ffd568;color:#131315;font-weight:700;border:0;min-width:102px}
+.actions button{padding:10px 14px;font-size:15px}.pick{flex:1}footer{background:#17181bf9;border-top:1px solid #45464c;position:fixed;bottom:0;left:0;right:0}
+.control{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:15px;padding:16px 0}audio{display:block;width:100%;height:44px}
+#now,#status{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#status{color:#ffd568;font-size:14px;margin-top:5px;user-select:all}#manual{width:100%;padding:6px 8px}
+@media(max-width:980px){#voices{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){#voices,.control{grid-template-columns:1fr}.control{gap:8px;padding:10px 0}header{height:64px}header small{font-size:13px}strong{font-size:22px}main{padding-top:26px}.filters{grid-template-columns:1fr 1fr}.filters input,.filters #source{grid-column:1/-1}p{font-size:15px;margin-bottom:20px}article{padding:16px}}
+#notice{color:#ffde8b;line-height:1.5;font-size:15px;width:min(1190px,92vw);margin:10px auto 0}
+.control>div{min-width:0}
+body:has(#notice:not([hidden])) main{padding-bottom:270px}
+@media(max-width:650px){#notice{font-size:14px}body:has(#notice:not([hidden])) main{padding-bottom:320px}}
+</style></head>
+<body><header><strong><span>▶</span>ยาดีฟ</strong><small>คลังเสียง · YouTube AI</small></header>
+<main><h1>เลือก<i>เสียงพากย์</i></h1>
+<p>ฟังตัวอย่างในเครื่อง แล้วคัดลอกคำสั่งไปวางในแชตได้เลย<br>AI เลือกรุ่นและคนพากย์ให้ตามบท พร้อมเลี่ยงเสียงจาก 5 คลิปล่าสุด<br><b>Speech 2.8 Turbo</b> เน้นความเร็ว · <b>Eleven v4 Turbo</b> มีเสียงให้เลือกหลากหลาย<br>พรีเมียมต้องมี API Key และใช้เครดิต Vibi ถ้ายังไม่มีคีย์ ลองเดโมฉากแรกได้ฟรี</p>
+<div class="summary"><button id="automatic" class="play">คัดลอกคำสั่งให้ AI เลือกเสียง</button></div>
+<div class="filters">
+<input id="q" type="search" placeholder="ค้นหาชื่อ แนวพากย์ หรือรหัสเสียง" aria-label="ค้นหาเสียง">
+<select id="source" aria-label="บริการ"><option value="">ทุกบริการ</option><option value="minimax">Speech 2.8 Turbo</option><option value="elevenlabs">Eleven v4 Turbo</option><option value="capcut">CapCut</option><option value="demo">เดโมฟรี · ไทย 1.3 เท่า</option><option value="edge">Edge · งานเดิม</option></select>
+<select id="gender" aria-label="ลักษณะเสียง"><option value="">ทุกเสียง</option><option value="female">หญิง</option><option value="male">ชาย</option></select>
+<select id="group" aria-label="กลุ่มภาษา"><option value="">ทุกกลุ่ม</option><option>ไทย</option><option>มาตรฐาน</option></select></div>
+<div class="summary"><span id="count" aria-live="polite"></span><button id="reset">ล้างตัวกรอง</button></div>
+<section id="voices"></section>
+</main>
+<footer><div id="notice" hidden role="status"></div><div class="control"><div><div id="now">กดฟังเสียงที่สนใจ</div><div id="status" aria-live="polite">ฟังตัวอย่างได้โดยไม่ใช้เครดิต</div><input hidden readonly id="manual" aria-label="คำสั่งที่เลือก"></div><audio controls preload="none" id="player"></audio></div></footer>
+<script src="voices.js"></script><script>
+const $=id=>document.getElementById(id);
+const names={demo:"TTS API",edge:"Edge TTS",minimax:"MiniMax",elevenlabs:"ElevenLabs",capcut:"CapCut"};
+const labels={informative_educational:"ความรู้และอธิบาย",narrative_story:"สารคดีและเล่าเรื่อง",social_media:"โซเชียลและคลิปสั้น",entertainment_tv:"บันเทิง",conversational:"พูดคุย",advertisement:"โฆษณา",thai:"ภาษาไทย"};
+const options=["q","source","gender","group"].map($),player=$("player");
+let current;
+function notice(v){
+ $("notice").textContent=v.notice||"";
+ $("notice").hidden=!v.notice;
+}
+function node(tag,cls,txt){let el=document.createElement(tag);el.className=cls;el.textContent=txt;return el}
+function update(){
+ document.querySelectorAll("article").forEach(el=>{
+   const active=current===el.dataset.key&&!player.paused;
+   el.classList.toggle("on",active);el.querySelector(".play").textContent=active?"❚❚ หยุด":"▶ ฟังเสียง";
+ })
+}
+for(const ev of ["play","pause","ended"])player.addEventListener(ev,update);
+async function copyChoice(cmd,label){
+ $("manual").hidden=true;
+ try{await navigator.clipboard.writeText(cmd);$("status").textContent="คัดลอกแล้ว · "+label+" · วางในแชตได้เลย"}
+ catch{$("manual").value=cmd;$("manual").hidden=false;$("manual").select();$("status").textContent="เลือกคำสั่งแล้ว กดคัดลอกได้เลย"}
+}
+$("automatic").onclick=()=>copyChoice("$yadeep-youtubeai ใช้พรีเมียม Vibi ให้ AI เลือกรุ่นและคนพากย์ตามบท เลี่ยงเสียงที่เพิ่งใช้ แจ้งจำนวนช่วงก่อนใช้เครดิต","AI เลือกรุ่นและเสียง");
+function display(){
+ const [q,provider,gender,group]=options.map(el=>el.value.trim());
+ $("voices").replaceChildren();
+ for(const v of window.voiceCatalog){
+   const demo=v.provider==="demo",free=demo||v.provider==="edge", key=v.provider+"-"+v.id;
+   const detail=[v.group==="มาตรฐาน"?"มาตรฐาน · ตัวอย่างต่างภาษา":"ไทย",({male:"ชาย",female:"หญิง"})[v.gender],labels[v.style]||v.style].filter(Boolean).join(" · ");
+   if((provider&&v.provider!==provider)||(gender&&gender!==v.gender)||(group&&v.group!==group)||![detail,v.name,v.id,v.style,names[v.provider],v.model].join(" ").toLowerCase().includes(q.toLowerCase()))continue;
+   const item=node("article","","");item.dataset.key=key;
+   const meta=node("div","meta","");meta.append(node("span","",v.model||names[v.provider]),node("b",free?"free":"",demo?"เดโมฟรี":free?"งานเดิม":v.recommended?"ตัวอย่างพรีเมียม":"พรีเมียม"));
+   const actions=node("div","actions",""),play=node("button","play","▶ ฟังเสียง"),pick=node("button","pick","คัดลอกคำสั่ง");
+   play.disabled=!v.file;
+   play.onclick=async()=>{
+     notice(v);
+     if(current===key&&!player.paused){player.pause();return}
+     if(current!==key){current=key;player.src=v.file}
+     $("now").textContent=v.name;$("status").textContent=(v.model||names[v.provider])+" · "+v.id;$("manual").hidden=true;
+     try{await player.play()}catch{$("status").textContent="ไฟล์เสียงเล่นไม่ได้ ลองอัปเดตคลัง"}
+   };
+   pick.onclick=async()=>{
+     if(demo)notice(v);
+     const cmd=demo?"$yadeep-youtubeai ขอเดโมเสียงฟรีภาษาไทย 1.3 เท่าจากบทฉากแรกให้ฟังก่อน ยังไม่ต้องทำทั้งคลิป":free?"$yadeep-youtubeai ขอใช้เสียงเปรมวดี Microsoft Edge TTS th-TH-PremwadeeNeural สำหรับงานเดิม":"$yadeep-youtubeai ใช้เสียงพรีเมียม Vibi บริการ "+names[v.provider]+" รุ่น "+v.model+" รหัสเสียง "+v.id;
+     await copyChoice(cmd,v.name);
+   };
+   actions.append(play,pick);item.append(meta,node("h2","",v.name),node("div","details",detail),actions);$("voices").append(item);
+ }
+ const n=$("voices").children.length;
+ $("count").textContent=n?"แสดง "+n+" จาก "+window.voiceCatalog.length+" เสียง":"ไม่พบเสียง ลองเปลี่ยนคำค้น";
+ update();
+}
+options.forEach(el=>el.addEventListener("input",display));
+$("reset").onclick=()=>{options.forEach(el=>el.value="");display()};
+display();
+</script></body></html>
