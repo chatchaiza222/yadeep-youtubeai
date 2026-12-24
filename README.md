@@ -6,6 +6,8 @@
 
 เรียก `$yadeep-youtubeai` ได้เหมือนเดิม งานคนแสดงและละครใช้ [Full กับ Continuous Drama](https://github.com/chatchaiza222/yadeep-youtubeai-full/releases/latest/download/Yadeep-Full-Drama-Cinema-8.zip) ติดตั้งสองโฟลเดอร์นี้ข้างสกิลเดิมเพื่อใช้ LTX-2.5 Batch และตรวจความเร็ว 1× หากใช้ Dot เปิด [คู่มือ Full](https://github.com/chatchaiza222/yadeep-youtubeai-full/blob/main/SKILL.md) ได้โดยตรง งานแอนิเมชันอธิบายทั่วไปใช้สกิลเดิมได้โดยลำพัง
 
+สกิลไม่จำกัดจำนวนฉากหรือเทกต่อเรื่อง เลือก Turbo สำหรับการเดินและบทพูด Standard สำหรับฉากใหญ่และดราม่าสำคัญ และ Ultra สำหรับวิวหรือภาพคั่นที่ทำเสียงแยก
+
 ## เริ่มกับ Dot หรือ Codex
 
 ส่งคำสั่งนี้พร้อมเปลี่ยนหัวข้อและสัดส่วนได้เลย

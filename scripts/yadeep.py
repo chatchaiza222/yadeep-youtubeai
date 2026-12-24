@@ -80,7 +80,7 @@ def start(args):
             raise ValueError("จำนวนฉากไม่ตรงกับบทที่ส่งให้ --story")
         args.scenes=len(story)
     elif args.scenes is None:
-        args.scenes=min(200,max(1,round(args.seconds/5))) if args.seconds else 1
+        args.scenes=max(1,round(args.seconds/5)) if args.seconds else 1
     if args.project is None:
         name = datetime.now().strftime("%Y%m%d-%H%M%S-%f") + "-" + style["id"]
         dst = video_home() / "projects" / name
@@ -88,7 +88,7 @@ def start(args):
         dst = args.project.resolve()
     pair=typography.resolve(style["id"], args.font_preset, args.font, args.font_weight,
                             args.subtitle_font, args.subtitle_weight)
-    if not 1<=args.scenes<=200:raise ValueError("ตรวจจำนวนฉาก")
+    if args.scenes<1:raise ValueError("ตรวจจำนวนฉาก")
     dst.mkdir(parents=True,exist_ok=args.project is not None)
     if (dst/"plan.json").exists(): raise ValueError("มี plan.json อยู่แล้ว เลือกโฟลเดอร์ใหม่หรือแก้แผนเดิม")
     scenes=story or [dict(say="",caption="",visual="") for i in range(args.scenes)]
