@@ -42,6 +42,8 @@ def show_animation(style_id):
 
 def verify_plan(proj):
     data=load(proj/"plan.json")
+    if data.get("ltxStory") or any("ltxTake" in r or r.get("kind")=="ltx" for r in data.get("scenes",[])):
+        raise ValueError("บท LTX ใช้ Cinema 10.1 ของ Full ผ่าน scripts/ltx.py voice และตรวจปากทีละวลี ดู references/ltx-cinema.md")
     get_style(data["style"])
     data["aspect"]=aspect(data["aspect"])
     if not data["scenes"] or any(not isinstance(s.get("say"),str) or not s["say"].strip() for s in data["scenes"]):
